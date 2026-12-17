@@ -1,0 +1,95 @@
+{
+ "sugya_id": "B2-bava-batra-2a",
+ "title": "Bava Batra 2a-2b: Meḥitza as wall or division, and whether damage by sight is damage",
+ "hebrew_title": "מאי מחיצה – גודא או פלוגתא; היזק ראיה שמיה היזק",
+ "group": "B",
+ "ref_range": "Bava Batra 2a:6-2b:16",
+ "range_note": "Starts at the opening of the Gemara (סברוה מאי מחיצה). Covers the גודא/פלוגתא question and its inferences about היזק ראיה, the פשיטא on בונין באמצע, and the first five proofs that היזק ראיה is damage (garden, fallen wall, gatehouse, dividing a courtyard, windows), each deflected. Stops at 2b:16 (הזיקא דבית שאני), a resting point after the windows proof is deflected. The next proof, from Rav Naḥman in the name of Shmuel (2b:17), runs onto 3a and is left out.",
+ "segments": [
+  {
+   "ref": "Bava Batra 2a:6",
+   "hebrew": "גמ׳ סברוה מאי מחיצה גודא כדתניא מחיצת הכרם שנפרצה אומר לו גדור חזרה ונפרצה אומר לו גדור",
+   "english": "GEMARA: The Sages initially assumed: What is the meaning of the term meḥitza mentioned in the mishna? It means a partition, as it is taught in a baraita: Consider the case where a partition of [meḥitzat] a vineyard which separates the vineyard from a field of grain was breached, resulting, if the situation is not rectified, in the grain and grapes becoming items from which deriving benefit is prohibited due to the prohibition of diverse kinds planted in a vineyard. The owner of the field of grain may say to the owner of the vineyard: Build a partition between the vineyard and the field of grain. If the owner of the vineyard did so, and the partition was breached again, the owner of the field of grain may say to him again: Build a partition."
+  },
+  {
+   "ref": "Bava Batra 2b:1",
+   "hebrew": "נתיאש הימנה ולא גדרה הרי זה קידש וחייב באחריותה",
+   "english": "If the owner of the vineyard neglected to make the necessary repairs and did not properly build a partition between the fields, the grain and grapes are rendered forbidden due to the prohibition of diverse kinds planted in a vineyard, and he is liable for the monetary loss. He must compensate the owner of the grain for the damage suffered, as it is the vineyard owner’s fault that deriving benefit from the grain is now prohibited."
+  },
+  {
+   "ref": "Bava Batra 2b:2",
+   "hebrew": "טעמא דרצו הא לא רצו אין מחייבין אותו אלמא היזק ראיה לאו שמיה היזק",
+   "english": "According to the understanding that the term meḥitza means a partition, one can infer: The reason that they build a wall is that they both wished to make a partition in their jointly owned courtyard. But if they did not both wish to do so, the court does not obligate the reluctant partner to build such a wall, although his neighbor objects to the fact that the partner can see what he is doing in his courtyard. Apparently, it may be concluded that damage caused by sight, that is, the discomfort suffered by someone because he is exposed to the gaze of others while he is in his own private domain, is not called damage."
+  },
+  {
+   "ref": "Bava Batra 2b:3",
+   "hebrew": "ואימא מחיצה פלוגתא כדכתיב ותהי מחצת העדה וכיון דרצו בונין את הכותל בעל כרחו אלמא היזק ראיה שמיה היזק",
+   "english": "The Gemara objects to this conclusion: But say that the term meḥitza used in the mishna means a division, as it is written: “And the division of [meḥetzat] the congregation was” (Numbers 31:43), referring to the half of the spoil that belonged to the entire congregation. According to this interpretation the mishna means: Since they wished to divide the jointly owned courtyard, they build a proper wall in the center even against the will of one of the partners. Apparently, it may be concluded that damage caused by sight is called damage."
+  },
+  {
+   "ref": "Bava Batra 2b:4",
+   "hebrew": "אי הכי האי שרצו לעשות מחיצה שרצו לחצות מבעי ליה אלא מאי גודא בונין את הכותל בונין אותו מבעי ליה אי תנא אותו הוה אמינא במסיפס בעלמא קא משמע לן כותל:",
+   "english": "The Gemara rejects this line of reasoning: If it is so that the term meḥitza means a division, the words: Who wished to make a division, are imprecise, as the tanna should have said: Who wished to divide. Rather, what is the meaning of the term meḥitza? A partition. The Gemara retorts: If so, the words: They build the wall, are imprecise, as the tanna should have said: They build it, since the wall and the partition are one and the same. The Gemara responds: Had the tanna taught: They build it, I would say that a mere partition of pegs [bimseifas] would suffice. He therefore teaches us that they build an actual wall, all in accordance with the regional custom."
+  },
+  {
+   "ref": "Bava Batra 2b:5",
+   "hebrew": "בונין את הכותל באמצע וכו׳: פשיטא",
+   "english": "The mishna teaches: Partners who wished to make a partition in a jointly owned courtyard build the wall for the partition in the middle of the courtyard. The Gemara asks: Isn’t it obvious that if they agree to build a wall it should be built in the middle? Why should one of them contribute more than the other?"
+  },
+  {
+   "ref": "Bava Batra 2b:6",
+   "hebrew": "לא צריכא דקדים חד ורצייה לחבריה מהו דתימא מצי אמר ליה כי איתרצאי לך באוירא בתשמישתא לא איתרצאי לך קא משמע לן",
+   "english": "The Gemara answers: No, it is necessary to state this halakha in a case where one of the partners went ahead and convinced the other that they should build a partition. Lest you say that the second can later say to the first when the latter comes to begin construction: When I was persuaded by you to build a partition, it was with regard to the airspace. I agreed to the erection of a minimal barrier that would result in a loss of open space in the courtyard. But I was not persuaded by you with regard to the use of the courtyard. I did not agree to forfeit any usable space on the ground in my share of the courtyard for the building of a wall. To counter this, the mishna teaches us that since they agreed to make a partition, they must each contribute a part of the courtyard for the building of the wall."
+  },
+  {
+   "ref": "Bava Batra 2b:7",
+   "hebrew": "והיזק ראיה לאו שמיה היזק (סימן גינה כותל כופין וחולקין חלונות דרב נחמן)",
+   "english": "§ After having determined that the wording of the mishna is unproblematic only if the term meḥitza means a wall, it follows that damage caused by sight is not called damage. The Gemara asks: And is damage caused by sight in fact not called damage? The Gemara provides a mnemonic for the proofs, which follow, that challenge this assumption: Garden, wall, compels, and they divide, windows, as Rav Naḥman."
+  },
+  {
+   "ref": "Bava Batra 2b:8",
+   "hebrew": "תא שמע וכן בגינה",
+   "english": "The Gemara suggests: Come and hear that which the mishna teaches: And similarly with regard to a garden, in a place where it is customary to build a partition in the middle of a garden jointly owned by two people, and one of them wishes to build such a partition, the court obligates his neighbor to join in building the partition. This indicates that invading one’s privacy by looking at him while he is in his private domain is called damage."
+  },
+  {
+   "ref": "Bava Batra 2b:9",
+   "hebrew": "גינה שאני כדרבי אבא דאמר רבי אבא אמר רב הונא אמר רב אסור לאדם לעמוד בשדה חבירו בשעה שהיא עומדת בקמותיה",
+   "english": "The Gemara answers: A garden is different with regard to the halakha governing invasion of privacy, in accordance with the statement of Rabbi Abba, as Rabbi Abba says that Rav Huna says that Rav says: It is prohibited for a person to stand in another’s field and look at his crop while the grain is standing, because he casts an evil eye upon it and thereby causes him damage, and the same is true for a garden. Since the issue in this case is damage resulting from the evil eye, no proof can be brought with regard to the matter of damage caused by sight."
+  },
+  {
+   "ref": "Bava Batra 2b:10",
+   "hebrew": "והא וכן קתני אגויל וגזית",
+   "english": "The Gemara objects: But the mishna teaches: And similarly with regard to a garden, which suggests that a garden and a courtyard are governed by the same rationale. The Gemara answers: The term: And similarly, is stated not with regard to the reason for the obligation to construct a wall, but with regard to the halakha concerning non-chiseled and chiseled stones. A partition in a garden is built with the same materials used for the building of a wall in a courtyard, in accordance with regional custom."
+  },
+  {
+   "ref": "Bava Batra 2b:11",
+   "hebrew": "תא שמע כותל חצר שנפל מחייבין אותו לבנות עד ארבע אמות נפל שאני",
+   "english": "The Gemara suggests: Come and hear a proof from a mishna (5a): In the case of a dividing wall in a jointly owned courtyard that fell, if one of the owners wishes to rebuild the wall, the court obligates the other owner to build the wall with him again up to a height of four cubits. This indicates that damage caused by sight is called damage. The Gemara rejects this proof: The case of a wall that fell is different; since a wall had already stood there, the court compels the owners to rebuild it as it was."
+  },
+  {
+   "ref": "Bava Batra 2b:12",
+   "hebrew": "ודקארי לה מאי קארי לה סיפא איצטריכא ליה מארבע אמות ולמעלה אין מחייבין אותו",
+   "english": "The Gemara expresses its astonishment: And he who asked the question, why did he ask it at all? The mishna is clearly referring to a wall that has fallen, which means that the joint owners have already agreed in the past to build a partition between their respective portions. The Gemara answers: He who asked the question maintains that the joint owners can be compelled to build a wall even in a case where a wall had not stood there before, to prevent any invasion of privacy. And the mishna does not address the case of a wall that fell to teach that only in such a case is there an obligation to build a wall. Rather, it was necessary to teach the latter clause, which states that even in a case where there had previously been a high wall the court does not obligate him to rebuild it higher than four cubits, because once there is a wall of four cubits there is no further invasion of privacy."
+  },
+  {
+   "ref": "Bava Batra 2b:13",
+   "hebrew": "תא שמע כופין אותו לבנות בית שער ודלת לחצר שמע מינה היזק ראיה שמיה היזק הזיקא דרבים שאני",
+   "english": "The Gemara suggests: Come and hear an additional proof that damage caused by sight is called damage, from what is taught in a mishna (7b): The residents of a courtyard can compel each inhabitant of that courtyard to financially participate in the building of a gatehouse and a door to the jointly owned courtyard, so that the courtyard not be open to the eyes of those standing in the public domain. Learn from it that damage caused by sight is called damage. The Gemara answers: This is not a proof to the halakha in the case of two neighbors, as the damage of being exposed to the gaze of the general public, which has unimpeded sight of what is happening in the courtyard, is different and certainly called damage."
+  },
+  {
+   "ref": "Bava Batra 2b:14",
+   "hebrew": "ודיחיד לא תא שמע אין חולקין את החצר עד שיהא בה ארבע אמות לזה וארבע אמות לזה הא יש בה כדי לזה וכדי לזה חולקין מאי לאו בכותל לא במסיפס בעלמא",
+   "english": "The Gemara asks: And is exposure to the sight of an individual not considered damage? Come and hear a proof that it is called damage from what is taught in a mishna (11a): One divides a courtyard at the request of one of the co-owners only if its area is sufficient so that there will be in it four by four cubits for this one and four by four cubits for that one, that is, the same minimal dimensions for each of the co-owners. This means that if there is enough for this one and enough for that one, they do divide the courtyard at the request of one of the owners. What, is it not so that the courtyard must be divided with a wall that will prevent one neighbor from seeing the other? The Gemara answers: No, perhaps it is divided with a mere partition of pegs through which one can still see."
+  },
+  {
+   "ref": "Bava Batra 2b:15",
+   "hebrew": "תא שמע החלונות בין מלמעלה בין מלמטה ובין מכנגדן ארבע אמות ותני עלה מלמעלן כדי שלא יציץ ויראה מלמטן כדי שלא יעמוד ויראה מכנגדן כדי שלא יאפיל",
+   "english": "The Gemara further suggests: Come and hear another proof that damage caused by sight is called damage from what is taught in a mishna (22a): One who desires to build a wall opposite the windows of a neighbor’s house must distance the wall four cubits from the windows, whether above, below, or opposite. And a baraita is taught with regard to that mishna: Concerning the requirement of a distance above, the wall must be high enough so that one cannot peer into the window and see into the window; concerning the requirement of a distance below, the wall must be low so that he will not be able to stand on top of it and see into the window; and concerning the requirement of a distance opposite, one must distance the wall from the windows so that it will not darken his neighbor’s house by blocking the light that enters the house through the window. This indicates that there is a concern about the damage caused by exposure to the gaze of others."
+  },
+  {
+   "ref": "Bava Batra 2b:16",
+   "hebrew": "הזיקא דבית שאני",
+   "english": "The Gemara rejects this argument: The damage of being exposed to the sight of others while in one’s own house is different, as people engage in activities in their homes that they do not want others to see. By contrast, a courtyard is out in the open and it is possible that the residents are indifferent to being observed."
+  }
+ ]
+}

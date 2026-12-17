@@ -1,0 +1,171 @@
+{
+  "sugya_id": "C2-berakhot-5a",
+  "engine": "gemara-blocks main @ b85da51, rules+grammar pipeline",
+  "segments": [
+    {
+      "ref": "Berakhot 5a:9",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.86,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "אמר רבא",
+        "אמר רב",
+        "“as it is stated” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר רבא\", \"אמר רב\", \"“as it is stated” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Berakhot 5a:10",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.68,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“as it is stated” (EN)"
+      ],
+      "reasoning": "Marker: \"“as it is stated” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Berakhot 5a:11",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.86,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "אמר רבא",
+        "אמר רב",
+        "“as it is stated” (EN)",
+        "“rava said” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר רבא\", \"אמר רב\", \"“as it is stated” (EN)\", \"“rava said” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Berakhot 5a:12",
+      "category": "ASSUMPTION",
+      "moveType": "hava_amina",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.74,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "“i might have thought” (EN)"
+      ],
+      "reasoning": "Marker: \"“i might have thought” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Berakhot 5a:13",
+      "category": "PIVOT",
+      "moveType": "ela_pivot",
+      "mechanism": null,
+      "standingEffect": "replaces",
+      "confidence": 0.74,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אלא",
+        "“as it is stated” (EN)"
+      ],
+      "reasoning": "Markers: \"אלא\", \"“as it is stated” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Berakhot 5a:14",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.65,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“as it is stated” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"“as it is stated” (EN)\", \"“rabbi” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Berakhot 5a:15",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.6,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“as it is stated” (EN)"
+      ],
+      "reasoning": "Marker: \"“as it is stated” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Berakhot 5a:16",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.85,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "אמר רבי",
+        "אמר רב",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר רבי\", \"אמר רב\", \"“rabbi” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Berakhot 5a:17",
+      "category": "PIVOT",
+      "moveType": "ela_pivot",
+      "mechanism": null,
+      "standingEffect": "replaces",
+      "confidence": 0.87,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אלא",
+        "“rather” (EN)"
+      ],
+      "reasoning": "Markers: \"אלא\", \"“rather” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Berakhot 5a:18",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.66,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 90%."
+    },
+    {
+      "ref": "Berakhot 5a:19",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.92,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אמר רבי",
+        "אמר רב",
+        "“as it is written” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר רבי\", \"אמר רב\", \"“as it is written” (EN)\", \"“rabbi” (EN)\" Flow validity: 90%."
+    }
+  ]
+}

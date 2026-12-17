@@ -1,0 +1,108 @@
+{
+ "sugya_id": "C4-sotah-2a",
+ "moves": [
+  {
+   "n": 1,
+   "sefaria_segments": [
+    "Sotah 2a:8"
+   ],
+   "start_aramaic": "אמר רב שמואל בר רב יצחק",
+   "end_aramaic": "ינוח שבט הרשע על גורל הצדיקים",
+   "start_english": "Rav Shmuel bar Rav Yitzḥak says",
+   "end_english": "due to his own evil conduct.",
+   "speaker_layer": "named memra",
+   "speaker": "Reish Lakish, transmitted by Rav Shmuel bar Rav Yitzchak",
+   "move_type": "memra",
+   "mechanism": "derasha (Psalms 125:3)",
+   "function": "introduces",
+   "source_authority": "amoraic",
+   "standing_position_after": "A man is given a wife according to his deeds.",
+   "ambiguity_flag": "",
+   "explanation": "A chained transmission (אמר רב שמואל בר רב יצחק ... אמר הכי) of Reish Lakish's opening to the sota passage: a position backed by a verse. It ends before the next אמר, which brings a different amora."
+  },
+  {
+   "n": 2,
+   "sefaria_segments": [
+    "Sotah 2a:8"
+   ],
+   "start_aramaic": "אמר רבה בר בר חנה",
+   "end_aramaic": "מוציא אסירים בכושרות",
+   "start_english": "Rabba bar bar Ḥana says that Rabbi Yoḥanan says",
+   "end_english": "He released prisoners into prosperity.",
+   "speaker_layer": "named memra",
+   "speaker": "Rabbi Yochanan, transmitted by Rabba bar bar Chana",
+   "move_type": "memra",
+   "mechanism": "derasha (Psalms 68:7)",
+   "function": "supports",
+   "source_authority": "amoraic",
+   "standing_position_after": "Matching is according to deeds, and making a match is as hard as the splitting of the Red Sea.",
+   "ambiguity_flag": "The opening vav (וקשין) attaches this memra to Reish Lakish's as a continuation; the text does not say whether Rabbi Yochanan's statement presupposes 'according to deeds' or is independent. It is read here as building on move 1, as the answer in move 4 treats them together.",
+   "explanation": "A second chained memra joined by 'and' (וקשין): it adds that the matching is difficult, which fits a process that depends on human conduct. It does not challenge move 1, so its function is support/extension."
+  },
+  {
+   "n": 3,
+   "sefaria_segments": [
+    "Sotah 2a:9"
+   ],
+   "start_aramaic": "איני והא אמר רב יהודה",
+   "end_aramaic": "שדה פלוני לפלוני",
+   "start_english": "The Gemara asks: Is that so",
+   "end_english": "even before he is formed.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "kushya",
+   "mechanism": "contradiction (memra against memra)",
+   "function": "challenges",
+   "source_authority": "amoraic",
+   "standing_position_after": "Under challenge: Rav says the match is announced by a bat kol forty days before the embryo forms, so it is fixed in advance and not according to deeds.",
+   "ambiguity_flag": "",
+   "explanation": "איני והא ('is that so? but...') is the stam setting one amoraic memra (Rav via Rav Yehuda) against another. Both sides are amoraic, so this cannot be a teyuvta; it needs a reconciliation."
+  },
+  {
+   "n": 4,
+   "sefaria_segments": [
+    "Sotah 2a:9"
+   ],
+   "start_aramaic": "לא קשיא הא בזוג ראשון",
+   "end_aramaic": "הא בזוג שני:",
+   "start_english": "The Gemara answers: This is not difficult",
+   "end_english": "a second match is according to one’s actions.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "terutz",
+   "mechanism": "distinction (לא קשיא ... הא ... הא)",
+   "function": "defends",
+   "source_authority": "stam",
+   "standing_position_after": "Both stand: a first match is decreed in heaven before birth; a second match is according to one's deeds.",
+   "ambiguity_flag": "The Aramaic הא ... הא does not say which statement goes with which match; the English assigns Rav's bat kol to the first match and the Reish Lakish / Rabbi Yochanan line to the second. That reading follows the logic of the distinction but is supplied by the translation.",
+   "explanation": "לא קשיא followed by הא ... הא is the textbook distinction: each source covers a different case. It closes the sugya; the next Sefaria segment returns to the mishna."
+  }
+ ],
+ "arc": [
+  {
+   "claim": "A man's wife is matched to him according to his deeds, without qualification.",
+   "true_until_move": 3,
+   "retired_by_move": 4,
+   "how": "narrowed by a לא קשיא distinction: true only of a second match"
+  },
+  {
+   "claim": "Every match is fixed by a bat kol before birth (Rav), without qualification.",
+   "true_until_move": 3,
+   "retired_by_move": 4,
+   "how": "narrowed by the same distinction: true only of a first match"
+  }
+ ],
+ "structural_events": [
+  "move 3: kushya, memra against memra (איני והא)",
+  "move 4: resolved by distinction (לא קשיא ... הא ... הא)",
+  "no אלא, no תיובתא, no קשיא left open"
+ ],
+ "chiddushim": [
+  {
+   "move": 4,
+   "chiddush": "A first and a second match work differently: the first is decreed, the second follows one's deeds.",
+   "hava_amina_blocked": "That the two statements contradict, so that either all matches are predetermined or all depend on deeds."
+  }
+ ],
+ "maskana": "A first match is decreed in heaven before birth; a second match is given according to a man's deeds (and is as hard to make as the splitting of the Red Sea)."
+}

@@ -1,0 +1,273 @@
+{
+  "sugya_id": "B2-bava-batra-2a",
+  "engine": "gemara-blocks main @ b85da51, rules+grammar pipeline",
+  "segments": [
+    {
+      "ref": "Bava Batra 2a:6",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.89,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "דתניא",
+        "תניא",
+        "“as it is taught in a baraita” (EN)",
+        "“as it is taught” (EN)"
+      ],
+      "reasoning": "Markers: \"דתניא\", \"תניא\", \"“as it is taught in a baraita” (EN)\", \"“as it is taught” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Bava Batra 2b:1",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.6,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 75%."
+    },
+    {
+      "ref": "Bava Batra 2b:2",
+      "category": "CONCLUSION",
+      "moveType": "maskana",
+      "mechanism": null,
+      "standingEffect": "settles",
+      "confidence": 0.8,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אלמא",
+        "“apparently” (EN)"
+      ],
+      "reasoning": "Markers: \"אלמא\", \"“apparently” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Bava Batra 2b:3",
+      "category": "CONCLUSION",
+      "moveType": "maskana",
+      "mechanism": null,
+      "standingEffect": "settles",
+      "confidence": 0.78,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אלמא",
+        "“as it is written” (EN)",
+        "“apparently” (EN)"
+      ],
+      "reasoning": "Markers: \"אלמא\", \"“as it is written” (EN)\", \"“apparently” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Bava Batra 2b:4",
+      "category": "ASSUMPTION",
+      "moveType": "hava_amina",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.71,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "קא משמע לן",
+        "הוה אמינא",
+        "אי הכי",
+        "אמינא",
+        "אלא",
+        "“the gemara responds” (EN)",
+        "“rather” (EN)"
+      ],
+      "reasoning": "Markers: \"קא משמע לן\", \"הוה אמינא\", \"אי הכי\", \"אמינא\", \"אלא\", \"“the gemara responds” (EN)\", \"“rather” (EN)\" Flow validity: 50%."
+    },
+    {
+      "ref": "Bava Batra 2b:5",
+      "category": "QUESTION",
+      "moveType": "probe",
+      "mechanism": "redundancy",
+      "standingEffect": "challenges",
+      "confidence": 0.94,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "פשיטא",
+        "“isn't it obvious” (EN)",
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Markers: \"פשיטא\", \"“isn't it obvious” (EN)\", \"“the gemara asks” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Batra 2b:6",
+      "category": "ASSUMPTION",
+      "moveType": "hava_amina",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.86,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "קא משמע לן",
+        "מהו דתימא",
+        "אמר ליה",
+        "“the gemara answers” (EN)",
+        "“lest you say” (EN)"
+      ],
+      "reasoning": "Markers: \"קא משמע לן\", \"מהו דתימא\", \"אמר ליה\", \"“the gemara answers” (EN)\", \"“lest you say” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Batra 2b:7",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.74,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Marker: \"“the gemara asks” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Batra 2b:8",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.95,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "תא שמע",
+        "“come and hear” (EN)"
+      ],
+      "reasoning": "Markers: \"תא שמע\", \"“come and hear” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Batra 2b:9",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.82,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "אמר רבי",
+        "אמר רב",
+        "“the gemara answers” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר רבי\", \"אמר רב\", \"“the gemara answers” (EN)\", \"“rabbi” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Bava Batra 2b:10",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": null,
+      "standingEffect": "defends",
+      "confidence": 0.6,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "“the gemara answers” (EN)"
+      ],
+      "reasoning": "Marker: \"“the gemara answers” (EN)\" Flow validity: 50%."
+    },
+    {
+      "ref": "Bava Batra 2b:11",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.95,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "תא שמע",
+        "“come and hear” (EN)"
+      ],
+      "reasoning": "Markers: \"תא שמע\", \"“come and hear” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Batra 2b:12",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": null,
+      "standingEffect": "defends",
+      "confidence": 0.72,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "“the gemara answers” (EN)",
+        "“rather” (EN)"
+      ],
+      "reasoning": "Markers: \"“the gemara answers” (EN)\", \"“rather” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Batra 2b:13",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.87,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "שמע מינה",
+        "תא שמע",
+        "“the gemara answers” (EN)",
+        "“come and hear” (EN)",
+        "“learn from” (EN)"
+      ],
+      "reasoning": "Markers: \"שמע מינה\", \"תא שמע\", \"“the gemara answers” (EN)\", \"“come and hear” (EN)\", \"“learn from” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Batra 2b:14",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.83,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "תא שמע",
+        "“the gemara answers” (EN)",
+        "“the gemara asks” (EN)",
+        "“come and hear” (EN)",
+        "“perhaps” (EN)"
+      ],
+      "reasoning": "Markers: \"תא שמע\", \"“the gemara answers” (EN)\", \"“the gemara asks” (EN)\", \"“come and hear” (EN)\", \"“perhaps” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Bava Batra 2b:15",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.87,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "תא שמע",
+        "“come and hear” (EN)"
+      ],
+      "reasoning": "Markers: \"תא שמע\", \"“come and hear” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Bava Batra 2b:16",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.49,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 70%."
+    }
+  ]
+}

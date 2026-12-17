@@ -1,0 +1,120 @@
+{
+  "sugya_id": "A3-kiddushin-2a",
+  "engine": "gemara-blocks main @ b85da51, rules+grammar pipeline",
+  "segments": [
+    {
+      "ref": "Kiddushin 2a:3",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.68,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Marker: \"“the gemara asks” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Kiddushin 2a:4",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.7,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“from where do we” (EN)"
+      ],
+      "reasoning": "Marker: \"“from where do we” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Kiddushin 2a:5",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.68,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“as it is written” (EN)"
+      ],
+      "reasoning": "Marker: \"“as it is written” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Kiddushin 2b:1",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.6,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 75%."
+    },
+    {
+      "ref": "Kiddushin 2b:2",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.86,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“what is the reason” (EN)",
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Markers: \"“what is the reason” (EN)\", \"“the gemara asks” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Kiddushin 2b:3",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": null,
+      "standingEffect": "defends",
+      "confidence": 0.7,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara answers” (EN)",
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Markers: \"“the gemara answers” (EN)\", \"“the gemara asks” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Kiddushin 2b:4",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": null,
+      "standingEffect": "defends",
+      "confidence": 0.66,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara answers” (EN)",
+        "“rather” (EN)"
+      ],
+      "reasoning": "Markers: \"“the gemara answers” (EN)\", \"“rather” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Kiddushin 2b:5",
+      "category": "ASSUMPTION",
+      "moveType": "hava_amina",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.79,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "הוה אמינא",
+        "אמינא"
+      ],
+      "reasoning": "Markers: \"הוה אמינא\", \"אמינא\" Flow validity: 50%."
+    }
+  ]
+}

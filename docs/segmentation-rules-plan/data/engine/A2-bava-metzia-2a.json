@@ -1,0 +1,168 @@
+{
+  "sugya_id": "A2-bava-metzia-2a",
+  "engine": "gemara-blocks main @ b85da51, rules+grammar pipeline",
+  "segments": [
+    {
+      "ref": "Bava Metzia 2a:5",
+      "category": "QUESTION",
+      "moveType": "probe",
+      "mechanism": "redundancy",
+      "standingEffect": "challenges",
+      "confidence": 0.84,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "למה לי",
+        "“the gemara answers” (EN)",
+        "“the gemara asks” (EN)",
+        "“why do i need” (EN)"
+      ],
+      "reasoning": "Markers: \"למה לי\", \"“the gemara answers” (EN)\", \"“the gemara asks” (EN)\", \"“why do i need” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Bava Metzia 2a:6",
+      "category": "ASSUMPTION",
+      "moveType": "hava_amina",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.91,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "הוה אמינא",
+        "אמינא",
+        "“the gemara answers” (EN)",
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Markers: \"הוה אמינא\", \"אמינא\", \"“the gemara answers” (EN)\", \"“the gemara asks” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Metzia 2a:7",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.68,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "אמר רב",
+        "“the gemara challenges” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר רב\", \"“the gemara challenges” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Bava Metzia 2a:8",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": null,
+      "standingEffect": "defends",
+      "confidence": 0.6,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "“the gemara answers” (EN)"
+      ],
+      "reasoning": "Marker: \"“the gemara answers” (EN)\" Flow validity: 50%."
+    },
+    {
+      "ref": "Bava Metzia 2a:9",
+      "category": "ASSUMPTION",
+      "moveType": "hava_amina",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.75,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "הוה אמינא",
+        "אמינא",
+        "“the gemara answers” (EN)",
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Markers: \"הוה אמינא\", \"אמינא\", \"“the gemara answers” (EN)\", \"“the gemara asks” (EN)\" Flow validity: 50%."
+    },
+    {
+      "ref": "Bava Metzia 2a:10",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.74,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Marker: \"“the gemara asks” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Metzia 2a:11",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.73,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "אמר רב"
+      ],
+      "reasoning": "Marker: \"אמר רב\" Flow validity: 70%."
+    },
+    {
+      "ref": "Bava Metzia 2a:12",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.57,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Metzia 2b:1",
+      "category": "ASSUMPTION",
+      "moveType": "hava_amina",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.89,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "הוה אמינא",
+        "אמינא"
+      ],
+      "reasoning": "Markers: \"הוה אמינא\", \"אמינא\" Flow validity: 75%."
+    },
+    {
+      "ref": "Bava Metzia 2b:2",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.58,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 70%."
+    },
+    {
+      "ref": "Bava Metzia 2b:3",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": null,
+      "standingEffect": "defends",
+      "confidence": 0.54,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "“the gemara answers” (EN)",
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Markers: \"“the gemara answers” (EN)\", \"“the gemara asks” (EN)\" Flow validity: 50%."
+    }
+  ]
+}

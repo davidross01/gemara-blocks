@@ -1,0 +1,312 @@
+{
+  "sugya_id": "C2-berakhot-5a",
+  "moves": [
+    {
+      "n": 1,
+      "sefaria_segments": [
+        "Berakhot 5a:9"
+      ],
+      "start_aramaic": "אמר רבא ואיתימא רב",
+      "end_aramaic": "ונחקרה ונשובה עד ה׳",
+      "start_english": "Rava, and some say Rav Ḥisda,",
+      "end_english": "and return to God” (Lamentations 3:40).",
+      "speaker_layer": "named memra",
+      "speaker": "Rava, or Rav Chisda (ואיתימא)",
+      "move_type": "memra",
+      "mechanism": "derasha (Lamentations 3:40)",
+      "function": "introduces",
+      "source_authority": "amoraic",
+      "standing_position_after": "One who sees suffering coming upon him should examine his deeds.",
+      "ambiguity_flag": "ואיתימא records a doubt over who said it (Rava or Rav Chisda), not a variant of the content.",
+      "explanation": "אמר + named amora opens a memra. Its first stage, examine your deeds, has its own proof verse, so the boundary falls at the next conditional step פשפש ולא מצא."
+    },
+    {
+      "n": 2,
+      "sefaria_segments": [
+        "Berakhot 5a:9"
+      ],
+      "start_aramaic": "פשפש ולא מצא יתלה",
+      "end_aramaic": "יה ומתורתך תלמדנו",
+      "start_english": "If he examined his ways and",
+      "end_english": "will cause him to return to Your law.",
+      "speaker_layer": "named memra",
+      "speaker": "Rava, or Rav Chisda",
+      "move_type": "memra",
+      "mechanism": "derasha (Psalms 94:12)",
+      "function": "introduces",
+      "source_authority": "amoraic",
+      "standing_position_after": "If he examines and finds no sin, he should attribute the suffering to neglect of Torah study.",
+      "ambiguity_flag": "",
+      "explanation": "Second conditional step of the same memra, with its own verse; it adds a new position rather than challenging the first."
+    },
+    {
+      "n": 3,
+      "sefaria_segments": [
+        "Berakhot 5a:10"
+      ],
+      "start_aramaic": "ואם תלה ולא מצא",
+      "end_aramaic": "אשר יאהב ה׳ יוכיח",
+      "start_english": "And if he did attribute his",
+      "end_english": "son in whom he delights” (Proverbs 3:12).",
+      "speaker_layer": "named memra",
+      "speaker": "Rava, or Rav Chisda",
+      "move_type": "memra",
+      "mechanism": "derasha (Proverbs 3:12)",
+      "function": "introduces",
+      "source_authority": "amoraic",
+      "standing_position_after": "If he finds no neglect of Torah either, he may be sure these are afflictions of love (יסורין של אהבה).",
+      "ambiguity_flag": "",
+      "explanation": "Third and last step of the memra; it introduces the term יסורין של אהבה that the rest of the passage defines and debates."
+    },
+    {
+      "n": 4,
+      "sefaria_segments": [
+        "Berakhot 5a:11"
+      ],
+      "start_aramaic": "אמר רבא אמר רב",
+      "end_aramaic": "וה׳ חפץ דכאו החלי",
+      "start_english": "So too, Rava said that Rav",
+      "end_english": "he afflicts with illness.",
+      "speaker_layer": "named memra",
+      "speaker": "Rava citing Rav Sechora citing Rav Huna",
+      "move_type": "memra",
+      "mechanism": "derasha (Isaiah 53:10)",
+      "function": "supports",
+      "source_authority": "amoraic",
+      "standing_position_after": "Afflictions of love are confirmed: God crushes with suffering the one He delights in.",
+      "ambiguity_flag": "The English 'So too' frames this as support for move 3; the Aramaic has only a new אמר, with no explicit מסייע or תניא כוותיה marker.",
+      "explanation": "A new chained memra; it does not challenge the previous one but backs the idea of suffering as a sign of divine favour."
+    },
+    {
+      "n": 5,
+      "sefaria_segments": [
+        "Berakhot 5a:12"
+      ],
+      "start_aramaic": "יכול אפילו לא קבלם",
+      "end_aramaic": "יכול אפילו לא קבלם מאהבה",
+      "start_english": "I might have thought that God",
+      "end_english": "does not accept his suffering with love.",
+      "speaker_layer": "named memra",
+      "speaker": "continuation of Rav Huna's teaching (or a quoted midrash)",
+      "move_type": "hava amina",
+      "mechanism": "",
+      "function": "probes",
+      "source_authority": "amoraic",
+      "standing_position_after": "Provisional thought: God delights in him even if he did not accept the suffering with love.",
+      "ambiguity_flag": "יכול ... תלמוד לומר is the tannaitic midrash idiom for 'one might think ... therefore the verse says'; unclear whether it is part of Rav Huna's statement or a baraita-style derasha the Gemara attaches to it.",
+      "explanation": "יכול plays the role of מהו דתימא: it voices the wrong thought the following derasha exists to block. Boundary falls at תלמוד לומר, which delivers the answer."
+    },
+    {
+      "n": 6,
+      "sefaria_segments": [
+        "Berakhot 5a:12"
+      ],
+      "start_aramaic": "תלמוד לומר אם תשים",
+      "end_aramaic": "אשם לדעת אף יסורין לדעת",
+      "start_english": "Therefore the verse teaches: “If his",
+      "end_english": "must be accepted knowingly.",
+      "speaker_layer": "named memra",
+      "speaker": "continuation of Rav Huna's teaching (or a quoted midrash)",
+      "move_type": "chiddush",
+      "mechanism": "derasha: analogy to the guilt-offering (אשם), brought knowingly",
+      "function": "replaces",
+      "source_authority": "amoraic",
+      "standing_position_after": "Suffering marks God's favour only when accepted knowingly, with consent, like a guilt-offering.",
+      "ambiguity_flag": "Marker is תלמוד לומר, the tannaitic counterpart of קא משמע לן.",
+      "explanation": "Answers the hava amina of move 5 from the next words of the same verse; it narrows move 4's statement to suffering accepted with love."
+    },
+    {
+      "n": 7,
+      "sefaria_segments": [
+        "Berakhot 5a:13"
+      ],
+      "start_aramaic": "ואם קבלם מה שכרו",
+      "end_aramaic": "וחפץ ה׳ בידו יצלח",
+      "start_english": "And if one accepts that suffering",
+      "end_english": "“might prosper by his hand.”",
+      "speaker_layer": "named memra",
+      "speaker": "continuation of Rav Huna's teaching",
+      "move_type": "memra",
+      "mechanism": "derasha (rest of Isaiah 53:10)",
+      "function": "introduces",
+      "source_authority": "amoraic",
+      "standing_position_after": "If he accepts the suffering: he will see offspring, live long, and his Torah learning will endure.",
+      "ambiguity_flag": "",
+      "explanation": "The question מה שכרו is answered at once from the rest of the verse, so question and answer form one move that adds the reward to the standing position."
+    },
+    {
+      "n": 8,
+      "sefaria_segments": [
+        "Berakhot 5a:14"
+      ],
+      "start_aramaic": "פליגי בה רבי יעקב",
+      "end_aramaic": "יה ומתורתך תלמדנו",
+      "start_english": "With regard to the acceptance of",
+      "end_english": "when You “teach from Your Torah.”",
+      "speaker_layer": "named memra",
+      "speaker": "Rabbi Yaakov bar Idi or Rabbi Acha bar Chanina (unattributed which)",
+      "move_type": "memra",
+      "mechanism": "derasha (Psalms 94:12)",
+      "function": "introduces",
+      "source_authority": "amoraic",
+      "standing_position_after": "Disputed definition, first view: afflictions of love are those that do not stop one from studying Torah.",
+      "ambiguity_flag": "חד אמר ... וחד אמר leaves unassigned which amora holds which view.",
+      "explanation": "פליגי בה opens an amoraic dispute; each side is a separate position with its own verse, so the first view is its own move."
+    },
+    {
+      "n": 9,
+      "sefaria_segments": [
+        "Berakhot 5a:15"
+      ],
+      "start_aramaic": "וחד אמר אלו הן",
+      "end_aramaic": "תפלתי וחסדו מאתי",
+      "start_english": "And one said: Afflictions of love",
+      "end_english": "still capable of praying to God.",
+      "speaker_layer": "named memra",
+      "speaker": "the other of the two amoraim",
+      "move_type": "memra",
+      "mechanism": "derasha (Psalms 66:20)",
+      "function": "introduces",
+      "source_authority": "amoraic",
+      "standing_position_after": "Second view: afflictions of love are those that do not stop one from praying. Two competing restrictions now stand.",
+      "ambiguity_flag": "",
+      "explanation": "וחד אמר opens the opposing view in the dispute."
+    },
+    {
+      "n": 10,
+      "sefaria_segments": [
+        "Berakhot 5a:16"
+      ],
+      "start_aramaic": "אמר להו רבי אבא",
+      "end_aramaic": "אשר יאהב ה׳ יוכיח",
+      "start_english": "Rabbi Abba, son of Rabbi Ḥiyya",
+      "end_english": "are among his afflictions.",
+      "speaker_layer": "named memra",
+      "speaker": "Rabbi Abba citing Rabbi Chiyya bar Abba citing Rabbi Yochanan",
+      "move_type": "memra",
+      "mechanism": "derasha (Proverbs 3:12); אלו ואלו",
+      "function": "replaces",
+      "source_authority": "amoraic",
+      "standing_position_after": "Per Rabbi Yochanan, both kinds, even suffering that stops Torah study or prayer, are afflictions of love; the two restrictions are set aside.",
+      "ambiguity_flag": "",
+      "explanation": "אמר להו addresses the two disputants with a higher authority's tradition (Rabbi Yochanan) that overrides both restrictions. Neither view is refuted with a תיובתא; they are superseded."
+    },
+    {
+      "n": 11,
+      "sefaria_segments": [
+        "Berakhot 5a:17"
+      ],
+      "start_aramaic": "אלא מה תלמוד לומר",
+      "end_aramaic": "אלא מה תלמוד לומר ומתורתך תלמדנו",
+      "start_english": "What then, is the meaning when",
+      "end_english": "“And teach him from Your Torah”?",
+      "speaker_layer": "stam",
+      "speaker": "",
+      "move_type": "kushya",
+      "mechanism": "probe of a verse's purpose (מה תלמוד לומר) against Rabbi Yochanan",
+      "function": "challenges",
+      "source_authority": "stam",
+      "standing_position_after": "Rabbi Yochanan's view is challenged: if suffering that stops Torah study is also of love, what does 'and teach him from Your Torah' (the first view's verse) mean?",
+      "ambiguity_flag": "The opening אלא here means 'if so, then...' and starts a challenge; it is not an אלא pivot discarding a line.",
+      "explanation": "Asks what the verse used by the first view teaches if Rabbi Yochanan is right, so it is an objection to the standing position, not a neutral probe."
+    },
+    {
+      "n": 12,
+      "sefaria_segments": [
+        "Berakhot 5a:17"
+      ],
+      "start_aramaic": "אל תקרי תלמדנו אלא",
+      "end_aramaic": "דבר זה מתורתך תלמדנו",
+      "start_english": "Do not read and teach to",
+      "end_english": "value of this affliction from Your Torah.",
+      "speaker_layer": "stam",
+      "speaker": "",
+      "move_type": "terutz",
+      "mechanism": "derasha: al tikrei (re-vocalisation)",
+      "function": "defends",
+      "source_authority": "stam",
+      "standing_position_after": "Rabbi Yochanan's view stands: the verse is read 'You teach us (this) from Your Torah', not 'You teach him', so it does not define afflictions of love.",
+      "ambiguity_flag": "The unvocalised Aramaic writes תלמדנו twice; the contrast (teach him / teach us) lives only in vocalisation, which the English supplies. Also, here אלא belongs to the al tikrei formula, not a pivot.",
+      "explanation": "אל תקרי ... אלא re-reads the verse so the objection dissolves; it is a resolution that costs a re-reading of the verse."
+    },
+    {
+      "n": 13,
+      "sefaria_segments": [
+        "Berakhot 5a:18"
+      ],
+      "start_aramaic": "קל וחומר משן ועין",
+      "end_aramaic": "על אחת כמה וכמה",
+      "start_english": "This is taught through an a",
+      "end_english": "from his sins.",
+      "speaker_layer": "stam",
+      "speaker": "",
+      "move_type": "re'aya",
+      "mechanism": "derasha: kal vachomer from a slave freed for loss of a tooth or eye",
+      "function": "supports",
+      "source_authority": "stam",
+      "standing_position_after": "What the Torah teaches us: suffering, which affects the whole body, surely frees a person from his sins.",
+      "ambiguity_flag": "Unclear whether this is the stam spelling out 'this thing' of move 12 or the continuation of Rabbi Abba's tradition; the English links it to move 12 ('This is taught through').",
+      "explanation": "קל וחומר marks a derasha giving the content of 'this thing You teach us from Your Torah', so it supports the defended reading."
+    },
+    {
+      "n": 14,
+      "sefaria_segments": [
+        "Berakhot 5a:19"
+      ],
+      "start_aramaic": "והיינו דרבי שמעון בן",
+      "end_aramaic": "כל עונותיו של אדם",
+      "start_english": "And that is the statement of",
+      "end_english": "purifying him for a more sublime existence.",
+      "speaker_layer": "named memra",
+      "speaker": "Rabbi Shimon ben Lakish",
+      "move_type": "re'aya",
+      "mechanism": "gezera shava: 'covenant' (ברית) of salt and of suffering",
+      "function": "supports",
+      "source_authority": "amoraic",
+      "standing_position_after": "Settled: suffering cleanses all of a person's sins, as salt sweetens meat.",
+      "ambiguity_flag": "",
+      "explanation": "והיינו ('and this is what Rabbi X said') aligns an independent memra with the conclusion just reached; it backs it rather than adding a new claim. It closes with ':' at 5a:19, a natural resting point."
+    }
+  ],
+  "arc": [
+    {
+      "claim": "God delights in the one He afflicts even if he did not accept the suffering with love.",
+      "true_until_move": 5,
+      "retired_by_move": 6,
+      "how": "יכול ... תלמוד לומר derasha (guilt-offering analogy)"
+    },
+    {
+      "claim": "Afflictions of love are only those that do not stop Torah study (first view).",
+      "true_until_move": 9,
+      "retired_by_move": 10,
+      "how": "superseded by Rabbi Yochanan's tradition (אלו ואלו), not a תיובתא"
+    },
+    {
+      "claim": "Afflictions of love are only those that do not stop prayer (second view).",
+      "true_until_move": 9,
+      "retired_by_move": 10,
+      "how": "superseded by Rabbi Yochanan's tradition (אלו ואלו), not a תיובתא"
+    },
+    {
+      "claim": "'And teach him from Your Torah' (Psalms 94:12) defines afflictions of love.",
+      "true_until_move": 11,
+      "retired_by_move": 12,
+      "how": "al tikrei re-reading (teach us)"
+    }
+  ],
+  "structural_events": [
+    "moves 8-9: amoraic dispute (פליגי בה, חד אמר ... וחד אמר)",
+    "move 10: Rabbi Yochanan's tradition settles the dispute (אלו ואלו)",
+    "move 11: challenge opened with אלא מה תלמוד לומר; this אלא is not a pivot",
+    "move 12: resolved by al tikrei",
+    "no אלא pivot, תיובתא, קשיא or תיקו in this range"
+  ],
+  "chiddushim": [
+    {
+      "move": 6,
+      "chiddush": "Suffering is a sign of divine favour only when accepted knowingly, with love, like a guilt-offering.",
+      "hava_amina_blocked": "That God delights in the sufferer even if he did not accept the suffering with love (יכול, move 5)."
+    }
+  ],
+  "maskana": "On suffering: examine your deeds, then consider neglect of Torah; if neither, it is afflictions of love. Per Rabbi Yochanan these include even suffering that stops Torah study or prayer. They must be accepted with love; they bring offspring, long life and lasting Torah, and they cleanse a person of all his sins (kal vachomer from a slave's tooth and eye; Resh Lakish's covenant of salt)."
+}

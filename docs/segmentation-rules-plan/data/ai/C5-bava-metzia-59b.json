@@ -1,0 +1,350 @@
+{
+ "sugya_id": "C5-bava-metzia-59b",
+ "moves": [
+  {
+   "n": 1,
+   "sefaria_segments": [
+    "Bava Metzia 59a:12",
+    "Bava Metzia 59b:1"
+   ],
+   "start_aramaic": "תנן התם חתכו חוליות",
+   "end_aramaic": "וזה הוא תנור של עכנאי",
+   "start_english": "we learned in a mishna there (Kelim 5:10)",
+   "end_english": "known as the oven of akhnai.",
+   "speaker_layer": "tannaitic text",
+   "speaker": "Mishna Kelim 5:10 (Rabbi Eliezer vs. the Rabbis)",
+   "move_type": "mishnah",
+   "mechanism": "",
+   "function": "introduces",
+   "source_authority": "tannaitic",
+   "standing_position_after": "Dispute: Rabbi Eliezer holds the segmented oven pure; the Rabbis hold it impure. It is called the oven of akhnai.",
+   "ambiguity_flag": "",
+   "explanation": "תנן התם brings a mishna from another tractate as the base text. וזה הוא תנור של עכנאי is the mishna's own closing line, so it belongs to this move even though Sefaria puts it in the next segment."
+  },
+  {
+   "n": 2,
+   "sefaria_segments": [
+    "Bava Metzia 59b:1"
+   ],
+   "start_aramaic": "מאי עכנאי",
+   "end_aramaic": "מאי עכנאי",
+   "start_english": "What is the relevance of akhnai",
+   "end_english": "in this context?",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "probe",
+   "mechanism": "meaning of a word (מאי)",
+   "function": "probes",
+   "source_authority": "stam",
+   "standing_position_after": "Same dispute; the name akhnai is asked about.",
+   "ambiguity_flag": "",
+   "explanation": "מאי asks for the sense of a term in the mishna; it is a probe, not an objection."
+  },
+  {
+   "n": 3,
+   "sefaria_segments": [
+    "Bava Metzia 59b:1"
+   ],
+   "start_aramaic": "אמר רב יהודה אמר שמואל",
+   "end_aramaic": "כעכנא זו וטמאוהו",
+   "start_english": "Rav Yehuda said that Shmuel said",
+   "end_english": "and deemed it impure.",
+   "speaker_layer": "named memra",
+   "speaker": "Shmuel, transmitted by Rav Yehuda",
+   "move_type": "memra",
+   "mechanism": "perusha (explaining a term)",
+   "function": "introduces",
+   "source_authority": "amoraic",
+   "standing_position_after": "The Rabbis surrounded the oven with arguments like a coiled snake and declared it impure.",
+   "ambiguity_flag": "",
+   "explanation": "A chained memra that answers the probe and also frames the story to come: the majority's ruling of impurity."
+  },
+  {
+   "n": 4,
+   "sefaria_segments": [
+    "Bava Metzia 59b:1"
+   ],
+   "start_aramaic": "תנא באותו היום השיב",
+   "end_aramaic": "ולא קיבלו הימנו",
+   "start_english": "The Sages taught: On that day",
+   "end_english": "did not accept his explanations from him.",
+   "speaker_layer": "tannaitic text",
+   "speaker": "baraita (תנא)",
+   "move_type": "ma'aseh",
+   "mechanism": "",
+   "function": "introduces",
+   "source_authority": "tannaitic",
+   "standing_position_after": "Rabbi Eliezer brought every argument, but the majority did not accept them; the oven stands impure.",
+   "ambiguity_flag": "",
+   "explanation": "תנא opens a baraita that narrates what happened on that day; it is a ma'aseh in tannaitic form. The reasoned arguments are summarized and rejected in one line, setting up the appeal to signs."
+  },
+  {
+   "n": 5,
+   "sefaria_segments": [
+    "Bava Metzia 59b:2"
+   ],
+   "start_aramaic": "אמר להם אם הלכה כמותי",
+   "end_aramaic": "מאה אמה ואמרי לה ארבע מאות אמה",
+   "start_english": "Rabbi Eliezer said to them",
+   "end_english": "and some say four hundred cubits.",
+   "speaker_layer": "tannaitic text",
+   "speaker": "Rabbi Eliezer",
+   "move_type": "re'aya",
+   "mechanism": "sign (miracle)",
+   "function": "supports",
+   "source_authority": "tannaitic",
+   "standing_position_after": "Rabbi Eliezer offers a miracle as proof: the carob is uprooted.",
+   "ambiguity_flag": "ואמרי לה records a variant only of the distance (100 or 400 cubits); not tracked as a separate branch.",
+   "explanation": "אם הלכה כמותי ... יוכיח is an offer of proof, followed by the sign. Each proof is paired with a rejection, so each is its own move."
+  },
+  {
+   "n": 6,
+   "sefaria_segments": [
+    "Bava Metzia 59b:2"
+   ],
+   "start_aramaic": "אמרו לו אין מביאין ראיה מן החרוב",
+   "end_aramaic": "אין מביאין ראיה מן החרוב",
+   "start_english": "The Rabbis said to him",
+   "end_english": "proof from the carob tree.",
+   "speaker_layer": "tannaitic text",
+   "speaker": "the Rabbis",
+   "move_type": "dchiya",
+   "mechanism": "rejection of the type of evidence",
+   "function": "deflects",
+   "source_authority": "tannaitic",
+   "standing_position_after": "The carob proof is set aside; the majority ruling stands.",
+   "ambiguity_flag": "",
+   "explanation": "אין מביאין ראיה rejects the evidence without engaging its content: a carob is not a valid source for halakha."
+  },
+  {
+   "n": 7,
+   "sefaria_segments": [
+    "Bava Metzia 59b:2"
+   ],
+   "start_aramaic": "חזר ואמר להם אם הלכה כמותי אמת המים",
+   "end_aramaic": "חזרו אמת המים לאחוריהם",
+   "start_english": "Rabbi Eliezer then said to them",
+   "end_english": "flowing in the opposite direction.",
+   "speaker_layer": "tannaitic text",
+   "speaker": "Rabbi Eliezer",
+   "move_type": "re'aya",
+   "mechanism": "sign (miracle)",
+   "function": "supports",
+   "source_authority": "tannaitic",
+   "standing_position_after": "A second miracle as proof: the stream flows backward.",
+   "ambiguity_flag": "",
+   "explanation": "חזר ואמר להם marks a fresh attempt with the same formula."
+  },
+  {
+   "n": 8,
+   "sefaria_segments": [
+    "Bava Metzia 59b:2"
+   ],
+   "start_aramaic": "אמרו לו אין מביאין ראיה מאמת המים",
+   "end_aramaic": "אין מביאין ראיה מאמת המים",
+   "start_english": "They said to him",
+   "end_english": "proof from a stream.",
+   "speaker_layer": "tannaitic text",
+   "speaker": "the Rabbis",
+   "move_type": "dchiya",
+   "mechanism": "rejection of the type of evidence",
+   "function": "deflects",
+   "source_authority": "tannaitic",
+   "standing_position_after": "The stream proof is set aside; the majority ruling stands.",
+   "ambiguity_flag": "",
+   "explanation": "Same rejection formula as move 6."
+  },
+  {
+   "n": 9,
+   "sefaria_segments": [
+    "Bava Metzia 59b:3"
+   ],
+   "start_aramaic": "חזר ואמר להם אם הלכה כמותי כותלי",
+   "end_aramaic": "הטו כותלי בית המדרש ליפול",
+   "start_english": "Rabbi Eliezer then said to them",
+   "end_english": "began to fall.",
+   "speaker_layer": "tannaitic text",
+   "speaker": "Rabbi Eliezer",
+   "move_type": "re'aya",
+   "mechanism": "sign (miracle)",
+   "function": "supports",
+   "source_authority": "tannaitic",
+   "standing_position_after": "A third miracle: the walls of the study hall begin to fall.",
+   "ambiguity_flag": "",
+   "explanation": "Third use of the חזר ואמר להם formula; the sign now touches the house of study itself."
+  },
+  {
+   "n": 10,
+   "sefaria_segments": [
+    "Bava Metzia 59b:3"
+   ],
+   "start_aramaic": "גער בהם רבי יהושע",
+   "end_aramaic": "אתם מה טיבכם",
+   "start_english": "Rabbi Yehoshua scolded the walls",
+   "end_english": "your involvement in this dispute?",
+   "speaker_layer": "tannaitic text",
+   "speaker": "Rabbi Yehoshua",
+   "move_type": "dchiya",
+   "mechanism": "rejection of the type of evidence (scholars, not walls, decide)",
+   "function": "deflects",
+   "source_authority": "tannaitic",
+   "standing_position_after": "Rabbi Yehoshua rejects the walls' role: halakha is decided by scholars debating each other.",
+   "ambiguity_flag": "This time the rejection is addressed to the walls, not to Rabbi Eliezer, and gives a reason; by function it is still a deflection of the proof.",
+   "explanation": "A change of speaker (Rabbi Yehoshua instead of 'they') and of addressee, but the same function as moves 6 and 8."
+  },
+  {
+   "n": 11,
+   "sefaria_segments": [
+    "Bava Metzia 59b:3"
+   ],
+   "start_aramaic": "לא נפלו מפני כבודו של רבי יהושע",
+   "end_aramaic": "ועדין מטין ועומדין",
+   "start_english": "The walls did not fall",
+   "end_english": "and they still remain leaning.",
+   "speaker_layer": "tannaitic text",
+   "speaker": "narrator",
+   "move_type": "ma'aseh",
+   "mechanism": "",
+   "function": "introduces",
+   "source_authority": "tannaitic",
+   "standing_position_after": "Stalemate on the third proof: the walls neither fall nor straighten; neither side's honor is set aside.",
+   "ambiguity_flag": "This narrative coda neither accepts nor fully rejects the proof; the function labels do not fit it well. It may be the baraita's voice or a stam addition; the text does not mark it.",
+   "explanation": "A narrated outcome, separate from Rabbi Yehoshua's words: it records that this proof was left hanging rather than dismissed, a softer result than moves 6 and 8."
+  },
+  {
+   "n": 12,
+   "sefaria_segments": [
+    "Bava Metzia 59b:4"
+   ],
+   "start_aramaic": "חזר ואמר להם אם הלכה כמותי מן השמים",
+   "end_aramaic": "שהלכה כמותו בכל מקום",
+   "start_english": "Rabbi Eliezer then said to them",
+   "end_english": "in every place that he expresses an opinion?",
+   "speaker_layer": "tannaitic text",
+   "speaker": "Rabbi Eliezer; a bat kol",
+   "move_type": "re'aya",
+   "mechanism": "heavenly voice (bat kol)",
+   "function": "supports",
+   "source_authority": "tannaitic",
+   "standing_position_after": "The strongest proof yet: a bat kol declares that the halakha follows Rabbi Eliezer everywhere.",
+   "ambiguity_flag": "",
+   "explanation": "Fourth חזר ואמר להם; the proof now comes from Heaven and states the halakha explicitly, which raises the stakes for the rejection that follows."
+  },
+  {
+   "n": 13,
+   "sefaria_segments": [
+    "Bava Metzia 59b:5"
+   ],
+   "start_aramaic": "עמד רבי יהושע על רגליו",
+   "end_aramaic": "ואמר לא בשמים היא",
+   "start_english": "Rabbi Yehoshua stood on his feet",
+   "end_english": "“It is not in heaven” (Deuteronomy 30:12).",
+   "speaker_layer": "tannaitic text",
+   "speaker": "Rabbi Yehoshua",
+   "move_type": "dchiya",
+   "mechanism": "derasha (Deuteronomy 30:12)",
+   "function": "deflects",
+   "source_authority": "tannaitic",
+   "standing_position_after": "Even a heavenly voice cannot decide halakha: 'It is not in heaven.'",
+   "ambiguity_flag": "By force this is decisive (the bat kol's proof is finally dismissed and the majority ruling holds), but it is not a תיובתא: there is no amora refuted by a tannaitic source and no תיובתא formula. Labeled as deflection of a proof.",
+   "explanation": "Rabbi Yehoshua answers the last proof with a verse. It deflects the evidence rather than arguing the oven question itself."
+  },
+  {
+   "n": 14,
+   "sefaria_segments": [
+    "Bava Metzia 59b:5"
+   ],
+   "start_aramaic": "מאי לא בשמים היא",
+   "end_aramaic": "מאי לא בשמים היא",
+   "start_english": "What is the relevance of the phrase",
+   "end_english": "in this context?",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "probe",
+   "mechanism": "meaning (מאי)",
+   "function": "probes",
+   "source_authority": "stam",
+   "standing_position_after": "Same position; the stam asks how the verse applies.",
+   "ambiguity_flag": "",
+   "explanation": "The stam steps out of the story to ask the sense of the verse Rabbi Yehoshua quoted."
+  },
+  {
+   "n": 15,
+   "sefaria_segments": [
+    "Bava Metzia 59b:5"
+   ],
+   "start_aramaic": "אמר רבי ירמיה שכבר נתנה תורה",
+   "end_aramaic": "בתורה אחרי רבים להטת",
+   "start_english": "Rabbi Yirmeya says",
+   "end_english": "is not ruled in accordance with his opinion.",
+   "speaker_layer": "named memra",
+   "speaker": "Rabbi Yirmeya",
+   "move_type": "memra",
+   "mechanism": "derasha (Exodus 23:2, אחרי רבים להטות)",
+   "function": "defends",
+   "source_authority": "amoraic",
+   "standing_position_after": "Because the Torah was given at Sinai and commands following the majority, a bat kol is disregarded and the halakha follows the majority against Rabbi Eliezer.",
+   "ambiguity_flag": "",
+   "explanation": "An amoraic memra answering the probe: it grounds Rabbi Yehoshua's deflection in a second verse and turns it into a principle."
+  },
+  {
+   "n": 16,
+   "sefaria_segments": [
+    "Bava Metzia 59b:5"
+   ],
+   "start_aramaic": "אשכחיה רבי נתן לאליהו",
+   "end_aramaic": "נצחוני בני נצחוני בני",
+   "start_english": "Rabbi Natan encountered Elijah",
+   "end_english": "My children have triumphed over Me.",
+   "speaker_layer": "stam",
+   "speaker": "Rabbi Natan and Eliyahu (narrated)",
+   "move_type": "ma'aseh",
+   "mechanism": "",
+   "function": "settles",
+   "source_authority": "stam",
+   "standing_position_after": "Settled: God Himself smiled and acknowledged that the Sages had prevailed; the majority ruling stands.",
+   "ambiguity_flag": "The story is in Aramaic and has no tannaitic marker, so it is read as a stam-narrated ma'aseh, though its characters are tannaim. Its function (confirming the outcome from Heaven) is not one of the dialectical moves in the taxonomy; 'settles' is the closest fit.",
+   "explanation": "אשכחיה opens a separate incident. It closes the arc: the voice from Heaven that supported Rabbi Eliezer is answered by Heaven's own acceptance of the majority."
+  }
+ ],
+ "arc": [
+  {
+   "claim": "Rabbi Eliezer's view (the oven is pure) can be established by signs.",
+   "true_until_move": 5,
+   "retired_by_move": 6,
+   "how": "dchiya: no proof from a carob"
+  },
+  {
+   "claim": "A stream's sign proves the halakha.",
+   "true_until_move": 7,
+   "retired_by_move": 8,
+   "how": "dchiya: no proof from a stream"
+  },
+  {
+   "claim": "The walls of the study hall prove the halakha.",
+   "true_until_move": 9,
+   "retired_by_move": 10,
+   "how": "dchiya by Rabbi Yehoshua, left as a standoff in move 11"
+  },
+  {
+   "claim": "A bat kol decides that the halakha follows Rabbi Eliezer.",
+   "true_until_move": 12,
+   "retired_by_move": 13,
+   "how": "dchiya: לא בשמים היא, grounded by Rabbi Yirmeya (move 15) in אחרי רבים להטות"
+  }
+ ],
+ "structural_events": [
+  "moves 5-13: four proof-and-rejection cycles (re'aya / dchiya)",
+  "move 11: third proof left as a standoff (walls still leaning), not a clean rejection",
+  "move 13: decisive rejection of the heavenly voice, by force though not by the term תיובתא",
+  "no אלא, no תיובתא, no קשיא, no תיקו"
+ ],
+ "chiddushim": [
+  {
+   "move": 15,
+   "chiddush": "Once the Torah was given at Sinai, halakha is decided by the majority of the Sages, and a bat kol carries no weight.",
+   "hava_amina_blocked": "That a clear sign from Heaven, and above all a bat kol stating the halakha, must decide a halakhic dispute."
+  }
+ ],
+ "maskana": "The halakha follows the majority (the oven is impure); miracles and even a bat kol do not decide halakha, and Heaven itself accepted this (נצחוני בני)."
+}

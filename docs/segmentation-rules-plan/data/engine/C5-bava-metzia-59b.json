@@ -1,0 +1,100 @@
+{
+  "sugya_id": "C5-bava-metzia-59b",
+  "engine": "gemara-blocks main @ b85da51, rules+grammar pipeline",
+  "segments": [
+    {
+      "ref": "Bava Metzia 59a:12",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.85,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "תנן",
+        "“we learned in a mishna” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"תנן\", \"“we learned in a mishna” (EN)\", \"“rabbi” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Bava Metzia 59b:1",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.75,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אמר רב",
+        "“the sages taught” (EN)",
+        "“the gemara asks” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר רב\", \"“the sages taught” (EN)\", \"“the gemara asks” (EN)\", \"“rabbi” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Bava Metzia 59b:2",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.54,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Marker: \"“rabbi” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Metzia 59b:3",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.54,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Marker: \"“rabbi” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Metzia 59b:4",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.54,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Marker: \"“rabbi” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Metzia 59b:5",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.88,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אמר רבי",
+        "אמר ליה",
+        "אמר רב",
+        "רמי",
+        "“the gemara asks” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר רבי\", \"אמר ליה\", \"אמר רב\", \"רמי\", \"“the gemara asks” (EN)\", \"“rabbi” (EN)\" Flow validity: 90%."
+    }
+  ]
+}

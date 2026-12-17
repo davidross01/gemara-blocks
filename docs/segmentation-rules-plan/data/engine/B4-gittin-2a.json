@@ -1,0 +1,361 @@
+{
+  "sugya_id": "B4-gittin-2a",
+  "engine": "gemara-blocks main @ b85da51, rules+grammar pipeline",
+  "segments": [
+    {
+      "ref": "Gittin 2a:6",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.88,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "מאי טעמא",
+        "“what is the reason” (EN)",
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Markers: \"מאי טעמא\", \"“what is the reason” (EN)\", \"“the gemara asks” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Gittin 2b:1",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.6,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 75%."
+    },
+    {
+      "ref": "Gittin 2b:2",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.66,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 90%."
+    },
+    {
+      "ref": "Gittin 2b:3",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": null,
+      "standingEffect": "defends",
+      "confidence": 0.54,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara answers” (EN)",
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Markers: \"“the gemara answers” (EN)\", \"“the gemara asks” (EN)\" Flow validity: 50%."
+    },
+    {
+      "ref": "Gittin 2b:4",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.66,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 90%."
+    },
+    {
+      "ref": "Gittin 2b:5",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": null,
+      "standingEffect": "defends",
+      "confidence": 0.54,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara answers” (EN)",
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Markers: \"“the gemara answers” (EN)\", \"“the gemara asks” (EN)\" Flow validity: 50%."
+    },
+    {
+      "ref": "Gittin 2b:6",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.74,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Marker: \"“the gemara asks” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Gittin 2b:7",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.58,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 70%."
+    },
+    {
+      "ref": "Gittin 2b:8",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": null,
+      "standingEffect": "defends",
+      "confidence": 0.58,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara answers” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"“the gemara answers” (EN)\", \"“rabbi” (EN)\" Flow validity: 50%."
+    },
+    {
+      "ref": "Gittin 3a:1",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.6,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 75%."
+    },
+    {
+      "ref": "Gittin 3a:2",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.74,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Marker: \"“the gemara asks” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Gittin 3a:3",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.7,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אמר מר",
+        "“the gemara answers” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר מר\", \"“the gemara answers” (EN)\", \"“rabbi” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Gittin 3a:4",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": null,
+      "standingEffect": "defends",
+      "confidence": 0.54,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara answers” (EN)",
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Markers: \"“the gemara answers” (EN)\", \"“the gemara asks” (EN)\" Flow validity: 50%."
+    },
+    {
+      "ref": "Gittin 3a:5",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.74,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Marker: \"“the gemara asks” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Gittin 3a:6",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": "tannai_hi",
+      "standingEffect": "defends",
+      "confidence": 0.84,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "“in accordance with the opinion of” (EN)",
+        "“the gemara answers” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"“in accordance with the opinion of” (EN)\", \"“the gemara answers” (EN)\", \"“rabbi” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Gittin 3a:7",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.78,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "אמר מר",
+        "“the gemara answers” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר מר\", \"“the gemara answers” (EN)\", \"“rabbi” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Gittin 3a:8",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": null,
+      "standingEffect": "defends",
+      "confidence": 0.7,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "מאי טעמא",
+        "אמר לך",
+        "“could have said to you” (EN)",
+        "“what is the reason” (EN)",
+        "“the gemara answers” (EN)"
+      ],
+      "reasoning": "Markers: \"מאי טעמא\", \"אמר לך\", \"“could have said to you” (EN)\", \"“what is the reason” (EN)\", \"“the gemara answers” (EN)\" Flow validity: 50%."
+    },
+    {
+      "ref": "Gittin 3a:9",
+      "category": "PIVOT",
+      "moveType": "ela_pivot",
+      "mechanism": null,
+      "standingEffect": "replaces",
+      "confidence": 0.72,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אלא",
+        "“the gemara answers” (EN)",
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Markers: \"אלא\", \"“the gemara answers” (EN)\", \"“the gemara asks” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Gittin 3a:10",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": null,
+      "standingEffect": "defends",
+      "confidence": 0.7,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara answers” (EN)",
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Markers: \"“the gemara answers” (EN)\", \"“the gemara asks” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Gittin 3a:11",
+      "category": "QUESTION",
+      "moveType": "probe",
+      "mechanism": "redundancy",
+      "standingEffect": "challenges",
+      "confidence": 0.88,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "מאי טעמא",
+        "שמע מינה",
+        "למה לי",
+        "אמר לך",
+        "“could have said to you” (EN)",
+        "“what is the reason” (EN)",
+        "“the gemara answers” (EN)",
+        "“the gemara asks” (EN)",
+        "“why do i need” (EN)",
+        "“conclude from” (EN)"
+      ],
+      "reasoning": "Markers: \"מאי טעמא\", \"שמע מינה\", \"למה לי\", \"אמר לך\", \"“could have said to you” (EN)\", \"“what is the reason” (EN)\", \"“the gemara answers” (EN)\", \"“the gemara asks” (EN)\", \"“why do i need” (EN)\", \"“conclude from” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Gittin 3a:12",
+      "category": "PIVOT",
+      "moveType": "ela_pivot",
+      "mechanism": null,
+      "standingEffect": "replaces",
+      "confidence": 0.72,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אלא",
+        "“the gemara answers” (EN)",
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Markers: \"אלא\", \"“the gemara answers” (EN)\", \"“the gemara asks” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Gittin 3a:13",
+      "category": "QUESTION",
+      "moveType": "dchiya",
+      "mechanism": "dchiya",
+      "standingEffect": "challenges",
+      "confidence": 0.84,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "מי דמי"
+      ],
+      "reasoning": "Marker: \"מי דמי\" Flow validity: 90%."
+    },
+    {
+      "ref": "Gittin 3a:14",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.58,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 70%."
+    },
+    {
+      "ref": "Gittin 3a:15",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": null,
+      "standingEffect": "defends",
+      "confidence": 0.71,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אמר לך",
+        "“could have said to you” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר לך\", \"“could have said to you” (EN)\" Flow validity: 50%."
+    }
+  ]
+}

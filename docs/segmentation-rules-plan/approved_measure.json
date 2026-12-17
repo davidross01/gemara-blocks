@@ -1,0 +1,164 @@
+{
+ "baseline": {
+  "narrow": [],
+  "blocks": 163,
+  "label_agree": 73,
+  "label_pct": 28.0,
+  "boundary_recall": 58.6,
+  "inner_found": 0,
+  "inner_total": 108,
+  "boundary_precision": 100.0,
+  "merged_full": 0,
+  "merged_part": 0,
+  "merged": 76,
+  "speaker_agree": 72.0
+ },
+ "doc, all rules as written": {
+  "narrow": [],
+  "blocks": 311,
+  "label_agree": 137,
+  "label_pct": 52.5,
+  "boundary_recall": 87.0,
+  "inner_found": 74,
+  "inner_total": 108,
+  "boundary_precision": 76.2,
+  "merged_full": 48,
+  "merged_part": 8,
+  "merged": 76,
+  "speaker_agree": 75.9
+ },
+ "approved, as written": {
+  "narrow": [],
+  "blocks": 311,
+  "label_agree": 137,
+  "label_pct": 52.5,
+  "boundary_recall": 87.0,
+  "inner_found": 74,
+  "inner_total": 108,
+  "boundary_precision": 76.2,
+  "merged_full": 48,
+  "merged_part": 8,
+  "merged": 76,
+  "speaker_agree": 75.9
+ },
+ "approved + N1": {
+  "narrow": [
+   "N1"
+  ],
+  "blocks": 303,
+  "label_agree": 138,
+  "label_pct": 52.9,
+  "boundary_recall": 86.6,
+  "inner_found": 73,
+  "inner_total": 108,
+  "boundary_precision": 77.9,
+  "merged_full": 48,
+  "merged_part": 8,
+  "merged": 76,
+  "speaker_agree": 75.9
+ },
+ "approved + N2": {
+  "narrow": [
+   "N2"
+  ],
+  "blocks": 309,
+  "label_agree": 137,
+  "label_pct": 52.5,
+  "boundary_recall": 87.0,
+  "inner_found": 74,
+  "inner_total": 108,
+  "boundary_precision": 76.7,
+  "merged_full": 48,
+  "merged_part": 8,
+  "merged": 76,
+  "speaker_agree": 75.9
+ },
+ "approved + N3": {
+  "narrow": [
+   "N3"
+  ],
+  "blocks": 303,
+  "label_agree": 137,
+  "label_pct": 52.5,
+  "boundary_recall": 87.0,
+  "inner_found": 74,
+  "inner_total": 108,
+  "boundary_precision": 78.2,
+  "merged_full": 48,
+  "merged_part": 8,
+  "merged": 76,
+  "speaker_agree": 75.9
+ },
+ "approved + N5": {
+  "narrow": [
+   "N5"
+  ],
+  "blocks": 308,
+  "label_agree": 136,
+  "label_pct": 52.1,
+  "boundary_recall": 87.0,
+  "inner_found": 74,
+  "inner_total": 108,
+  "boundary_precision": 76.9,
+  "merged_full": 48,
+  "merged_part": 8,
+  "merged": 76,
+  "speaker_agree": 75.9
+ },
+ "approved + N6": {
+  "narrow": [
+   "N6"
+  ],
+  "blocks": 304,
+  "label_agree": 137,
+  "label_pct": 52.5,
+  "boundary_recall": 86.6,
+  "inner_found": 73,
+  "inner_total": 108,
+  "boundary_precision": 77.6,
+  "merged_full": 47,
+  "merged_part": 8,
+  "merged": 76,
+  "speaker_agree": 75.9
+ },
+ "APPROVED (all narrowings)": {
+  "narrow": [
+   "N1",
+   "N2",
+   "N3",
+   "N5",
+   "N6"
+  ],
+  "blocks": 283,
+  "label_agree": 137,
+  "label_pct": 52.5,
+  "boundary_recall": 86.2,
+  "inner_found": 72,
+  "inner_total": 108,
+  "boundary_precision": 83.0,
+  "merged_full": 47,
+  "merged_part": 8,
+  "merged": 76,
+  "speaker_agree": 75.9
+ },
+ "approved + B5 (if settled)": {
+  "narrow": [
+   "N1",
+   "N2",
+   "N3",
+   "N5",
+   "N6"
+  ],
+  "blocks": 283,
+  "label_agree": 138,
+  "label_pct": 52.9,
+  "boundary_recall": 86.2,
+  "inner_found": 72,
+  "inner_total": 108,
+  "boundary_precision": 83.0,
+  "merged_full": 47,
+  "merged_part": 8,
+  "merged": 76,
+  "speaker_agree": 75.9
+ }
+}

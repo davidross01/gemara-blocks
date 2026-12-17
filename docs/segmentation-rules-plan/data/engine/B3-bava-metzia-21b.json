@@ -1,0 +1,260 @@
+{
+  "sugya_id": "B3-bava-metzia-21b",
+  "engine": "gemara-blocks main @ b85da51, rules+grammar pipeline",
+  "segments": [
+    {
+      "ref": "Bava Metzia 21b:1",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.78,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“abaye said” (EN)",
+        "“rava said” (EN)"
+      ],
+      "reasoning": "Markers: \"“abaye said” (EN)\", \"“rava said” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Bava Metzia 21b:2",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.66,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Metzia 21b:3",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.66,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Metzia 21b:4",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.84,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“abaye said” (EN)",
+        "“rava said” (EN)"
+      ],
+      "reasoning": "Markers: \"“abaye said” (EN)\", \"“rava said” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Metzia 21b:5",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.66,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Metzia 21b:6",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.9,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "תא שמע",
+        "אמר רב",
+        "“the gemara asks” (EN)",
+        "“come and hear” (EN)",
+        "“apparently” (EN)"
+      ],
+      "reasoning": "Markers: \"תא שמע\", \"אמר רב\", \"“the gemara asks” (EN)\", \"“come and hear” (EN)\", \"“apparently” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Metzia 21b:7",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.84,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "תא שמע",
+        "“the gemara asks” (EN)",
+        "“come and hear” (EN)",
+        "“apparently” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"תא שמע\", \"“the gemara asks” (EN)\", \"“come and hear” (EN)\", \"“apparently” (EN)\", \"“rabbi” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Bava Metzia 21b:8",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.84,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "תא שמע",
+        "“the gemara asks” (EN)",
+        "“come and hear” (EN)",
+        "“apparently” (EN)"
+      ],
+      "reasoning": "Markers: \"תא שמע\", \"“the gemara asks” (EN)\", \"“come and hear” (EN)\", \"“apparently” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Bava Metzia 21b:9",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.84,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "תא שמע",
+        "“the gemara asks” (EN)",
+        "“come and hear” (EN)",
+        "“apparently” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"תא שמע\", \"“the gemara asks” (EN)\", \"“come and hear” (EN)\", \"“apparently” (EN)\", \"“rabbi” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Bava Metzia 21b:10",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.79,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אמר רבי",
+        "תא שמע",
+        "אמר רב",
+        "“come and hear” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר רבי\", \"תא שמע\", \"אמר רב\", \"“come and hear” (EN)\", \"“rabbi” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Bava Metzia 21b:11",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.79,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אמר רבי",
+        "תא שמע",
+        "אמר רב",
+        "“come and hear” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר רבי\", \"תא שמע\", \"אמר רב\", \"“come and hear” (EN)\", \"“rabbi” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Bava Metzia 21b:12",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.7,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara asks” (EN)",
+        "“apparently” (EN)"
+      ],
+      "reasoning": "Markers: \"“the gemara asks” (EN)\", \"“apparently” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Metzia 21b:13",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.95,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "תא שמע",
+        "“come and hear” (EN)"
+      ],
+      "reasoning": "Markers: \"תא שמע\", \"“come and hear” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Metzia 21b:14",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": "distinction",
+      "standingEffect": "defends",
+      "confidence": 0.85,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "לא קשיא",
+        "קשיא"
+      ],
+      "reasoning": "Markers: \"לא קשיא\", \"קשיא\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Metzia 21b:15",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.86,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אמר רבי",
+        "אמר רב",
+        "איני",
+        "קשיא",
+        "אלא",
+        "“apparently” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר רבי\", \"אמר רב\", \"איני\", \"קשיא\", \"אלא\", \"“apparently” (EN)\", \"“rabbi” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Metzia 21b:16",
+      "category": "QUESTION",
+      "moveType": "probe",
+      "mechanism": "reductio",
+      "standingEffect": "challenges",
+      "confidence": 0.85,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אי הכי",
+        "אמר רב",
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Markers: \"אי הכי\", \"אמר רב\", \"“the gemara asks” (EN)\" Flow validity: 90%."
+    }
+  ]
+}

@@ -1,0 +1,668 @@
+[
+ {
+  "id": "A1",
+  "part": "A",
+  "cells": [
+   "New block when a named sage starts speaking: אמר רב פפא, רבא אמר. Not when the name is part of a chain of transmission (אמר רבי יוחנן משום, דאמר).",
+   "One block, Probe:\nאי הכי אפילו רישא נמי אמר רב פפא תאנה עם נפילתה נמאסת\nThe Gemara asks: If so, then even in the first clause as well, it should be prohibited to take the fruit that fell from the fig tree. Rav Pappa said: A fig becomes disgusting with its fall from the tree. Even if the fruit can be …",
+   "[1] Kushya: אי הכי אפילו רישא נמי\n[2] Terutz: אמר רב פפא תאנה עם נפילתה נמאסת",
+   "Cuts 27 places; 12 are where the AI starts a new move and 15 are not. Splits 11 of the 76 two-move segments. With all other rules on, it adds 3 labels that match the AI."
+  ],
+  "url": "https://www.sefaria.org/Bava_Metzia_21b:16",
+  "plain": "Most two-move segments in the test are a question followed by a named Amora's answer in the same Sefaria line. I suggest Change: keep it, but leave a dispute (X אמר … וY אמר) as one block, since 15 of its 27 cuts fall where the AI saw no new move.",
+  "stands": "Bava Metzia 21b:16 as the app has it now: one block, labelled Probe.\nאי הכי אפילו רישא נמי אמר רב פפא תאנה עם נפילתה נמאסת\nThe Gemara asks: If so, then even in the first clause as well, it should be prohibited to take the fruit that fell from the fig tree. Rav Pappa said: A fig becomes disgusting with its fall from the tree. Even if the fruit can be attributed to the tree of origin, since it is no longer fit for consumption, the owner would not want the fruit and consequently renounces his ownership of it.",
+  "changed": "With this rule (and the others):\n[1] Kushya: אי הכי אפילו רישא נמי\n[2] Terutz: אמר רב פפא תאנה עם נפילתה נמאסת\nThe AI cut it as: kushya (“אי הכי אפילו רישא נמי”); terutz (“אמר רב פפא תאנה”).\nCuts 27 places; 12 are where the AI starts a new move and 15 are not. Splits 11 of the 76 two-move segments. With all other rules on, it adds 3 labels that match the AI.\nPlaces where it cut and the AI did not, for example: Bava Metzia 59b:3: רבי יהושע; Berakhot 23b:9: אמר רב ששת תיובתא.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "A2",
+  "part": "A",
+  "cells": [
+   "New block at a turn of dialogue: אמר ליה, אמרו לו, אמר להו, אמר לך, אמרי.",
+   "One block, Terutz:\nורבא מאי טעמא לא אמר כרבה אמר לך מי קתני בפני נכתב לשמה בפני נחתם לשמה\nAfter clarifying the basic dispute, the Gemara discusses the reasons for each opinion. And as for Rava, what is the reason that he did not say like Rabba, that the reason the agent must declare: It was written in my presence and …",
+   "[1] Probe: ורבא מאי טעמא לא אמר כרבה\n[2] Terutz: אמר לך מי קתני בפני נכתב לשמה בפני נחתם לשמה",
+   "Cuts 28 places; 14 are where the AI starts a new move and 14 are not. Splits 7 of the 76 two-move segments. With all other rules on, it costs 2 labels that match the AI."
+  ],
+  "url": "https://www.sefaria.org/Gittin_3a:8",
+  "plain": "A reply inside a conversation is a new move even when no name is given. I suggest Change: skip ואמרי לה (\"some say\"), which only gives another version of the same statement, and two-word turns like אמר ליה that the next rule already cuts.",
+  "stands": "Gittin 3a:8 as the app has it now: one block, labelled Terutz.\nורבא מאי טעמא לא אמר כרבה אמר לך מי קתני בפני נכתב לשמה בפני נחתם לשמה\nAfter clarifying the basic dispute, the Gemara discusses the reasons for each opinion. And as for Rava, what is the reason that he did not say like Rabba, that the reason the agent must declare: It was written in my presence and it was signed in my presence, is due to the concern that the bill of divorce was not written for the woman’s sake? The Gemara answers that Rava could have said to you: Is it taught in the mishna that the agent must say: It was written in my presence for her sake, and it was signed in my presence for her sake? Since the agent does not testify that it was written for her sake, this indicates that the Sages did not institute the requirement that he state this declaration to ensure that it was written for her sake.",
+  "changed": "With this rule (and the others):\n[1] Probe: ורבא מאי טעמא לא אמר כרבה\n[2] Terutz: אמר לך מי קתני בפני נכתב לשמה בפני נחתם לשמה\nThe AI cut it as: probe (“ורבא מאי טעמא לא”); diyuk (“אמר לך מי קתני”).\nCuts 28 places; 14 are where the AI starts a new move and 14 are not. Splits 7 of the 76 two-move segments. With all other rules on, it costs 2 labels that match the AI.\nPlaces where it cut and the AI did not, for example: Sukkah 2b:4: אמרי משום קושיא דאביי; Sukkah 2b:1: אמרי ההוא ידיעה לדורות היא.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "A3",
+  "part": "A",
+  "cells": [
+   "New block at an objection or proof opener: מיתיבי, איתיביה, ורמינהו, תא שמע, איני, אלא מעתה, אי הכי, ותו, והא, והכתיב, והתניא, מתקיף לה, אמאי.",
+   "One block, Probe:\nמיתיבי ויקרא אלהים לאור יום אלמא אור יממא הוא הכי קאמר למאיר ובא קראו יום אלא מעתה ולחשך קרא לילה למחשיך ובא קרא לילה והא קיימא לן דעד צאת הכוכבים יממא הוא\nThe Gemara raises an objection: “And God called the or Day, and the darkness He called Night” (Genesis 1:5). Apparently, or is day. The Gemara rejects this proof as well. This is what the verse is saying: God called the advancing …",
+   "[1] Kushya: מיתיבי ויקרא אלהים לאור יום אלמא אור יממא הוא\n[2] Terutz: הכי קאמר למאיר ובא קראו יום\n[3] Kushya: אלא מעתה ולחשך קרא לילה למחשיך ובא קרא לילה\n[4] Probe: והא קיימא לן דעד צאת הכוכבים יממא הוא",
+   "Cuts 19 places; 4 are where the AI starts a new move and 15 are not. Splits 3 of the 76 two-move segments. With all other rules on, it adds 3 labels that match the AI."
+  ],
+  "url": "https://www.sefaria.org/Pesachim_2a:5",
+  "plain": "These words open a kushya, teyuvta or re'aya in your taxonomy (§3, §5). I suggest Change: keep the strong openers (מיתיבי, איתיביה, ורמינהו, תא שמע, אי הכי, אלא מעתה) and drop והא and אמאי, which cut inside a question already under way in most of the 15 places where the AI did not cut.",
+  "stands": "Pesachim 2a:5 as the app has it now: one block, labelled Probe.\nמיתיבי ויקרא אלהים לאור יום אלמא אור יממא הוא הכי קאמר למאיר ובא קראו יום אלא מעתה ולחשך קרא לילה למחשיך ובא קרא לילה והא קיימא לן דעד צאת הכוכבים יממא הוא\nThe Gemara raises an objection: “And God called the or Day, and the darkness He called Night” (Genesis 1:5). Apparently, or is day. The Gemara rejects this proof as well. This is what the verse is saying: God called the advancing light Day. As stated previously, the word or can also be a verb; in this context, God called the beginning of that which eventually brightens, Day. The Gemara challenges this explanation: However, if that is so, the continuation of the verse, “and the darkness He called Night,” should be understood to mean: He called the advancing darkness Night, even before it is actually dark. However, this cannot be the correct interpretation of the verse, as we maintain it is day until the emergence of the stars. Since the stars emerge only after the sky begins to darken, the advancing evening cannot be defined as part of the night.",
+  "changed": "With this rule (and the others):\n[1] Kushya: מיתיבי ויקרא אלהים לאור יום אלמא אור יממא הוא\n[2] Terutz: הכי קאמר למאיר ובא קראו יום\n[3] Kushya: אלא מעתה ולחשך קרא לילה למחשיך ובא קרא לילה\n[4] Probe: והא קיימא לן דעד צאת הכוכבים יממא הוא\nThe AI cut it as: kushya (“מיתיבי ויקרא אלהים לאור”); dchiya (“הכי קאמר למאיר ובא”); kushya (“אלא מעתה ולחשך קרא”).\nCuts 19 places; 4 are where the AI starts a new move and 15 are not. Splits 3 of the 76 two-move segments. With all other rules on, it adds 3 labels that match the AI.\nPlaces where it cut and the AI did not, for example: Pesachim 2a:7: והא כתיב הללוהו כל צבאיו; Bava Metzia 21b:10: והא לא ידע דנפל מיניה.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "A4",
+  "part": "A",
+  "cells": [
+   "New block at an answer opener: לא קשיא, הכא במאי עסקינן, חסורי מחסרא, תנאי היא, הא מני, לא צריכא, איכא בינייהו, הכי קאמר.",
+   "One block, Terutz:\nהשתא נמי אתי למגזייה חדא מתלת גאיז חדא מתרתי לא גאיז\nThe Gemara asks: Now too, with regard to the formula as it stands, he will come to shorten it by omitting either it was written in my presence or it was signed in my presence. The Gemara answers: He is likely to shorten it by …",
+   "[1] Kushya: השתא נמי אתי למגזייה\n[2] Terutz: חדא מתלת גאיז חדא מתרתי לא גאיז",
+   "Cuts 21 places; 12 are where the AI starts a new move and 9 are not. Splits 12 of the 76 two-move segments. With all other rules on, it adds 2 labels that match the AI."
+  ],
+  "url": "https://www.sefaria.org/Gittin_3a:10",
+  "plain": "These are the terutz mechanisms of §4. Weaker openers (אין, משום, כגון, חדא) are used only when Steinsaltz's English shows a new move there (rule A11). I suggest Keep.",
+  "stands": "Gittin 3a:10 as the app has it now: one block, labelled Terutz.\nהשתא נמי אתי למגזייה חדא מתלת גאיז חדא מתרתי לא גאיז\nThe Gemara asks: Now too, with regard to the formula as it stands, he will come to shorten it by omitting either it was written in my presence or it was signed in my presence. The Gemara answers: He is likely to shorten it by omitting one term out of three, such as: For her sake, from the three-term clause: It was written, in my presence, for her sake. However, he will not shorten his declaration by omitting one term of two. Consequently, when asked if it was written in his presence, he will answer with the full statement, and the same is true when he is asked if it was signed in his presence.",
+  "changed": "With this rule (and the others):\n[1] Kushya: השתא נמי אתי למגזייה\n[2] Terutz: חדא מתלת גאיז חדא מתרתי לא גאיז\nThe AI cut it as: kushya (“השתא נמי אתי למגזייה”); terutz (“חדא מתלת גאיז”).\nCuts 21 places; 12 are where the AI starts a new move and 9 are not. Splits 12 of the 76 two-move segments. With all other rules on, it adds 2 labels that match the AI.\nPlaces where it cut and the AI did not, for example: Bava Metzia 2b:2: לא צריכא; Bava Batra 2b:12: אין מחייבין אותו.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "A5",
+  "part": "A",
+  "cells": [
+   "New block at a deflection: דילמא, מי כתיב, מי דמי, התם, הא אמר, and before \"X שאני\" (\"X is different\"); also \"לא\" answering מאי לאו.",
+   "One block, Re'aya:\nתא שמע עיגולי דבילה וככרות של נחתום הרי אלו שלו אמאי והא לא ידע דנפל מיניה התם נמי אגב דיקירי מידע ידע בהו\nThe Gemara suggests: Come and hear a proof from the mishna: If one found round cakes of pressed figs or baker’s loaves, these belong to him. The Gemara asks: Why do they belong to the one who finds them; isn’t the owner unaware …",
+   "[1] Kushya: תא שמע עיגולי דבילה וככרות של נחתום הרי אלו שלו\n[2] Kushya: אמאי והא לא ידע דנפל מיניה\n[3] Dchiya: התם נמי אגב דיקירי מידע ידע בהו",
+   "Cuts 19 places; 12 are where the AI starts a new move and 7 are not. Splits 11 of the 76 two-move segments. With all other rules on, it adds 7 labels that match the AI."
+  ],
+  "url": "https://www.sefaria.org/Bava_Metzia_21b:8",
+  "plain": "A dchiya usually sits in the same Sefaria line as the proof it pushes away. I suggest Keep, with one Change: התם cuts too often when it only starts a comparison inside the same speaker's words.",
+  "stands": "Bava Metzia 21b:8 as the app has it now: one block, labelled Re'aya.\nתא שמע עיגולי דבילה וככרות של נחתום הרי אלו שלו אמאי והא לא ידע דנפל מיניה התם נמי אגב דיקירי מידע ידע בהו\nThe Gemara suggests: Come and hear a proof from the mishna: If one found round cakes of pressed figs or baker’s loaves, these belong to him. The Gemara asks: Why do they belong to the one who finds them; isn’t the owner unaware that they fell from him? Apparently, despair that is not conscious is considered despair. The Gemara rejects that proof: There too, it is not a case of unconscious despair. Since these items are heavy he knows that they fell, and it is reasonable to assume that shortly after they fell the owner became aware of his loss.",
+  "changed": "With this rule (and the others):\n[1] Kushya: תא שמע עיגולי דבילה וככרות של נחתום הרי אלו שלו\n[2] Kushya: אמאי והא לא ידע דנפל מיניה\n[3] Dchiya: התם נמי אגב דיקירי מידע ידע בהו\nThe AI cut it as: kushya (“תא שמע עיגולי דבילה”); dchiya (“התם נמי אגב דיקירי”).\nCuts 19 places; 12 are where the AI starts a new move and 7 are not. Splits 11 of the 76 two-move segments. With all other rules on, it adds 7 labels that match the AI.\nPlaces where it cut and the AI did not, for example: Kiddushin 2a:3: התם דתני האיש מקדש; Gittin 3a:13: התם ידעינן הכא בפני.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "A6",
+  "part": "A",
+  "cells": [
+   "New block at the pivot אלא, but not in אלא מעתה, אלא לאו, or after לא/אין/אינו (\"not X but Y\").",
+   "One block, Hava amina:\nאי הכי האי שרצו לעשות מחיצה שרצו לחצות מבעי ליה אלא מאי גודא בונין את הכותל בונין אותו מבעי ליה אי תנא אותו הוה אמינא במסיפס בעלמא קא משמע לן כותל:\nThe Gemara rejects this line of reasoning: If it is so that the term meḥitza means a division, the words: Who wished to make a division, are imprecise, as the tanna should have said: Who wished to divide. Rather, what is the …",
+   "[1] Kushya: אי הכי האי שרצו לעשות מחיצה שרצו לחצות מבעי ליה\n[2] Ela (pivot): אלא מאי גודא בונין את הכותל בונין אותו מבעי ליה\n[3] Hava amina: אי תנא אותו הוה אמינא במסיפס בעלמא\n[4] Chiddush: קא משמע לן כותל:",
+   "Cuts 9 places; 2 are where the AI starts a new move and 7 are not. Splits 2 of the 76 two-move segments. With all other rules on, it costs 1 label that match the AI."
+  ],
+  "url": "https://www.sefaria.org/Bava_Batra_2b:4",
+  "plain": "אלא that drops a whole line of reasoning is a turning point in §4, but most אלא in the text means \"but rather\" inside one statement. I suggest Change: cut only when אלא follows a kushya or a dchiya, since 7 of its 9 cuts fall where the AI saw none.",
+  "stands": "Bava Batra 2b:4 as the app has it now: one block, labelled Hava amina.\nאי הכי האי שרצו לעשות מחיצה שרצו לחצות מבעי ליה אלא מאי גודא בונין את הכותל בונין אותו מבעי ליה אי תנא אותו הוה אמינא במסיפס בעלמא קא משמע לן כותל:\nThe Gemara rejects this line of reasoning: If it is so that the term meḥitza means a division, the words: Who wished to make a division, are imprecise, as the tanna should have said: Who wished to divide. Rather, what is the meaning of the term meḥitza? A partition. The Gemara retorts: If so, the words: They build the wall, are imprecise, as the tanna should have said: They build it, since the wall and the partition are one and the same. The Gemara responds: Had the tanna taught: They build it, I would say that a mere partition of pegs [bimseifas] would suffice. He therefore teaches us that they build an actual wall, all in accordance with the regional custom.",
+  "changed": "With this rule (and the others):\n[1] Kushya: אי הכי האי שרצו לעשות מחיצה שרצו לחצות מבעי ליה\n[2] Ela (pivot): אלא מאי גודא בונין את הכותל בונין אותו מבעי ליה\n[3] Hava amina: אי תנא אותו הוה אמינא במסיפס בעלמא\n[4] Chiddush: קא משמע לן כותל:\nThe AI cut it as: kushya (“אי הכי האי שרצו”); kushya (“אלא מאי גודא”); hava amina (“אי תנא אותו הוה אמינא”); chiddush (“קא משמע לן כותל:”).\nCuts 9 places; 2 are where the AI starts a new move and 7 are not. Splits 2 of the 76 two-move segments. With all other rules on, it costs 1 label that match the AI.\nPlaces where it cut and the AI did not, for example: Sukkah 2a:9: אלא בצל דפנות; Sukkah 2a:12: אלא דירת קבע.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "A7",
+  "part": "A",
+  "cells": [
+   "New block at a hava amina or its answer: מהו דתימא, סלקא דעתך, סברוה, אי תנא … הוה אמינא, קא משמע לן.",
+   "One block, Hava amina:\nלא צריכא דקדים חד ורצייה לחבריה מהו דתימא מצי אמר ליה כי איתרצאי לך באוירא בתשמישתא לא איתרצאי לך קא משמע לן\nThe Gemara answers: No, it is necessary to state this halakha in a case where one of the partners went ahead and convinced the other that they should build a partition. Lest you say that the second can later say to the first when …",
+   "[1] Terutz: לא צריכא דקדים חד ורצייה לחבריה\n[2] Hava amina: מהו דתימא מצי\n[3] Chiddush: אמר ליה כי איתרצאי לך באוירא בתשמישתא לא איתרצאי לך\n[4] Chiddush: קא משמע לן",
+   "Cuts 9 places; 7 are where the AI starts a new move and 2 are not. Splits 5 of the 76 two-move segments. With all other rules on, it adds 1 label that match the AI."
+  ],
+  "url": "https://www.sefaria.org/Bava_Batra_2b:6",
+  "plain": "Hava amina and chiddush (§6) come as a pair, and Sefaria often keeps both in one line. I suggest Keep.",
+  "stands": "Bava Batra 2b:6 as the app has it now: one block, labelled Hava amina.\nלא צריכא דקדים חד ורצייה לחבריה מהו דתימא מצי אמר ליה כי איתרצאי לך באוירא בתשמישתא לא איתרצאי לך קא משמע לן\nThe Gemara answers: No, it is necessary to state this halakha in a case where one of the partners went ahead and convinced the other that they should build a partition. Lest you say that the second can later say to the first when the latter comes to begin construction: When I was persuaded by you to build a partition, it was with regard to the airspace. I agreed to the erection of a minimal barrier that would result in a loss of open space in the courtyard. But I was not persuaded by you with regard to the use of the courtyard. I did not agree to forfeit any usable space on the ground in my share of the courtyard for the building of a wall. To counter this, the mishna teaches us that since they agreed to make a partition, they must each contribute a part of the courtyard for the building of the wall.",
+  "changed": "With this rule (and the others):\n[1] Terutz: לא צריכא דקדים חד ורצייה לחבריה\n[2] Hava amina: מהו דתימא מצי\n[3] Chiddush: אמר ליה כי איתרצאי לך באוירא בתשמישתא לא איתרצאי לך\n[4] Chiddush: קא משמע לן\nThe AI cut it as: okimta (“לא צריכא דקדים חד”); hava amina (“מהו דתימא מצי אמר”); chiddush (“קא משמע לן”).\nCuts 9 places; 7 are where the AI starts a new move and 2 are not. Splits 5 of the 76 two-move segments. With all other rules on, it adds 1 label that match the AI.\nPlaces where it cut and the AI did not, for example: Pesachim 2a:8: קא משמע לן דאור דכוכבים נמי אור הוא למאי נפקא מינה; Kiddushin 2b:5: אי תנא קונה הוה אמינא אפילו בעל כרחה תנא האשה נקנית דמדעתה.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "A8",
+  "part": "A",
+  "cells": [
+   "New block right after a probe question: after מנא לן, מנא הני מילי, מאי טעמא, מאי בינייהו, היכי דמי, the answer becomes its own block.",
+   "One block, Kushya:\nוכסף מנא לן גמר קיחה קיחה משדה עפרון כתיב הכא כי יקח איש אשה וכתיב התם נתתי כסף השדה קח ממני\nThe Gemara continues its explanation: And from where do we derive that betrothal is accomplished by means of giving money? It is derived by means of a verbal analogy between the term expressing taking stated with regard to …",
+   "[1] Probe: וכסף מנא לן\n[2] Terutz: גמר קיחה קיחה משדה עפרון כתיב הכא כי יקח איש אשה וכתיב\n[3] Dchiya: התם נתתי כסף השדה קח ממני",
+   "Cuts 4 places; 4 are where the AI starts a new move and 0 are not. Splits 4 of the 76 two-move segments. With all other rules on, it changes no label's match with the AI."
+  ],
+  "url": "https://www.sefaria.org/Kiddushin_2a:4",
+  "plain": "The probe and its answer are two moves (§2). I suggest Keep.",
+  "stands": "Kiddushin 2a:4 as the app has it now: one block, labelled Kushya.\nוכסף מנא לן גמר קיחה קיחה משדה עפרון כתיב הכא כי יקח איש אשה וכתיב התם נתתי כסף השדה קח ממני\nThe Gemara continues its explanation: And from where do we derive that betrothal is accomplished by means of giving money? It is derived by means of a verbal analogy between the term expressing taking stated with regard to betrothal and from the term expressing taking with regard to the field of Ephron. How so? It is written here, with regard to marriage: “When a man takes a woman” (Deuteronomy 24:1), and it is written there, concerning Abraham’s purchase of the field of the Cave of Machpelah from Ephron the Hittite: “I will give money for the field; take it from me” (Genesis 23:13). This verbal analogy teaches that just as Ephron’s field was acquired with money, so too, a woman can be acquired with money.",
+  "changed": "With this rule (and the others):\n[1] Probe: וכסף מנא לן\n[2] Terutz: גמר קיחה קיחה משדה עפרון כתיב הכא כי יקח איש אשה וכתיב\n[3] Dchiya: התם נתתי כסף השדה קח ממני\nThe AI cut it as: probe (“וכסף מנא לן”); derasha (“גמר קיחה קיחה משדה עפרון”).\nCuts 4 places; 4 are where the AI starts a new move and 0 are not. Splits 4 of the 76 two-move segments. With all other rules on, it changes no label's match with the AI.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "A9",
+  "part": "A",
+  "cells": [
+   "New block at a closing word: שמע מינה, תיובתא, קשיא, תיקו. Not when a named sage says it (אמר רב ששת תיובתא stays whole).",
+   "One block, Teyuvta:\nאלא לאו תפילין ותיובתא דרבא אמר רב ששת תיובתא\nRather, is it not so that the baraita that states: Matters which I permitted you to do here, I prohibited you from doing there, is referring to phylacteries, and the a fortiori inference that cannot be refuted is similarly …",
+   "[1] Ela (pivot): אלא לאו תפילין\n[2] Teyuvta: ותיובתא דרבא\n[3] Teyuvta: אמר רב ששת תיובתא",
+   "Cuts 6 places; 3 are where the AI starts a new move and 3 are not. Splits 3 of the 76 two-move segments. With all other rules on, it adds 3 labels that match the AI."
+  ],
+  "url": "https://www.sefaria.org/Berakhot_23b:9",
+  "plain": "A closing ruling is its own move in §8. I suggest Keep.",
+  "stands": "Berakhot 23b:9 as the app has it now: one block, labelled Teyuvta.\nאלא לאו תפילין ותיובתא דרבא אמר רב ששת תיובתא\nRather, is it not so that the baraita that states: Matters which I permitted you to do here, I prohibited you from doing there, is referring to phylacteries, and the a fortiori inference that cannot be refuted is similarly referring to phylacteries. And the refutation of that which Rava says that Rav Sheshet says, that the baraita is in accordance with the opinion of Beit Shammai, is indeed a conclusive refutation.",
+  "changed": "With this rule (and the others):\n[1] Ela (pivot): אלא לאו תפילין\n[2] Teyuvta: ותיובתא דרבא\n[3] Teyuvta: אמר רב ששת תיובתא\nThe AI cut it as: ela-pivot (“אלא לאו תפילין”); teyuvta (“ותיובתא דרבא אמר רב ששת”).\nCuts 6 places; 3 are where the AI starts a new move and 3 are not. Splits 3 of the 76 two-move segments. With all other rules on, it adds 3 labels that match the AI.\nPlaces where it cut and the AI did not, for example: Gittin 3a:11: שמע מינה בעינן לשמה; Bava Metzia 21b:15: קשיא דקתני בזיתים ובחרובים אסור.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "A10",
+  "part": "A",
+  "cells": [
+   "New block where a source is brought in: כדתניא, ותני עלה, תנו רבנן, תלמוד לומר, אל תקרי, כדרב…",
+   "One block, Re'aya:\nתא שמע החלונות בין מלמעלה בין מלמטה ובין מכנגדן ארבע אמות ותני עלה מלמעלן כדי שלא יציץ ויראה מלמטן כדי שלא יעמוד ויראה מכנגדן כדי שלא יאפיל\nThe Gemara further suggests: Come and hear another proof that damage caused by sight is called damage from what is taught in a mishna (22a): One who desires to build a wall opposite the windows of a neighbor’s house must distance …",
+   "[1] Kushya: תא שמע החלונות בין מלמעלה בין מלמטה ובין מכנגדן ארבע אמות\n[2] Mishnah / Baraita: ותני עלה מלמעלן כדי שלא יציץ ויראה מלמטן כדי שלא יעמוד ויראה מכנגדן כדי שלא יאפיל",
+   "Cuts 9 places; 6 are where the AI starts a new move and 3 are not. Splits 6 of the 76 two-move segments. With all other rules on, it adds 1 label that match the AI."
+  ],
+  "url": "https://www.sefaria.org/Bava_Batra_2b:15",
+  "plain": "The Gemara bringing a baraita or a verse in the middle of a line is a new move. I suggest Keep.",
+  "stands": "Bava Batra 2b:15 as the app has it now: one block, labelled Re'aya.\nתא שמע החלונות בין מלמעלה בין מלמטה ובין מכנגדן ארבע אמות ותני עלה מלמעלן כדי שלא יציץ ויראה מלמטן כדי שלא יעמוד ויראה מכנגדן כדי שלא יאפיל\nThe Gemara further suggests: Come and hear another proof that damage caused by sight is called damage from what is taught in a mishna (22a): One who desires to build a wall opposite the windows of a neighbor’s house must distance the wall four cubits from the windows, whether above, below, or opposite. And a baraita is taught with regard to that mishna: Concerning the requirement of a distance above, the wall must be high enough so that one cannot peer into the window and see into the window; concerning the requirement of a distance below, the wall must be low so that he will not be able to stand on top of it and see into the window; and concerning the requirement of a distance opposite, one must distance the wall from the windows so that it will not darken his neighbor’s house by blocking the light that enters the house through the window. This indicates that there is a concern about the damage caused by exposure to the gaze of others.",
+  "changed": "With this rule (and the others):\n[1] Kushya: תא שמע החלונות בין מלמעלה בין מלמטה ובין מכנגדן ארבע אמות\n[2] Mishnah / Baraita: ותני עלה מלמעלן כדי שלא יציץ ויראה מלמטן כדי שלא יעמוד ויראה מכנגדן כדי שלא יאפיל\nThe AI cut it as: kushya (“תא שמע החלונות בין מלמעלה”); baraita (“ותני עלה מלמעלן כדי”).\nCuts 9 places; 6 are where the AI starts a new move and 3 are not. Splits 6 of the 76 two-move segments. With all other rules on, it adds 1 label that match the AI.\nPlaces where it cut and the AI did not, for example: Bava Metzia 21b:9: וכדרבי יצחק; Berakhot 5a:17: תלמוד לומר ומתורתך תלמדנו.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "A11",
+  "part": "A",
+  "cells": [
+   "Check the cut against Steinsaltz's English: weaker cut words are used only as many times as the English has lead-ins (\"The Gemara asks\", \"Rava said:\") in that segment.",
+   "Not used.",
+   "See A4: אין, משום, כגון and חדא cut only where the English shows a new move.",
+   "No cuts of its own: it lets weaker words cut. Without it, 6 fewer of the AI's mid-segment starts are found and 5 fewer labels match the AI."
+  ],
+  "url": "https://www.sefaria.org/Gittin_3a:10",
+  "plain": "This lets the app use doubtful words like משום or חדא only where the English shows a new move. It needs no AI: the lead-ins are part of the Sefaria text. I suggest Keep.",
+  "stands": "The app never splits a Sefaria segment, so the English plays no part in where blocks start.",
+  "changed": "No cuts of its own: it lets weaker words cut. Without it, 6 fewer of the AI's mid-segment starts are found and 5 fewer labels match the AI.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "A12",
+  "part": "A",
+  "cells": [
+   "Give each block its own English: the live app gets Sefaria's English with bold for the literal translation of the Aramaic, so the bold words can be lined up with the Aramaic of each block.",
+   "The whole segment's English under one block.",
+   "[1] אי הכי אפילו רישא נמי\nIf so, then even in the first clause as well… (bold: אי הכי … if so)\n[2] אמר רב פפא תאנה עם נפילתה נמאסת\nRav Pappa said: A fig becomes disgusting with its fall…",
+   "Not measured: the test files have no bold."
+  ],
+  "url": "https://www.sefaria.org/Bava_Metzia_21b:16",
+  "plain": "Today a split block could only show the English of the whole segment. The test files had the English without bold, so this rule is not measured. I suggest Keep, and checking it on a few segments once it is built.",
+  "stands": "Bava Metzia 21b:16 today: one block with the whole English.",
+  "changed": "After: each block shows the English whose bold words translate its own Aramaic.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "B1",
+  "part": "B",
+  "cells": [
+   "The opening words count most: a marker in the first three words of a block outweighs one further in (markers further in count 40%, except closing words at the end).",
+   "Memra:\nוהיינו דרבי שמעון בן לקיש דאמר רבי שמעון בן לקיש נאמר ברית במלח ונאמר ברית ביסורין נאמר ברית במלח דכתיב ולא תשבית מלח ברית ונאמר ברית ביסורין דכתיב אלה דברי הברית מה ברית האמור במלח מלח ממתקת את הבשר אף ברית האמור ביסורין יסורין ממרקין כל עונותיו של אדם:\nAnd that is the statement of Rabbi Shimon ben Lakish, as Rabbi Shimon ben Lakish said: The word covenant is used with regard to salt, and the word covenant is used with regard to afflictions. The word covenant is used with regard …",
+   "Re'aya:\nוהיינו דרבי שמעון בן לקיש דאמר רבי שמעון בן לקיש נאמר ברית במלח ונאמר ברית ביסורין נאמר ברית במלח דכתיב ולא תשבית מלח ברית ונאמר ברית ביסורין דכתיב אלה דברי הברית מה ברית האמור במלח מלח ממתקת את הבשר אף ברית האמור ביסורין יסורין ממרקין כל עונותיו של אדם:",
+   "Changes 14 labels: 5 now match the AI, 3 no longer do."
+  ],
+  "url": "https://www.sefaria.org/Berakhot_5a:19",
+  "plain": "Today a word anywhere in the segment can decide the label, so a quoted question inside an answer makes it a kushya.",
+  "stands": "Berakhot 5a:19, labelled Memra by the app today.\nוהיינו דרבי שמעון בן לקיש דאמר רבי שמעון בן לקיש נאמר ברית במלח ונאמר ברית ביסורין נאמר ברית במלח דכתיב ולא תשבית מלח ברית ונאמר ברית ביסורין דכתיב אלה דברי הברית מה ברית האמור במלח מלח ממתקת את הבשר אף ברית האמור ביסורין יסורין ממרקין כל עונותיו של אדם:\nAnd that is the statement of Rabbi Shimon ben Lakish, as Rabbi Shimon ben Lakish said: The word covenant is used with regard to salt, and the word covenant is used with regard to afflictions. The word covenant is used with regard to salt, as it is written: “The salt of the covenant with your God should not be excluded from your meal-offering; with all your sacrifices you must offer salt” (Leviticus 2:13). And the word covenant is used with regard to afflictions, as it is written: “These are the words of the covenant” (Deuteronomy 28:69). Just as, in the covenant mentioned with regard to salt, the salt sweetens the taste of the meat and renders it edible, so too in the covenant mentioned with regard to suffering, the suffering cleanses a person’s transgressions, purifying him for a more sublime existence.",
+  "changed": "With this rule: Re'aya. The AI says re'aya.\nChanges 14 labels: 5 now match the AI, 3 no longer do.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "B2",
+  "part": "B",
+  "cells": [
+   "Match whole words (with ו, ד, ה, ל, ש, כ in front), not letters inside other words.",
+   "Terutz:\nאימור דאמרינן עד אחד נאמן באיסורין כגון חתיכה ספק של חלב ספק של שומן דלא איתחזק איסורא\nThe Gemara asks: One can say that we say one witness is deemed credible with regard to prohibitions in a case such as where there is a piece of fat, and it is uncertain if it is forbidden fat [ḥelev] and uncertain if it is …",
+   "Kushya:\nאימור דאמרינן עד אחד נאמן באיסורין כגון חתיכה ספק של חלב ספק של שומן דלא איתחזק איסורא",
+   "Changes 21 labels: 5 now match the AI, 2 no longer do."
+  ],
+  "url": "https://www.sefaria.org/Gittin_2b:6",
+  "plain": "Today the app looks for the letters anywhere, so אין inside another word, or איני inside a longer word, sets off a marker.",
+  "stands": "Gittin 2b:6, labelled Terutz by the app today.\nאימור דאמרינן עד אחד נאמן באיסורין כגון חתיכה ספק של חלב ספק של שומן דלא איתחזק איסורא\nThe Gemara asks: One can say that we say one witness is deemed credible with regard to prohibitions in a case such as where there is a piece of fat, and it is uncertain if it is forbidden fat [ḥelev] and uncertain if it is permitted fat. In this situation the piece can be rendered permitted by a single witness, as there is no presumption that it is forbidden. Therefore, as there is an uncertainty, and one witness said it is permitted fat, he is deemed credible.",
+  "changed": "With this rule: Kushya. The AI says kushya.\nChanges 21 labels: 5 now match the AI, 2 no longer do.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "B3",
+  "part": "B",
+  "cells": [
+   "Use Steinsaltz's English lead-in as strong evidence: \"The Gemara raises an objection\" → Kushya, \"The Gemara rejects this proof\" → Dchiya, \"The Gemara answers\" → Terutz.",
+   "Terutz:\nאמר רב אשי כל ויהי איכא הכי ואיכא הכי ויהי בימי אינו אלא לשון צער\nRather, Rav Ashi said: With regard to every instance of vayhi alone, there are some that mean this, grief, and there are some that mean that, joy. However, wherever the phrase “and it came to pass in the days of [vayhi bimei]” is …",
+   "Memra:\nאמר רב אשי כל ויהי איכא הכי ואיכא הכי ויהי בימי אינו אלא לשון צער",
+   "Changes 17 labels: 5 now match the AI, 3 no longer do."
+  ],
+  "url": "https://www.sefaria.org/Megillah_10b:11",
+  "plain": "The William Davidson English names the move in plain words in most segments. In the test its lead-ins match the AI's count of moves in 94 of 163 segments. Today English words count only 70%.",
+  "stands": "Megillah 10b:11, labelled Terutz by the app today.\nאמר רב אשי כל ויהי איכא הכי ואיכא הכי ויהי בימי אינו אלא לשון צער\nRather, Rav Ashi said: With regard to every instance of vayhi alone, there are some that mean this, grief, and there are some that mean that, joy. However, wherever the phrase “and it came to pass in the days of [vayhi bimei]” is used in the Bible, it is nothing other than a term of impending grief.",
+  "changed": "With this rule: Memra. The AI says memra.\nChanges 17 labels: 5 now match the AI, 3 no longer do.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "B4",
+  "part": "B",
+  "cells": [
+   "A block with no marker that comes right after a kushya, probe or ba'aya is a Terutz.",
+   "Memra:\nאמר ליה הכי קאמינא לך עד עשרים אמה דאדם עושה דירתו דירת עראי כי עביד ליה דירת קבע נמי נפיק למעלה מעשרים אמה דאדם עושה דירתו דירת קבע כי עביד ליה דירת עראי נמי לא נפיק\nRava said to him in response that this is what I am saying to you: In a case where one constructs a sukka up to twenty cubits high, a height that a person typically constructs a temporary residence, when he constructs a structure …",
+   "Terutz:\nאמר ליה הכי קאמינא לך עד עשרים אמה דאדם עושה דירתו דירת עראי כי עביד ליה דירת קבע נמי נפיק למעלה מעשרים אמה דאדם עושה דירתו דירת קבע כי עביד ליה דירת עראי נמי לא נפיק",
+   "Changes 16 labels: 6 now match the AI, 4 no longer do."
+  ],
+  "url": "https://www.sefaria.org/Sukkah_2a:14",
+  "plain": "Today a block with no marker is always a Memra (statement), even when it is plainly the answer to the question above it.",
+  "stands": "Sukkah 2a:14, labelled Memra by the app today.\nאמר ליה הכי קאמינא לך עד עשרים אמה דאדם עושה דירתו דירת עראי כי עביד ליה דירת קבע נמי נפיק למעלה מעשרים אמה דאדם עושה דירתו דירת קבע כי עביד ליה דירת עראי נמי לא נפיק\nRava said to him in response that this is what I am saying to you: In a case where one constructs a sukka up to twenty cubits high, a height that a person typically constructs a temporary residence, when he constructs a structure of that height that is sturdy like a permanent residence, he also fulfills his obligation. However, in a case where one constructs a sukka more than twenty cubits high, a height that a person typically constructs a permanent residence, even when he constructs it in a less sturdy fashion like a temporary residence, he does not fulfill his obligation.",
+  "changed": "With this rule: Terutz. The AI says terutz.\nChanges 16 labels: 6 now match the AI, 4 no longer do.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "B5",
+  "part": "B",
+  "cells": [
+   "A reply to a proof (after re'aya or ta shema) is a Dchiya, and \"לא\" answering מאי לאו is a Dchiya.",
+   "Memra:\nבשלמא רישא לאביי\nGranted, the first clause of the mishna is not difficult according to the opinion of Abaye, as he can explain that one consciously despairs of recovering the dried figs. Since dried figs are significant and valuable, one feels …",
+   "Dchiya:\nבשלמא רישא לאביי",
+   "Changes 9 labels: 2 now match the AI, 2 no longer do."
+  ],
+  "url": "https://www.sefaria.org/Bava_Metzia_21b:14",
+  "plain": "Your taxonomy separates terutz (answers a kushya) from dchiya (pushes a proof away, §4). It changes 9 labels, 2 for the better and 2 for the worse, so I suggest Discuss.",
+  "stands": "Bava Metzia 21b:14 (one block of the segment; the English is for the whole segment), labelled Memra by the app today.\nבשלמא רישא לאביי\nGranted, the first clause of the mishna is not difficult according to the opinion of Abaye, as he can explain that one consciously despairs of recovering the dried figs. Since dried figs are significant and valuable, one feels around for them to ensure that they have not become lost. It is reasonable to assume that shortly after the fruits fell, the owner became aware of his loss and despaired of recovering them. In the case of the fig tree, too, one knows that it is a common occurrence for the fruit of the fig tree to fall from the tree and he renounces ownership from the outset.",
+  "changed": "With this rule: Dchiya. The AI says dchiya.\nChanges 9 labels: 2 now match the AI, 2 no longer do.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "B6",
+  "part": "B",
+  "cells": [
+   "Judge a תא שמע or מיתיבי by what follows: if the next block or the one after answers or deflects it, it is a Kushya; if it ends in שמע מינה, it is a Re'aya.",
+   "Re'aya:\nתא שמע וכן בגינה\nThe Gemara suggests: Come and hear that which the mishna teaches: And similarly with regard to a garden, in a place where it is customary to build a partition in the middle of a garden jointly owned by two people, and one of them …",
+   "Kushya:\nתא שמע וכן בגינה",
+   "Changes 9 labels: 8 now match the AI, 0 no longer do."
+  ],
+  "url": "https://www.sefaria.org/Bava_Batra_2b:8",
+  "plain": "The same opener is a proof or a challenge depending on how the Gemara treats it. Only the next blocks show which.",
+  "stands": "Bava Batra 2b:8, labelled Re'aya by the app today.\nתא שמע וכן בגינה\nThe Gemara suggests: Come and hear that which the mishna teaches: And similarly with regard to a garden, in a place where it is customary to build a partition in the middle of a garden jointly owned by two people, and one of them wishes to build such a partition, the court obligates his neighbor to join in building the partition. This indicates that invading one’s privacy by looking at him while he is in his private domain is called damage.",
+  "changed": "With this rule: Kushya. The AI says kushya.\nChanges 9 labels: 8 now match the AI, 0 no longer do.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "B7",
+  "part": "B",
+  "cells": [
+   "Give probes their own label: מאי טעמא, מנא הני מילי, מנלן, במאי קמיפלגי, מאי בינייהו, היכי דמי, פשיטא, למה לי, and a block opening with מאי.",
+   "Kushya:\nמנא הני מילי\n§ After clarifying its formulation, the Gemara addresses the halakha in the mishna and asks: From where are these matters, i.e., the halakha that a sukka may not exceed a height of twenty cubits, derived?",
+   "Probe:\nמנא הני מילי",
+   "Changes 12 labels: 7 now match the AI, 1 no longer does."
+  ],
+  "url": "https://www.sefaria.org/Sukkah_2a:7",
+  "plain": "Today these come out as Kushya, but in §2 a probe asks for a source or reason and attacks nothing.",
+  "stands": "Sukkah 2a:7, labelled Kushya by the app today.\nמנא הני מילי\n§ After clarifying its formulation, the Gemara addresses the halakha in the mishna and asks: From where are these matters, i.e., the halakha that a sukka may not exceed a height of twenty cubits, derived?",
+  "changed": "With this rule: Probe. The AI says probe.\nChanges 12 labels: 7 now match the AI, 1 no longer does.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "B8",
+  "part": "B",
+  "cells": [
+   "Give diyuk its own label: מכלל, דיקא נמי, מדקתני, מדקאמר, אלמא, טעמא ד…, and \"apparently\" in the English.",
+   "Kushya:\nמדקתני אבות מכלל דאיכא תולדות תולדותיהן כיוצא בהן או לאו כיוצא בהן\nGEMARA: From the fact that the mishna teaches its ruling employing the term: Primary categories, by inference, there are subcategories of those primary categories. The Gemara asks: Are their subcategories similar to them, i.e., …",
+   "Diyuk:\nמדקתני אבות מכלל דאיכא תולדות תולדותיהן כיוצא בהן או לאו כיוצא בהן",
+   "Changes 9 labels: 4 now match the AI, 0 no longer do."
+  ],
+  "url": "https://www.sefaria.org/Bava_Kamma_2a:5",
+  "plain": "A diyuk (§8) infers from the wording, and today it is usually labelled Kushya or Re'aya.",
+  "stands": "Bava Kamma 2a:5, labelled Kushya by the app today.\nמדקתני אבות מכלל דאיכא תולדות תולדותיהן כיוצא בהן או לאו כיוצא בהן\nGEMARA: From the fact that the mishna teaches its ruling employing the term: Primary categories, by inference, there are subcategories of those primary categories. The Gemara asks: Are their subcategories similar to them, i.e., to their respective primary categories, so that the same halakhot apply to them, or are they dissimilar to them?",
+  "changed": "With this rule: Diyuk. The AI says diyuk, ba'aya.\nChanges 9 labels: 4 now match the AI, 0 no longer do.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "B9",
+  "part": "B",
+  "cells": [
+   "Give שמע מינה its own label (Shma minah) instead of Maskana.",
+   "Maskana (with the rest of the segment):\nשמע מינה היזק ראיה שמיה היזק\nLearn from it: damage by sight is called damage. (my translation; Steinsaltz has no separate sentence for these words)",
+   "Shma minah:\nשמע מינה היזק ראיה שמיה היזק",
+   "Changes 4 labels: 0 now match the AI, 0 no longer do."
+  ],
+  "url": "https://www.sefaria.org/Bava_Batra_2b:13",
+  "plain": "It changes 4 labels and none of them against the AI, which uses your §8 term too. This is a name change only.",
+  "stands": "Bava Batra 2b:13, the closing words of the segment, labelled Maskana by the app today.\nשמע מינה היזק ראיה שמיה היזק\nLearn from it: damage by sight is called damage. (my translation; Steinsaltz has no separate sentence for these words)",
+  "changed": "With this rule: Shma minah.\nChanges 4 labels: 0 now match the AI, 0 no longer do.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "B10",
+  "part": "B",
+  "cells": [
+   "Give tannaitic sources their own label (Mishnah / Baraita): תנו רבנן, ת״ר, תניא, תנן, דתנן, כדתניא, ותני עלה, מתני׳.",
+   "Re'aya:\nגבי טומאות תנן אבות הטומאות השרץ והשכבת זרע\nWith regard to ritual impurities, we learned in the mishna (Kelim 1:1): The primary categories of ritual impurity are as follows: Any of the eight species of the creeping animal enumerated in the Torah (Leviticus 11:29–30), and …",
+   "Mishnah / Baraita:\nגבי טומאות תנן אבות הטומאות השרץ והשכבת זרע",
+   "Changes 18 labels: 8 now match the AI, 0 no longer do."
+  ],
+  "url": "https://www.sefaria.org/Bava_Kamma_2a:10",
+  "plain": "Today a quoted baraita is a Re'aya even when it is only being brought in, before anyone uses it as a proof.",
+  "stands": "Bava Kamma 2a:10, labelled Re'aya by the app today.\nגבי טומאות תנן אבות הטומאות השרץ והשכבת זרע\nWith regard to ritual impurities, we learned in the mishna (Kelim 1:1): The primary categories of ritual impurity are as follows: Any of the eight species of the creeping animal enumerated in the Torah (Leviticus 11:29–30), and semen,",
+  "changed": "With this rule: Mishnah / Baraita. The AI says mishnah.\nChanges 18 labels: 8 now match the AI, 0 no longer do.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "B11",
+  "part": "B",
+  "cells": [
+   "Pair hava amina with its chiddush: after אי תנא … הוה אמינא or סברוה, the next block (קא משמע לן, תנא) is the Chiddush.",
+   "Mishnah / Baraita:\nאי תנא אותו הוה אמינא במסיפס בעלמא\nThe Gemara rejects this line of reasoning: If it is so that the term meḥitza means a division, the words: Who wished to make a division, are imprecise, as the tanna should have said: Who wished to divide. Rather, what is the …",
+   "Hava amina:\nאי תנא אותו הוה אמינא במסיפס בעלמא",
+   "Changes 7 labels: 3 now match the AI, 0 no longer do."
+  ],
+  "url": "https://www.sefaria.org/Bava_Batra_2b:4",
+  "plain": "In §6 the chiddush only makes sense against the hava amina before it.",
+  "stands": "Bava Batra 2b:4 (one block of the segment; the English is for the whole segment), labelled Mishnah / Baraita by the app today.\nאי תנא אותו הוה אמינא במסיפס בעלמא\nThe Gemara rejects this line of reasoning: If it is so that the term meḥitza means a division, the words: Who wished to make a division, are imprecise, as the tanna should have said: Who wished to divide. Rather, what is the meaning of the term meḥitza? A partition. The Gemara retorts: If so, the words: They build the wall, are imprecise, as the tanna should have said: They build it, since the wall and the partition are one and the same. The Gemara responds: Had the tanna taught: They build it, I would say that a mere partition of pegs [bimseifas] would suffice. He therefore teaches us that they build an actual wall, all in accordance with the regional custom.",
+  "changed": "With this rule: Hava amina. The AI says hava amina.\nChanges 7 labels: 3 now match the AI, 0 no longer do.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "B12",
+  "part": "B",
+  "cells": [
+   "Read the kushya wording: אי הכי and אלא מעתה are a Kushya by reductio; והא, ומי מצית אמרת, ותו, והכתיב, והתניא, מתקיף לה are a Kushya; ליתני / וליתני asks about the Mishnah's wording.",
+   "Probe:\nאי הכי סיפא דקתני בשחר מברך שתים לפניה ואחת לאחריה בערב מברך שתים לפניה ושתים לאחריה לתני דערבית ברישא\nThe Gemara asks: If so, why does the latter clause of the mishna, which appears later in the chapter, teach: In the morning one recites two blessings before Shema and one blessing afterward, and in the evening one recites two …",
+   "Kushya:\nאי הכי סיפא דקתני בשחר מברך שתים לפניה ואחת לאחריה בערב מברך שתים לפניה ושתים לאחריה לתני דערבית ברישא",
+   "Changes 25 labels: 15 now match the AI, 1 no longer does."
+  ],
+  "url": "https://www.sefaria.org/Berakhot_2a:10",
+  "plain": "Today אי הכי and אלא מעתה come out as Probe. This rule gives the most label gains of any single rule.",
+  "stands": "Berakhot 2a:10, labelled Probe by the app today.\nאי הכי סיפא דקתני בשחר מברך שתים לפניה ואחת לאחריה בערב מברך שתים לפניה ושתים לאחריה לתני דערבית ברישא\nThe Gemara asks: If so, why does the latter clause of the mishna, which appears later in the chapter, teach: In the morning one recites two blessings before Shema and one blessing afterward, and in the evening one recites two blessings before Shema and two afterward? Based upon the above reasoning, the mishna should have taught the blessing recited before and after the evening Shema first.",
+  "changed": "With this rule: Kushya. The AI says kushya.\nChanges 25 labels: 15 now match the AI, 1 no longer does.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "B13",
+  "part": "B",
+  "cells": [
+   "Deflection words make a Dchiya: מי כתיב, X שאני, התם, הא אמר, דילמא.",
+   "Memra:\nהתם אשה לא מהימנא הכא אשה מהימנא\nAdditionally, there, in the case of other documents, a woman is not deemed credible, whereas here, a woman is deemed credible when she brings a bill of divorce and declares that it was written and signed in her presence. …",
+   "Dchiya:\nהתם אשה לא מהימנא הכא אשה מהימנא",
+   "Changes 20 labels: 11 now match the AI, 1 no longer does."
+  ],
+  "url": "https://www.sefaria.org/Gittin_3a:14",
+  "plain": "These words push away a proof without answering a kushya, which is dchiya in §4.",
+  "stands": "Gittin 3a:14 (one block of the segment; the English is for the whole segment), labelled Memra by the app today.\nהתם אשה לא מהימנא הכא אשה מהימנא\nAdditionally, there, in the case of other documents, a woman is not deemed credible, whereas here, a woman is deemed credible when she brings a bill of divorce and declares that it was written and signed in her presence. Additionally, there, in the case of other documents, an interested party is not deemed credible to testify concerning the validity of the document. However, here, an interested party is deemed credible, as even the woman herself can bring her bill of divorce and testify that it was drafted in the correct manner.",
+  "changed": "With this rule: Dchiya. The AI says dchiya.\nChanges 20 labels: 11 now match the AI, 1 no longer does.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "B14",
+  "part": "B",
+  "cells": [
+   "Label a block Ela (pivot) only when אלא opens it.",
+   "Ela (pivot):\nאמר רב אשי כל ויהי איכא הכי ואיכא הכי ויהי בימי אינו אלא לשון צער\nRather, Rav Ashi said: With regard to every instance of vayhi alone, there are some that mean this, grief, and there are some that mean that, joy. However, wherever the phrase “and it came to pass in the days of [vayhi bimei]” is …",
+   "Memra:\nאמר רב אשי כל ויהי איכא הכי ואיכא הכי ויהי בימי אינו אלא לשון צער",
+   "Changes 4 labels: 1 now matches the AI, 0 no longer do."
+  ],
+  "url": "https://www.sefaria.org/Megillah_10b:11",
+  "plain": "Today an אלא anywhere in the segment makes the whole segment a pivot, even \"not X but Y\" inside one statement.",
+  "stands": "Megillah 10b:11, labelled Ela (pivot) by the app today.\nאמר רב אשי כל ויהי איכא הכי ואיכא הכי ויהי בימי אינו אלא לשון צער\nRather, Rav Ashi said: With regard to every instance of vayhi alone, there are some that mean this, grief, and there are some that mean that, joy. However, wherever the phrase “and it came to pass in the days of [vayhi bimei]” is used in the Bible, it is nothing other than a term of impending grief.",
+  "changed": "With this rule: Memra. The AI says memra.\nChanges 4 labels: 1 now matches the AI, 0 no longer do.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "B15",
+  "part": "B",
+  "cells": [
+   "Show which kind of answer a Terutz is: okimta (הכא במאי עסקינן, לא צריכא, כגון), distinction (לא קשיא, הא ב… הא ב…), different tannaim (תנאי היא, הא מני), emendation (חסורי מחסרא), re-reading (הכי קאמר), practical difference (איכא בינייהו).",
+   "Terutz, no kind:\nולא קשיא הא באיש הא באשה\nAnd it is not difficult: this one is about a man, that one about a woman. (my translation of this block)",
+   "Terutz · kind: distinction (case A, case B)\nולא קשיא הא באיש הא באשה",
+   "Changes 9 labels: 0 now match the AI, 0 no longer do."
+  ],
+  "url": "https://www.sefaria.org/Berakhot_23b:7",
+  "plain": "This is the finer labelling you asked for. The AI's labels are too coarse to measure it, so the number only shows how often it fires.",
+  "stands": "Berakhot 23b:7, one block of the segment after the split rules, labelled Terutz with no kind today.\nולא קשיא הא באיש הא באשה\nAnd it is not difficult: this one is about a man, that one about a woman. (my translation of this block)",
+  "changed": "With this rule: Terutz, kind: distinction.\nChanges 9 labels: 0 now match the AI, 0 no longer do.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "B16",
+  "part": "B",
+  "cells": [
+   "Show which kind of question a Kushya or Probe is: contradiction (רמי, ורמינהו), objection from a tannaitic source (מיתיבי, והתניא), from a verse (והכתיב, מי כתיב), reductio (אי הכי, אלא מעתה), redundancy (למה לי, פשיטא), asks the reason (מאי טעמא), asks the source (מנא הני מילי), not comparable (מי דמי, שאני), a different reading (דילמא).",
+   "Probe (today the whole segment):\nאי הכי אפילו רישא נמי\nThe Gemara asks: If so, then even in the first clause as well, it should be prohibited to take the fruit that fell from the fig tree.",
+   "Kushya · kind: reductio (if so…)\nאי הכי אפילו רישא נמי",
+   "Gives a kind to 56 of 311 blocks: objection from a tannaitic source 12, reductio (if so...) 9, distinction (case A, case B) 9, re-reading (hachi ka'amar) 8, objection from a verse 6, not comparable 6."
+  ],
+  "url": "https://www.sefaria.org/Bava_Metzia_21b:16",
+  "plain": "The other half of the finer labels: the same Kushya label today covers a contradiction between two baraitot and a one-word challenge.",
+  "stands": "Probe (today the whole segment):\nאי הכי אפילו רישא נמי\nThe Gemara asks: If so, then even in the first clause as well, it should be prohibited to take the fruit that fell from the fig tree.",
+  "changed": "Kushya · kind: reductio (if so…)\nאי הכי אפילו רישא נמי\nGives a kind to 56 of 311 blocks: objection from a tannaitic source 12, reductio (if so...) 9, distinction (case A, case B) 9, re-reading (hachi ka'amar) 8, objection from a verse 6, not comparable 6.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "B17",
+  "part": "B",
+  "cells": [
+   "Mark who speaks in each block: a named Amora (אמר רב X, רבא אמר), a tannaitic source (תנו רבנן, תנן, מתני׳), or the anonymous Gemara (stam).",
+   "Not shown.",
+   "אמר רב פפא תאנה עם נפילתה נמאסת · Speaker: Rav Pappa (named Amora)\nRav Pappa said: A fig becomes disgusting with its fall from the tree.",
+   "Of 311 blocks: 255 anonymous Gemara, 41 named Amora, 15 tannaitic. Matches the AI's speaker layer for 76% of its moves (before splitting: 72%)."
+  ],
+  "url": "https://www.sefaria.org/Bava_Metzia_21b:16",
+  "plain": "Your §1 sorts moves by speaker layer, and the app does not show it today.",
+  "stands": "Not shown.",
+  "changed": "אמר רב פפא תאנה עם נפילתה נמאסת · Speaker: Rav Pappa (named Amora)\nRav Pappa said: A fig becomes disgusting with its fall from the tree.\nOf 311 blocks: 255 anonymous Gemara, 41 named Amora, 15 tannaitic. Matches the AI's speaker layer for 76% of its moves (before splitting: 72%).",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "C1",
+  "part": "C",
+  "cells": [
+   "Marker line: name the words that gave the label, in Hebrew, with their meaning.",
+   "The app shows the label, the marker words and a confidence number.",
+   "אמר רב פפא תאנה עם נפילתה נמאסת (Terutz)\nOpens with אמר רב פפא (\"Rav Pappa said\"), a named Amora speaking.",
+   "Text only: changes no block or label. Built from the same rules, so it never says more than the rules found."
+  ],
+  "url": "https://www.sefaria.org/Bava_Metzia_21b:16",
+  "plain": "Marker line: name the words that gave the label, in Hebrew, with their meaning. Each line is written from what the rules saw, so you can see why a block got its label and check it.",
+  "stands": "Bava Metzia 21b:16, block 2 of the segment, labelled Terutz.\nאמר רב פפא תאנה עם נפילתה נמאסת\nRav Pappa said: A fig becomes disgusting with its fall from the tree. Even if the fruit can be attributed to the tree of origin, since it is no longer fit for consumption, the owner would not want the fruit and consequently renounces his ownership of it.\nToday the app's reasoning field lists the marker it matched and the grammar check.",
+  "changed": "The new line for this block: Opens with אמר רב פפא (\"Rav Pappa said\"), a named Amora speaking.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "C2",
+  "part": "C",
+  "cells": [
+   "Position line: say where the block stands in the flow.",
+   "The app shows the label, the marker words and a confidence number.",
+   "אמר רב פפא תאנה עם נפילתה נמאסת (Terutz)\nComes right after a Kushya (אי הכי אפילו רישא נמי), so it reads as the answer to it.",
+   "Text only: changes no block or label. Built from the same rules, so it never says more than the rules found."
+  ],
+  "url": "https://www.sefaria.org/Bava_Metzia_21b:16",
+  "plain": "Position line: say where the block stands in the flow. Each line is written from what the rules saw, so you can see why a block got its label and check it.",
+  "stands": "Bava Metzia 21b:16, block 2 of the segment, labelled Terutz.\nאמר רב פפא תאנה עם נפילתה נמאסת\nRav Pappa said: A fig becomes disgusting with its fall from the tree. Even if the fruit can be attributed to the tree of origin, since it is no longer fit for consumption, the owner would not want the fruit and consequently renounces his ownership of it.\nToday the app's reasoning field lists the marker it matched and the grammar check.",
+  "changed": "The new line for this block: Comes right after a Kushya (אי הכי אפילו רישא נמי), so it reads as the answer to it.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "C3",
+  "part": "C",
+  "cells": [
+   "Target line: link to the earlier block this one acts on (the kushya it answers, the proof it deflects, the statement it explains).",
+   "The app shows the label, the marker words and a confidence number.",
+   "אמר רב פפא תאנה עם נפילתה נמאסת (Terutz)\nAnswers the block just before it: אי הכי אפילו רישא נמי.",
+   "Text only: changes no block or label. Built from the same rules, so it never says more than the rules found."
+  ],
+  "url": "https://www.sefaria.org/Bava_Metzia_21b:16",
+  "plain": "Target line: link to the earlier block this one acts on (the kushya it answers, the proof it deflects, the statement it explains). Each line is written from what the rules saw, so you can see why a block got its label and check it.",
+  "stands": "Bava Metzia 21b:16, block 2 of the segment, labelled Terutz.\nאמר רב פפא תאנה עם נפילתה נמאסת\nRav Pappa said: A fig becomes disgusting with its fall from the tree. Even if the fruit can be attributed to the tree of origin, since it is no longer fit for consumption, the owner would not want the fruit and consequently renounces his ownership of it.\nToday the app's reasoning field lists the marker it matched and the grammar check.",
+  "changed": "The new line for this block: Answers the block just before it: אי הכי אפילו רישא נמי.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "C4",
+  "part": "C",
+  "cells": [
+   "English check line: quote Steinsaltz's lead-in and say whether it agrees.",
+   "The app shows the label, the marker words and a confidence number.",
+   "אמר רב פפא תאנה עם נפילתה נמאסת (Terutz)\nSteinsaltz opens with \"Rav Pappa said:\", a new speaker, which agrees with a new block here.",
+   "Text only: changes no block or label. Built from the same rules, so it never says more than the rules found."
+  ],
+  "url": "https://www.sefaria.org/Bava_Metzia_21b:16",
+  "plain": "English check line: quote Steinsaltz's lead-in and say whether it agrees. Each line is written from what the rules saw, so you can see why a block got its label and check it.",
+  "stands": "Bava Metzia 21b:16, block 2 of the segment, labelled Terutz.\nאמר רב פפא תאנה עם נפילתה נמאסת\nRav Pappa said: A fig becomes disgusting with its fall from the tree. Even if the fruit can be attributed to the tree of origin, since it is no longer fit for consumption, the owner would not want the fruit and consequently renounces his ownership of it.\nToday the app's reasoning field lists the marker it matched and the grammar check.",
+  "changed": "The new line for this block: Steinsaltz opens with \"Rav Pappa said:\", a new speaker, which agrees with a new block here.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "C5",
+  "part": "C",
+  "cells": [
+   "Kind line: the finer kind from B15 and B16, when there is one.",
+   "The app shows the label, the marker words and a confidence number.",
+   "אמר רב פפא תאנה עם נפילתה נמאסת (Terutz)\n(none here; for לא קשיא it would say \"Kind: distinction, case A and case B\")",
+   "Text only: changes no block or label. Built from the same rules, so it never says more than the rules found."
+  ],
+  "url": "https://www.sefaria.org/Bava_Metzia_21b:16",
+  "plain": "Kind line: the finer kind from B15 and B16, when there is one. Each line is written from what the rules saw, so you can see why a block got its label and check it.",
+  "stands": "Bava Metzia 21b:16, block 2 of the segment, labelled Terutz.\nאמר רב פפא תאנה עם נפילתה נמאסת\nRav Pappa said: A fig becomes disgusting with its fall from the tree. Even if the fruit can be attributed to the tree of origin, since it is no longer fit for consumption, the owner would not want the fruit and consequently renounces his ownership of it.\nToday the app's reasoning field lists the marker it matched and the grammar check.",
+  "changed": "The new line for this block: (none here; for לא קשיא it would say \"Kind: distinction, case A and case B\")",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "C6",
+  "part": "C",
+  "cells": [
+   "Doubt line: say when the evidence is weak or two rules disagree, and name the runner-up label.",
+   "The app shows the label, the marker words and a confidence number.",
+   "אמר רב פפא תאנה עם נפילתה נמאסת (Terutz)\nFairly sure (0.75): no answer word, the label comes from the question just before it.",
+   "Text only: changes no block or label. Built from the same rules, so it never says more than the rules found."
+  ],
+  "url": "https://www.sefaria.org/Bava_Metzia_21b:16",
+  "plain": "Doubt line: say when the evidence is weak or two rules disagree, and name the runner-up label. Each line is written from what the rules saw, so you can see why a block got its label and check it.",
+  "stands": "Bava Metzia 21b:16, block 2 of the segment, labelled Terutz.\nאמר רב פפא תאנה עם נפילתה נמאסת\nRav Pappa said: A fig becomes disgusting with its fall from the tree. Even if the fruit can be attributed to the tree of origin, since it is no longer fit for consumption, the owner would not want the fruit and consequently renounces his ownership of it.\nToday the app's reasoning field lists the marker it matched and the grammar check.",
+  "changed": "The new line for this block: Fairly sure (0.75): no answer word, the label comes from the question just before it.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "C7",
+  "part": "C",
+  "cells": [
+   "Standing line: say whether this answer stands or is later dropped (an אלא pivot later retires it), using the app's existing standing-position check.",
+   "The app shows the label, the marker words and a confidence number.",
+   "אמר רב פפא תאנה עם נפילתה נמאסת (Terutz)\nStands: nothing later in the sugya drops it.",
+   "Text only: changes no block or label. Built from the same rules, so it never says more than the rules found."
+  ],
+  "url": "https://www.sefaria.org/Bava_Metzia_21b:16",
+  "plain": "Standing line: say whether this answer stands or is later dropped (an אלא pivot later retires it), using the app's existing standing-position check. Each line is written from what the rules saw, so you can see why a block got its label and check it.",
+  "stands": "Bava Metzia 21b:16, block 2 of the segment, labelled Terutz.\nאמר רב פפא תאנה עם נפילתה נמאסת\nRav Pappa said: A fig becomes disgusting with its fall from the tree. Even if the fruit can be attributed to the tree of origin, since it is no longer fit for consumption, the owner would not want the fruit and consequently renounces his ownership of it.\nToday the app's reasoning field lists the marker it matched and the grammar check.",
+  "changed": "The new line for this block: Stands: nothing later in the sugya drops it.",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ },
+ {
+  "id": "C8",
+  "part": "C",
+  "cells": [
+   "Speaker line: the speaker layer from B17, with the name when there is one.",
+   "The app shows the label, the marker words and a confidence number.",
+   "אמר רב פפא תאנה עם נפילתה נמאסת (Terutz)\nSpeaker: Rav Pappa (named Amora).",
+   "Text only: changes no block or label. Built from the same rules, so it never says more than the rules found."
+  ],
+  "url": "https://www.sefaria.org/Bava_Metzia_21b:16",
+  "plain": "Speaker line: the speaker layer from B17, with the name when there is one. Each line is written from what the rules saw, so you can see why a block got its label and check it.",
+  "stands": "Bava Metzia 21b:16, block 2 of the segment, labelled Terutz.\nאמר רב פפא תאנה עם נפילתה נמאסת\nRav Pappa said: A fig becomes disgusting with its fall from the tree. Even if the fruit can be attributed to the tree of origin, since it is no longer fit for consumption, the owner would not want the fruit and consequently renounces his ownership of it.\nToday the app's reasoning field lists the marker it matched and the grammar check.",
+  "changed": "The new line for this block: Speaker: Rav Pappa (named Amora).",
+  "choices": [
+   "Keep",
+   "Drop"
+  ]
+ }
+]

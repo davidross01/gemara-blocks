@@ -1,0 +1,130 @@
+{
+  "sugya_id": "C3-megillah-10b",
+  "engine": "gemara-blocks main @ b85da51, rules+grammar pipeline",
+  "segments": [
+    {
+      "ref": "Megillah 10b:4",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.83,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "אמר רבי",
+        "אמר רב",
+        "אלא",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר רבי\", \"אמר רב\", \"אלא\", \"“rabbi” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Megillah 10b:5",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.66,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 90%."
+    },
+    {
+      "ref": "Megillah 10b:6",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.66,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 90%."
+    },
+    {
+      "ref": "Megillah 10b:7",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.66,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 90%."
+    },
+    {
+      "ref": "Megillah 10b:8",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.81,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "תניא",
+        "“apparently” (EN)"
+      ],
+      "reasoning": "Markers: \"תניא\", \"“apparently” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Megillah 10b:9",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": null,
+      "standingEffect": "defends",
+      "confidence": 0.76,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "“the gemara answers” (EN)"
+      ],
+      "reasoning": "Marker: \"“the gemara answers” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Megillah 10b:10",
+      "category": "CONCLUSION",
+      "moveType": "maskana",
+      "mechanism": null,
+      "standingEffect": "settles",
+      "confidence": 0.65,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“apparently” (EN)"
+      ],
+      "reasoning": "Marker: \"“apparently” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Megillah 10b:11",
+      "category": "PIVOT",
+      "moveType": "ela_pivot",
+      "mechanism": null,
+      "standingEffect": "replaces",
+      "confidence": 0.65,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אמר רב",
+        "אלא",
+        "“rather” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר רב\", \"אלא\", \"“rather” (EN)\" Flow validity: 50%."
+    },
+    {
+      "ref": "Megillah 10b:12",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.66,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 90%."
+    }
+  ]
+}

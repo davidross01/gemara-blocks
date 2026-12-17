@@ -1,0 +1,46 @@
+{
+  "sugya_id": "C4-sotah-2a",
+  "engine": "gemara-blocks main @ b85da51, rules+grammar pipeline",
+  "segments": [
+    {
+      "ref": "Sotah 2a:8",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.83,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אמר רבי",
+        "אמר רב",
+        "אלא",
+        "“as it is stated” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר רבי\", \"אמר רב\", \"אלא\", \"“as it is stated” (EN)\", \"“rabbi” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Sotah 2a:9",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": "distinction",
+      "standingEffect": "defends",
+      "confidence": 0.71,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "לא קשיא",
+        "אמר רב",
+        "איני",
+        "קשיא",
+        "“this is not difficult” (EN)",
+        "“the gemara answers” (EN)",
+        "“the gemara asks” (EN)",
+        "“is that so” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"לא קשיא\", \"אמר רב\", \"איני\", \"קשיא\", \"“this is not difficult” (EN)\", \"“the gemara answers” (EN)\", \"“the gemara asks” (EN)\", \"“is that so” (EN)\", \"“rabbi” (EN)\" Flow validity: 50%."
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "sugya_id": "C1-berakhot-3a",
+  "moves": [
+    {
+      "n": 1,
+      "sefaria_segments": [
+        "Berakhot 3a:12"
+      ],
+      "start_aramaic": "תניא אמר רבי יוסי",
+      "end_aramaic": "שלום עליך רבי ומורי",
+      "start_english": "It was taught in a baraita",
+      "end_english": "Greetings to you, my rabbi, my teacher.",
+      "speaker_layer": "tannaitic text",
+      "speaker": "Rabbi Yosei (first person), in a baraita (תניא)",
+      "move_type": "ma'aseh",
+      "mechanism": "",
+      "function": "introduces",
+      "source_authority": "tannaitic",
+      "standing_position_after": "Rabbi Yosei, travelling, entered a ruin in Jerusalem to pray; Eliyahu guarded the entrance until he finished, and they exchanged greetings.",
+      "ambiguity_flag": "Combines the baraita marker תניא with a first-person incident (פעם אחת הייתי), so it is both baraita and ma'aseh; the parenthetical (והמתין לי) is a bracketed variant in the printed text.",
+      "explanation": "תניא plus פעם אחת marks a tannaitic narrated incident. The setting and the greeting are one narrative unit; the dialectical exchange only starts with Eliyahu's question מפני מה."
+    },
+    {
+      "n": 2,
+      "sefaria_segments": [
+        "Berakhot 3a:12"
+      ],
+      "start_aramaic": "ואמר לי בני מפני",
+      "end_aramaic": "נכנסת לחורבה זו",
+      "start_english": "And Elijah said to me: My",
+      "end_english": "why did you enter this ruin?",
+      "speaker_layer": "tannaitic text",
+      "speaker": "Eliyahu",
+      "move_type": "probe",
+      "mechanism": "mai ta'ama (מפני מה): demands the reason",
+      "function": "probes",
+      "source_authority": "tannaitic",
+      "standing_position_after": "Rabbi Yosei's act of entering the ruin is put in question.",
+      "ambiguity_flag": "Dialogue inside a narrated baraita, not the stam's shakla ve-tarya; the move-type label describes what the line does in the exchange.",
+      "explanation": "מפני מה asks for the reason behind an act, the narrative equivalent of מאי טעמא; it does not yet assert the act was wrong."
+    },
+    {
+      "n": 3,
+      "sefaria_segments": [
+        "Berakhot 3a:12"
+      ],
+      "start_aramaic": "אמרתי לו להתפלל",
+      "end_aramaic": "אמרתי לו להתפלל",
+      "start_english": "I said to him: In order",
+      "end_english": "In order to pray.",
+      "speaker_layer": "tannaitic text",
+      "speaker": "Rabbi Yosei",
+      "move_type": "terutz",
+      "mechanism": "reason given",
+      "function": "defends",
+      "source_authority": "tannaitic",
+      "standing_position_after": "Standing position: entering the ruin was justified because it was in order to pray.",
+      "ambiguity_flag": "Dialogue inside a narrated baraita, not the stam's shakla ve-tarya; the move-type label describes what the line does in the exchange.",
+      "explanation": "A one-word answer supplying the reason, which becomes the position Eliyahu then tests."
+    },
+    {
+      "n": 4,
+      "sefaria_segments": [
+        "Berakhot 3a:12"
+      ],
+      "start_aramaic": "ואמר לי היה לך",
+      "end_aramaic": "היה לך להתפלל בדרך",
+      "start_english": "And Elijah said to me: You",
+      "end_english": "You should have prayed on the road.",
+      "speaker_layer": "tannaitic text",
+      "speaker": "Eliyahu",
+      "move_type": "kushya",
+      "mechanism": "alternative course of action (היה לך)",
+      "function": "challenges",
+      "source_authority": "tannaitic",
+      "standing_position_after": "The justification is challenged: prayer did not require entering a ruin, since one could pray on the road.",
+      "ambiguity_flag": "Dialogue inside a narrated baraita, not the stam's shakla ve-tarya; the move-type label describes what the line does in the exchange.",
+      "explanation": "היה לך ('you should have') asserts the act was unnecessary, so it is a challenge rather than a further probe."
+    },
+    {
+      "n": 5,
+      "sefaria_segments": [
+        "Berakhot 3a:12"
+      ],
+      "start_aramaic": "ואמרתי לו מתירא הייתי",
+      "end_aramaic": "יפסיקו בי עוברי דרכים",
+      "start_english": "And I said to him: I",
+      "end_english": "would be unable to focus.",
+      "speaker_layer": "tannaitic text",
+      "speaker": "Rabbi Yosei",
+      "move_type": "terutz",
+      "mechanism": "practical reason: fear of interruption by travellers",
+      "function": "defends",
+      "source_authority": "tannaitic",
+      "standing_position_after": "Rabbi Yosei defends: praying on the road was impractical because passers-by would interrupt him.",
+      "ambiguity_flag": "Dialogue inside a narrated baraita, not the stam's shakla ve-tarya; the move-type label describes what the line does in the exchange.",
+      "explanation": "Answers the challenge with a reason that rules out the proposed alternative, restoring the justification for entering the ruin."
+    },
+    {
+      "n": 6,
+      "sefaria_segments": [
+        "Berakhot 3a:12"
+      ],
+      "start_aramaic": "ואמר לי היה לך",
+      "end_aramaic": "להתפלל תפלה קצרה",
+      "start_english": "Elijah said to me: You should",
+      "end_english": "instituted for just such circumstances.",
+      "speaker_layer": "tannaitic text",
+      "speaker": "Eliyahu",
+      "move_type": "dchiya",
+      "mechanism": "a third option (short prayer) neutralises the defence",
+      "function": "deflects",
+      "source_authority": "tannaitic",
+      "standing_position_after": "The defence fails: on the road one should have said the abbreviated prayer, so entering the ruin was not justified.",
+      "ambiguity_flag": "Dialogue inside a narrated baraita, not the stam's shakla ve-tarya; the move-type label describes what the line does in the exchange. The English 'abbreviated prayer instituted for just such circumstances' expands the bare תפלה קצרה.",
+      "explanation": "A second היה לך shows the fear of interruption does not justify the act, because a short prayer avoids it. It ends the exchange without conceding Rabbi Yosei's position."
+    },
+    {
+      "n": 7,
+      "sefaria_segments": [
+        "Berakhot 3a:13"
+      ],
+      "start_aramaic": "באותה שעה למדתי ממנו",
+      "end_aramaic": "בדרך מתפלל תפלה קצרה",
+      "start_english": "Rabbi Yosei concluded: At that time,",
+      "end_english": "so that he may maintain his focus.",
+      "speaker_layer": "tannaitic text",
+      "speaker": "Rabbi Yosei",
+      "move_type": "shma minah",
+      "mechanism": "inference of three rulings from the exchange",
+      "function": "settles",
+      "source_authority": "tannaitic",
+      "standing_position_after": "Three rulings: one does not enter a ruin; one may pray on the road; one who prays on the road says a short prayer.",
+      "ambiguity_flag": "The marker is למדתי ('I learned'), not שמע מינה; the function, drawing rulings from the preceding exchange, is that of a shma minah or maskana for the first half of the story.",
+      "explanation": "The halakhic yield of moves 2 to 6 is stated as three lessons, each answering one step of the dialogue. It closes the first half of the teaching before Eliyahu's second question."
+    },
+    {
+      "n": 8,
+      "sefaria_segments": [
+        "Berakhot 3a:14"
+      ],
+      "start_aramaic": "ואמר לי בני מה",
+      "end_aramaic": "שמעת בחורבה זו",
+      "start_english": "And after this introduction, Elijah said",
+      "end_english": "What voice did you hear in that ruin?",
+      "speaker_layer": "tannaitic text",
+      "speaker": "Eliyahu",
+      "move_type": "probe",
+      "mechanism": "",
+      "function": "probes",
+      "source_authority": "tannaitic",
+      "standing_position_after": "The halakhic lessons stand; a new, aggadic question opens: what did Rabbi Yosei hear in the ruin?",
+      "ambiguity_flag": "Dialogue inside a narrated baraita, not the stam's shakla ve-tarya; the move-type label describes what the line does in the exchange.",
+      "explanation": "A fresh ואמר לי with a question (מה קול) starts the second, aggadic part of the story; it asks for information, not a reason or a challenge."
+    },
+    {
+      "n": 9,
+      "sefaria_segments": [
+        "Berakhot 3a:14"
+      ],
+      "start_aramaic": "ואמרתי לו שמעתי בת",
+      "end_aramaic": "והגליתים לבין האומות",
+      "start_english": "I responded: I heard a Heavenly",
+      "end_english": "among the nations of the world.",
+      "speaker_layer": "tannaitic text",
+      "speaker": "Rabbi Yosei",
+      "move_type": "ma'aseh",
+      "mechanism": "",
+      "function": "introduces",
+      "source_authority": "tannaitic",
+      "standing_position_after": "A heavenly voice laments, cooing like a dove: 'Woe to the children, for whose sins I destroyed My house, burned My Temple and exiled them.'",
+      "ambiguity_flag": "The lament echoes almost word for word Rav's memra at 3a:11 (outside this range), so the baraita functions as tannaitic backing for it, though no תניא נמי הכי marker says so.",
+      "explanation": "Rabbi Yosei's report supplies the aggadic content the rest of the teaching builds on; it introduces material rather than answering a challenge."
+    },
+    {
+      "n": 10,
+      "sefaria_segments": [
+        "Berakhot 3a:14"
+      ],
+      "start_aramaic": "ואמר לי חייך וחיי",
+      "end_aramaic": "שלש פעמים אומרת כך",
+      "start_english": "And Elijah said to me: By",
+      "end_english": "three times each and every day.",
+      "speaker_layer": "tannaitic text",
+      "speaker": "Eliyahu",
+      "move_type": "ma'aseh",
+      "mechanism": "extension (לא ... בלבד אלא): not only now but three times daily",
+      "function": "introduces",
+      "source_authority": "tannaitic",
+      "standing_position_after": "The lament is not a one-time event: the voice cries out three times every day.",
+      "ambiguity_flag": "The אלא here is part of the escalation לא שעה זו בלבד ... אלא, not an אלא pivot discarding a line. No קא משמע לן marker, though the move blocks the natural assumption that the lament was a one-off.",
+      "explanation": "Eliyahu widens Rabbi Yosei's single experience into a standing reality, adding a new point rather than challenging the report; the boundary falls before the second escalation ולא זו בלבד."
+    },
+    {
+      "n": 11,
+      "sefaria_segments": [
+        "Berakhot 3a:14"
+      ],
+      "start_aramaic": "ולא זו בלבד אלא",
+      "end_aramaic": "מעל שולחן אביהם",
+      "start_english": "Moreover, any time that God’s greatness",
+      "end_english": "that of their father (Rabbi Shem Tov ibn Shaprut).",
+      "speaker_layer": "tannaitic text",
+      "speaker": "Eliyahu",
+      "move_type": "ma'aseh",
+      "mechanism": "extension (ולא זו בלבד אלא): God's response when Israel answers יהא שמיה הגדול מבורך",
+      "function": "settles",
+      "source_authority": "tannaitic",
+      "standing_position_after": "Further: whenever Israel answers 'May His great name be blessed' in synagogues and study halls, God shakes His head and laments the exile of the children from their father's table.",
+      "ambiguity_flag": "Again אלא belongs to the לא זו בלבד ... אלא escalation, not a pivot.",
+      "explanation": "The second escalation closes the teaching with its fullest statement, ending at the ':' that closes the baraita; the next segment (3a:15) is a new baraita."
+    }
+  ],
+  "arc": [
+    {
+      "claim": "Entering a ruin to pray is proper (Rabbi Yosei's act, justified 'in order to pray').",
+      "true_until_move": 5,
+      "retired_by_move": 6,
+      "how": "Eliyahu's deflection (היה לך להתפלל תפלה קצרה), then stated as a ruling in move 7"
+    },
+    {
+      "claim": "One cannot pray on the road because travellers will interrupt.",
+      "true_until_move": 5,
+      "retired_by_move": 6,
+      "how": "the short-prayer option removes the difficulty"
+    },
+    {
+      "claim": "The heavenly lament Rabbi Yosei heard was a one-time event.",
+      "true_until_move": 9,
+      "retired_by_move": 10,
+      "how": "extension (לא שעה זו בלבד אלא)"
+    },
+    {
+      "claim": "The lament occurs only three times a day.",
+      "true_until_move": 10,
+      "retired_by_move": 11,
+      "how": "extension (ולא זו בלבד אלא)"
+    }
+  ],
+  "structural_events": [
+    "moves 2-6: question, answer, challenge, defence and deflection inside the narrated dialogue",
+    "move 7: three rulings drawn (למדתי ... שלשה דברים)",
+    "moves 10-11: two לא ... בלבד אלא escalations; no אלא pivot",
+    "no תיובתא, קשיא or תיקו in this range"
+  ],
+  "chiddushim": [],
+  "maskana": "One does not enter a ruin; one may pray on the road, saying a short prayer there. God laments the exile three times daily and whenever Israel answers 'May His great name be blessed'."
+}

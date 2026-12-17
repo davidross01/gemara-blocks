@@ -1,0 +1,92 @@
+{
+  "sugya_id": "A1-berakhot-2a",
+  "engine": "gemara-blocks main @ b85da51, rules+grammar pipeline",
+  "segments": [
+    {
+      "ref": "Berakhot 2a:6",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.68,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Marker: \"“the gemara asks” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Berakhot 2a:7",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.74,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Marker: \"“the gemara asks” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Berakhot 2a:8",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.68,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“as it is written” (EN)"
+      ],
+      "reasoning": "Marker: \"“as it is written” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Berakhot 2a:9",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.55,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“as it is written” (EN)",
+        "“rather” (EN)"
+      ],
+      "reasoning": "Markers: \"“as it is written” (EN)\", \"“rather” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Berakhot 2a:10",
+      "category": "QUESTION",
+      "moveType": "probe",
+      "mechanism": "reductio",
+      "standingEffect": "challenges",
+      "confidence": 0.9,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אי הכי",
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Markers: \"אי הכי\", \"“the gemara asks” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Berakhot 2a:11",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": null,
+      "standingEffect": "defends",
+      "confidence": 0.76,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara answers” (EN)"
+      ],
+      "reasoning": "Marker: \"“the gemara answers” (EN)\" Flow validity: 90%."
+    }
+  ]
+}

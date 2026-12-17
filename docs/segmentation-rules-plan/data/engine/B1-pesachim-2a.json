@@ -1,0 +1,416 @@
+{
+  "sugya_id": "B1-pesachim-2a",
+  "engine": "gemara-blocks main @ b85da51, rules+grammar pipeline",
+  "segments": [
+    {
+      "ref": "Pesachim 2a:2",
+      "category": "ASSUMPTION",
+      "moveType": "hava_amina",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.85,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "סלקא דעתך",
+        "“it could enter your mind” (EN)",
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Markers: \"סלקא דעתך\", \"“it could enter your mind” (EN)\", \"“the gemara asks” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Pesachim 2a:3",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.87,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "מיתיבי",
+        "אמר רב",
+        "אלמא",
+        "“the gemara raises an objection” (EN)",
+        "“apparently” (EN)",
+        "“rav said” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"מיתיבי\", \"אמר רב\", \"אלמא\", \"“the gemara raises an objection” (EN)\", \"“apparently” (EN)\", \"“rav said” (EN)\", \"“rabbi” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Pesachim 2a:4",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.86,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "הכי קאמר",
+        "כי קאמר",
+        "מיתיבי",
+        "אלמא",
+        "“the gemara raises an objection” (EN)",
+        "“apparently” (EN)"
+      ],
+      "reasoning": "Markers: \"הכי קאמר\", \"כי קאמר\", \"מיתיבי\", \"אלמא\", \"“the gemara raises an objection” (EN)\", \"“apparently” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Pesachim 2a:5",
+      "category": "QUESTION",
+      "moveType": "probe",
+      "mechanism": "reductio",
+      "standingEffect": "challenges",
+      "confidence": 0.87,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "הכי קאמר",
+        "כי קאמר",
+        "מיתיבי",
+        "אלמא",
+        "אלא",
+        "“the gemara raises an objection” (EN)",
+        "“the gemara challenges” (EN)",
+        "“if that is so” (EN)",
+        "“apparently” (EN)"
+      ],
+      "reasoning": "Markers: \"הכי קאמר\", \"כי קאמר\", \"מיתיבי\", \"אלמא\", \"אלא\", \"“the gemara raises an objection” (EN)\", \"“the gemara challenges” (EN)\", \"“if that is so” (EN)\", \"“apparently” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Pesachim 2a:6",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": "reinterpretation",
+      "standingEffect": "defends",
+      "confidence": 0.88,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "הכי קאמר",
+        "כי קאמר",
+        "אלא",
+        "“rather” (EN)"
+      ],
+      "reasoning": "Markers: \"הכי קאמר\", \"כי קאמר\", \"אלא\", \"“rather” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Pesachim 2a:7",
+      "category": "QUESTION",
+      "moveType": "probe",
+      "mechanism": "reductio",
+      "standingEffect": "challenges",
+      "confidence": 0.87,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "הכי קאמר",
+        "כי קאמר",
+        "מיתיבי",
+        "אלמא",
+        "אלא",
+        "“the gemara raises an objection” (EN)",
+        "“the gemara challenges” (EN)",
+        "“if that is so” (EN)",
+        "“apparently” (EN)",
+        "“rather” (EN)"
+      ],
+      "reasoning": "Markers: \"הכי קאמר\", \"כי קאמר\", \"מיתיבי\", \"אלמא\", \"אלא\", \"“the gemara raises an objection” (EN)\", \"“the gemara challenges” (EN)\", \"“if that is so” (EN)\", \"“apparently” (EN)\", \"“rather” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Pesachim 2a:8",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.88,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "קא משמע לן",
+        "דתנן",
+        "תנן",
+        "אלא",
+        "“as we learned in a mishna” (EN)",
+        "“we learned in a mishna” (EN)",
+        "“the gemara answers” (EN)",
+        "“the gemara asks” (EN)",
+        "“rather” (EN)"
+      ],
+      "reasoning": "Markers: \"קא משמע לן\", \"דתנן\", \"תנן\", \"אלא\", \"“as we learned in a mishna” (EN)\", \"“we learned in a mishna” (EN)\", \"“the gemara answers” (EN)\", \"“the gemara asks” (EN)\", \"“rather” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Pesachim 2a:9",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.94,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "מיתיבי",
+        "“the gemara raises an objection” (EN)"
+      ],
+      "reasoning": "Markers: \"מיתיבי\", \"“the gemara raises an objection” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Pesachim 2b:1",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": "reinterpretation",
+      "standingEffect": "defends",
+      "confidence": 0.81,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "הכי קאמר",
+        "כי קאמר",
+        "פשיטא",
+        "אלמא",
+        "“apparently” (EN)",
+        "“rather” (EN)"
+      ],
+      "reasoning": "Markers: \"הכי קאמר\", \"כי קאמר\", \"פשיטא\", \"אלמא\", \"“apparently” (EN)\", \"“rather” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Pesachim 2b:2",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.87,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "מיתיבי",
+        "הא ר",
+        "אלמא",
+        "“the gemara raises an objection” (EN)",
+        "“apparently” (EN)"
+      ],
+      "reasoning": "Markers: \"מיתיבי\", \"הא ר\", \"אלמא\", \"“the gemara raises an objection” (EN)\", \"“apparently” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Pesachim 2b:3",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.86,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "הכי קאמר",
+        "כי קאמר",
+        "מיתיבי",
+        "אלמא",
+        "“the gemara raises an objection” (EN)",
+        "“apparently” (EN)"
+      ],
+      "reasoning": "Markers: \"הכי קאמר\", \"כי קאמר\", \"מיתיבי\", \"אלמא\", \"“the gemara raises an objection” (EN)\", \"“apparently” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Pesachim 2b:4",
+      "category": "CONCLUSION",
+      "moveType": "maskana",
+      "mechanism": null,
+      "standingEffect": "settles",
+      "confidence": 0.79,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "שמע מינה",
+        "אמר רבי",
+        "מיתיבי",
+        "אמר רב",
+        "אלמא",
+        "“the gemara raises an objection” (EN)",
+        "“learn from” (EN)",
+        "“apparently” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"שמע מינה\", \"אמר רבי\", \"מיתיבי\", \"אמר רב\", \"אלמא\", \"“the gemara raises an objection” (EN)\", \"“learn from” (EN)\", \"“apparently” (EN)\", \"“rabbi” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Pesachim 2b:5",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.94,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "מיתיבי",
+        "“the gemara raises an objection” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"מיתיבי\", \"“the gemara raises an objection” (EN)\", \"“rabbi” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Pesachim 2b:6",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.78,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אמר ליה",
+        "“he said to him” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר ליה\", \"“he said to him” (EN)\", \"“rabbi” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Pesachim 2b:7",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.86,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אמר רבי",
+        "אמר רב",
+        "אלמא",
+        "“apparently” (EN)",
+        "“rather” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר רבי\", \"אמר רב\", \"אלמא\", \"“apparently” (EN)\", \"“rather” (EN)\", \"“rabbi” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Pesachim 2b:8",
+      "category": "QUESTION",
+      "moveType": "probe",
+      "mechanism": "reductio",
+      "standingEffect": "challenges",
+      "confidence": 0.85,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אמר ליה",
+        "אי הכי",
+        "“the gemara challenges” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר ליה\", \"אי הכי\", \"“the gemara challenges” (EN)\", \"“rabbi” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Pesachim 2b:9",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.87,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "הכי קאמר",
+        "כי קאמר",
+        "דתנן",
+        "תנן",
+        "אלא",
+        "“as we learned in a mishna” (EN)",
+        "“we learned in a mishna” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"הכי קאמר\", \"כי קאמר\", \"דתנן\", \"תנן\", \"אלא\", \"“as we learned in a mishna” (EN)\", \"“we learned in a mishna” (EN)\", \"“rabbi” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Pesachim 2b:10",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": "reinterpretation",
+      "standingEffect": "defends",
+      "confidence": 0.91,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "הכי קאמר",
+        "כי קאמר",
+        "אמר ליה",
+        "אמינא",
+        "“the gemara answers” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"הכי קאמר\", \"כי קאמר\", \"אמר ליה\", \"אמינא\", \"“the gemara answers” (EN)\", \"“rabbi” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Pesachim 2b:11",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": null,
+      "standingEffect": "defends",
+      "confidence": 0.6,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara answers” (EN)",
+        "“the gemara asks” (EN)",
+        "“apparently” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"“the gemara answers” (EN)\", \"“the gemara asks” (EN)\", \"“apparently” (EN)\", \"“rabbi” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Pesachim 2b:12",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": null,
+      "standingEffect": "defends",
+      "confidence": 0.64,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara answers” (EN)",
+        "“the gemara asks” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"“the gemara answers” (EN)\", \"“the gemara asks” (EN)\", \"“rabbi” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Pesachim 2b:13",
+      "category": "CONCLUSION",
+      "moveType": "maskana",
+      "mechanism": null,
+      "standingEffect": "settles",
+      "confidence": 0.87,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "שמע מינה",
+        "מיתיבי",
+        "אלמא",
+        "אלא",
+        "“the gemara raises an objection” (EN)",
+        "“learn from” (EN)",
+        "“apparently” (EN)"
+      ],
+      "reasoning": "Markers: \"שמע מינה\", \"מיתיבי\", \"אלמא\", \"אלא\", \"“the gemara raises an objection” (EN)\", \"“learn from” (EN)\", \"“apparently” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Pesachim 2b:14",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.94,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "מיתיבי",
+        "“the gemara raises an objection” (EN)",
+        "“apparently” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"מיתיבי\", \"“the gemara raises an objection” (EN)\", \"“apparently” (EN)\", \"“rabbi” (EN)\" Flow validity: 90%."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+ "sugya_id": "A5-sukkah-2a",
+ "title": "Sukkah 2a: Why is a sukka above twenty cubits unfit?",
+ "hebrew_title": "סוכה למעלה מעשרים אמה: מנא הני מילי",
+ "group": "A",
+ "ref_range": "Sukkah 2a:7-2b:4",
+ "range_note": "Runs from מנא הני מילי through the three derivations (Rabba, Rabbi Zeira, Rava), Abaye's challenges to Rabbi Zeira and Rava with their answers, and the Gemara's summary of why none of them accepts the others' verse (2b:1-4). Stops there; 2b:5 opens a new unit (כמאן אזלא, Rav's statements on the dispute).",
+ "segments": [
+  {
+   "ref": "Sukkah 2a:7",
+   "hebrew": "מנא הני מילי",
+   "english": "§ After clarifying its formulation, the Gemara addresses the halakha in the mishna and asks: From where are these matters, i.e., the halakha that a sukka may not exceed a height of twenty cubits, derived?"
+  },
+  {
+   "ref": "Sukkah 2a:8",
+   "hebrew": "אמר רבה דאמר קרא למען ידעו דורותיכם כי בסוכות הושבתי את בני ישראל עד עשרים אמה אדם יודע שהוא דר בסוכה למעלה מעשרים אמה אין אדם יודע שדר בסוכה משום דלא שלטא בה עינא",
+   "english": "Rabba said that it is derived as the verse states: “So that your future generations will know that I caused the children of Israel to reside in sukkot when I took them out of the land of Egypt” (Leviticus 23:43). In a sukka up to twenty cubits high, even without a concerted effort, a person is aware that he is residing in a sukka. His eye catches sight of the roofing, evoking the sukka and its associated mitzvot. However, in a sukka that is more than twenty cubits high, a person is not aware that he is residing in a sukka because his eye does not involuntarily catch sight of the roof, as at that height, without a concerted effort one would not notice the roofing."
+  },
+  {
+   "ref": "Sukkah 2a:9",
+   "hebrew": "רבי זירא אמר מהכא וסוכה תהיה לצל יומם מחורב עד עשרים אמה אדם יושב בצל סוכה למעלה מעשרים אמה אין אדם יושב בצל סוכה אלא בצל דפנות",
+   "english": "Rabbi Zeira said that it is derived from here: The verse states: “And there shall be a sukka for shade in the daytime from the heat, and for refuge and cover from storm and from rain” (Isaiah 4:6). In a sukka up to twenty cubits high, a person is sitting in the shade of the sukka, i.e., the shade of the roofing; in a sukka that is more than twenty cubits high, a person is not sitting in the shade of the roofing of the sukka but rather in the shade of the walls of the sukka, as their considerable height provides constant shade, rendering the shade of the roofing irrelevant."
+  },
+  {
+   "ref": "Sukkah 2a:10",
+   "hebrew": "אמר ליה אביי אלא מעתה העושה סוכתו בעשתרות קרנים הכי נמי דלא הוי סוכה",
+   "english": "Abaye said to him: But if it is so that one is required to sit in the shade of the roofing of the sukka, then in the case of one who makes his sukka in Ashterot Karnayim, which is located between two mountains that prevent sunlight from reaching there, so too, it is not a fit sukka, since he is not sitting in the shade of the roofing."
+  },
+  {
+   "ref": "Sukkah 2a:11",
+   "hebrew": "אמר ליה התם דל עשתרות קרנים איכא צל סוכה הכא דל דפנות ליכא צל סוכה",
+   "english": "Rabbi Zeira said to him: The two cases are not comparable; there, if one theoretically removes the Ashterot Karnayim mountains that obstruct the sunlight, there is still the shade of the roofing of the sukka. In that case, the sukka is properly constructed and there are only external factors that affect the sunlight. However, here, in the case of a sukka that is more than twenty cubits high, if one theoretically removes the walls of the sukka, there is no shade provided by the roofing of the sukka, since throughout the day sunlight will enter the sukka beneath the roofing from where the walls used to be."
+  },
+  {
+   "ref": "Sukkah 2a:12",
+   "hebrew": "ורבא אמר מהכא בסוכות תשבו שבעת ימים אמרה תורה כל שבעת הימים צא מדירת קבע ושב בדירת עראי עד עשרים אמה אדם עושה דירתו דירת עראי למעלה מעשרים אמה אין אדם עושה דירתו דירת עראי אלא דירת קבע",
+   "english": "Rava said that the halakha is derived from here: “In sukkot shall you reside seven days” (Leviticus 23:42). The Torah said: For the entire seven days, emerge from the permanent residence in which you reside year round and reside in a temporary residence, the sukka. In constructing a sukka up to twenty cubits high, a person can render his residence a temporary residence, as up to that height one can construct a structure that is not sturdy; however, in constructing a sukka above twenty cubits high, one cannot render his residence a temporary residence; rather, he must construct a sturdy permanent residence, which is unfit for use as a sukka."
+  },
+  {
+   "ref": "Sukkah 2a:13",
+   "hebrew": "אמר ליה אביי אלא מעתה עשה מחיצות של ברזל וסיכך על גבן הכי נמי דלא הוי סוכה",
+   "english": "Abaye said to him: But if that is so, then if he constructed a sukka with steel partitions and placed roofing over them, so too, there, say that it would not be a fit sukka, as any sukka constructed as a permanent residence would be unfit. However, there is no opinion that deems a sukka of that sort unfit."
+  },
+  {
+   "ref": "Sukkah 2a:14",
+   "hebrew": "אמר ליה הכי קאמינא לך עד עשרים אמה דאדם עושה דירתו דירת עראי כי עביד ליה דירת קבע נמי נפיק למעלה מעשרים אמה דאדם עושה דירתו דירת קבע כי עביד ליה דירת עראי נמי לא נפיק",
+   "english": "Rava said to him in response that this is what I am saying to you: In a case where one constructs a sukka up to twenty cubits high, a height that a person typically constructs a temporary residence, when he constructs a structure of that height that is sturdy like a permanent residence, he also fulfills his obligation. However, in a case where one constructs a sukka more than twenty cubits high, a height that a person typically constructs a permanent residence, even when he constructs it in a less sturdy fashion like a temporary residence, he does not fulfill his obligation."
+  },
+  {
+   "ref": "Sukkah 2b:1",
+   "hebrew": "כולהו כרבה לא אמרי ההוא ידיעה לדורות היא",
+   "english": "The Gemara explains why each of the Sages cited his own source and did not accept the sources cited by the others. All of them, Rabbi Zeira and Rava, did not say that the fact that a sukka more than twenty cubits high is unfit is derived from the verse: “So that your future generations will know that I caused the children of Israel to reside in sukkot when I took them out of the land of Egypt” (Leviticus 23:43), as did Rabba, because in their opinion that verse does not mandate one to be aware that he is sitting in a sukka; rather, it mandates knowledge for future generations of the exodus from Egypt."
+  },
+  {
+   "ref": "Sukkah 2b:2",
+   "hebrew": "כרבי זירא נמי לא אמרי ההוא לימות המשיח הוא דכתיב",
+   "english": "Similarly, they, Rabba and Rava, also did not say that it is derived from the verse: “And there shall be a sukka for shade in the daytime from the heat” (Isaiah 4:6), as did Rabbi Zeira, because in their opinion it is with regard to the messianic era that this verse is written. It means that God will be a shield and a shelter for the Jewish people; it is not referring to the structure of a sukka."
+  },
+  {
+   "ref": "Sukkah 2b:3",
+   "hebrew": "ורבי זירא אם כן לימא קרא וחופה תהיה לצל יומם ומאי וסוכה תהיה לצל יומם שמעת מינה תרתי",
+   "english": "The Gemara asks: And Rabbi Zeira, how would he respond to this objection? The Gemara answers that Rabbi Zeira could say: If it is so that the verse is merely a metaphor, let the verse say: And there shall be a canopy for shade in the daytime from the heat, which is the term used in the previous verse. And what is the meaning of: “And there shall be a sukka for shade in the daytime from the heat”? Learn from it two matters: One is the plain meaning of the verse, that God will be a canopy of glory for the Jewish people, and the second is that the essence of a sukka is to have the roofing provide shade."
+  },
+  {
+   "ref": "Sukkah 2b:4",
+   "hebrew": "כרבא נמי לא אמרי משום קושיא דאביי",
+   "english": "They, Rabba and Rabbi Zeira, also did not say that it is derived from the verse: “In sukkot shall you reside seven days” (Leviticus 23:42), as did Rava, due to the difficulty raised by Abaye with regard to a sukka with steel partitions. Since there is a weakness in each of the sources, it is understandable why the other Sages did not accept it."
+  }
+ ]
+}

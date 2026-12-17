@@ -1,0 +1,367 @@
+{
+ "sugya_id": "A3-kiddushin-2a",
+ "moves": [
+  {
+   "n": 1,
+   "sefaria_segments": [
+    "Kiddushin 2a:3"
+   ],
+   "start_aramaic": "גמ׳ האשה נקנית מאי שנא הכא",
+   "end_aramaic": "ומאי שנא התם דתני האיש מקדש",
+   "start_english": "GEMARA: The mishna teaches that a woman",
+   "end_english": "which teaches: A man betroths, using the language of betrothal?",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "probe",
+   "mechanism": "contradiction (wording of two mishnayot)",
+   "function": "probes",
+   "source_authority": "stam",
+   "standing_position_after": "Open question: why does this Mishna say 'the woman is acquired' when the Mishna in chapter 2 says 'the man betroths'?",
+   "ambiguity_flag": "Probe vs. kushya: מאי שנא ... ומאי שנא sets two mishnayot side by side like a contradiction, but it asks for the reason behind the wording rather than claiming an error.",
+   "explanation": "The Gemara quotes the Mishna's opening words and asks why its wording differs from the next chapter's. It is a request for the reason of a formulation, not an attack, so it is a probe; it ends where the answer (משום) begins."
+  },
+  {
+   "n": 2,
+   "sefaria_segments": [
+    "Kiddushin 2a:3"
+   ],
+   "start_aramaic": "משום דקא בעי למיתני כסף",
+   "end_aramaic": "משום דקא בעי למיתני כסף",
+   "start_english": "The Gemara explains: In this mishna",
+   "end_english": "which is the standard means of exchange in an act of acquisition.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "terutz",
+   "mechanism": "sevara (choice of wording follows the content taught)",
+   "function": "defends",
+   "source_authority": "stam",
+   "standing_position_after": "The Mishna uses acquisition language because it is about to teach betrothal with money.",
+   "ambiguity_flag": "",
+   "explanation": "משום opens the answer: money is the mark of a purchase, so the tanna chose the verb of purchase. It resolves the probe without paying any interpretive price yet, but it depends on money being linked to 'acquisition', which the next moves supply."
+  },
+  {
+   "n": 3,
+   "sefaria_segments": [
+    "Kiddushin 2a:4"
+   ],
+   "start_aramaic": "וכסף מנא לן",
+   "end_aramaic": "וכסף מנא לן",
+   "start_english": "And from where do we derive that betrothal",
+   "end_english": "by means of giving money?",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "probe",
+   "mechanism": "source (מנא לן)",
+   "function": "probes",
+   "source_authority": "stam",
+   "standing_position_after": "Answer of move 2 stands; its premise (that betrothal works by money) now needs a scriptural source.",
+   "ambiguity_flag": "",
+   "explanation": "מנא לן asks for the scriptural source of kiddushin by money. It is a separate probe because the answer in move 2 rests on it; the boundary falls before the source (גמר) is given."
+  },
+  {
+   "n": 4,
+   "sefaria_segments": [
+    "Kiddushin 2a:4"
+   ],
+   "start_aramaic": "גמר קיחה קיחה משדה עפרון",
+   "end_aramaic": "נתתי כסף השדה קח ממני",
+   "start_english": "It is derived by means of a verbal analogy",
+   "end_english": "so too, a woman can be acquired with money.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "derasha",
+   "mechanism": "gezeira shava (קיחה קיחה)",
+   "function": "supports",
+   "source_authority": "stam",
+   "standing_position_after": "Betrothal by money is learned from Ephron's field by the shared word 'taking'.",
+   "ambiguity_flag": "",
+   "explanation": "A gezeira shava answers the מנא לן: 'כי יקח איש אשה' is linked to 'קח ממני' at Ephron's field, where money was paid. This supplies the source; the link to the word 'acquisition' is still missing and comes next."
+  },
+  {
+   "n": 5,
+   "sefaria_segments": [
+    "Kiddushin 2a:5"
+   ],
+   "start_aramaic": "וקיחה איקרי קנין",
+   "end_aramaic": "השדה אשר קנה אברהם",
+   "start_english": "The Gemara continues: And the taking of Ephron’s field",
+   "end_english": "“The field which Abraham acquired” (Genesis 25:10).",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "derasha",
+   "mechanism": "verse usage (קיחה called קנין)",
+   "function": "supports",
+   "source_authority": "stam",
+   "standing_position_after": "Since the taking at Ephron's field is called קנין, money-betrothal belongs to the language of acquisition, so 'נקנית' fits.",
+   "ambiguity_flag": "",
+   "explanation": "The verse 'אשר קנה אברהם' shows that the 'taking' of the field is called acquisition, closing the chain from money to the word נקנית. It is a second step of the proof, not a new question."
+  },
+  {
+   "n": 6,
+   "sefaria_segments": [
+    "Kiddushin 2b:1"
+   ],
+   "start_aramaic": "אי נמי שדות בכסף יקנו",
+   "end_aramaic": "אי נמי שדות בכסף יקנו",
+   "start_english": "Alternatively, it can be proven",
+   "end_english": "“They shall acquire fields with money” (Jeremiah 32:44).",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "re'aya",
+   "mechanism": "alternative verse (אי נמי)",
+   "function": "supports",
+   "source_authority": "stam",
+   "standing_position_after": "Either verse shows that buying fields with money is called acquisition.",
+   "ambiguity_flag": "",
+   "explanation": "אי נמי offers a second source for the same link (fields are acquired with money). It does not replace move 5; both stand side by side, so it is an added proof, not a pivot."
+  },
+  {
+   "n": 7,
+   "sefaria_segments": [
+    "Kiddushin 2b:1"
+   ],
+   "start_aramaic": "תני האשה נקנית",
+   "end_aramaic": "תני האשה נקנית",
+   "start_english": "Consequently, as the tanna wanted to teach",
+   "end_english": "This explains why the terminology of acquisition is used in this mishna.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "terutz",
+   "mechanism": "conclusion of the answer",
+   "function": "settles",
+   "source_authority": "stam",
+   "standing_position_after": "Settled for now: because the Mishna teaches money, which is acquisition, it says האשה נקנית.",
+   "ambiguity_flag": "",
+   "explanation": "These words close the first round by returning to the Mishna's wording: therefore it taught נקנית. It is the end of the answer begun in move 2, marked off because the next words open a new question."
+  },
+  {
+   "n": 8,
+   "sefaria_segments": [
+    "Kiddushin 2b:2"
+   ],
+   "start_aramaic": "וניתני התם האיש קונה",
+   "end_aramaic": "וניתני התם האיש קונה",
+   "start_english": "The Gemara asks: But let the mishna teach there",
+   "end_english": "in the next chapter: A man acquires.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "kushya",
+   "mechanism": "logic (why not uniform wording)",
+   "function": "challenges",
+   "source_authority": "stam",
+   "standing_position_after": "Challenged: if acquisition language is right, the Mishna in chapter 2 should also say 'קונה'.",
+   "ambiguity_flag": "",
+   "explanation": "The Gemara turns the answer around: if acquisition is the proper term, the other Mishna should use it too. It is an objection from consistency, so a kushya; it ends before the answer מעיקרא."
+  },
+  {
+   "n": 9,
+   "sefaria_segments": [
+    "Kiddushin 2b:2"
+   ],
+   "start_aramaic": "מעיקרא תני לישנא דאורייתא",
+   "end_aramaic": "ולבסוף תני לישנא דרבנן",
+   "start_english": "The Gemara explains: Initially, the mishna taught",
+   "end_english": "it taught using the language of the Sages.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "terutz",
+   "mechanism": "distinction (Torah language vs. Rabbinic language)",
+   "function": "defends",
+   "source_authority": "stam",
+   "standing_position_after": "The first chapter uses the Torah's language (taking/acquisition), the second chapter the Sages' language (kiddushin).",
+   "ambiguity_flag": "",
+   "explanation": "The answer distinguishes between the two chapters by register of language. It saves the first answer by explaining why the other Mishna may differ, at no cost to this Mishna."
+  },
+  {
+   "n": 10,
+   "sefaria_segments": [
+    "Kiddushin 2b:2"
+   ],
+   "start_aramaic": "ומאי לישנא דרבנן",
+   "end_aramaic": "ומאי לישנא דרבנן",
+   "start_english": "And what is the reason that betrothal is called kiddushin",
+   "end_english": "in the language of the Sages?",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "probe",
+   "mechanism": "meaning (מאי)",
+   "function": "probes",
+   "source_authority": "stam",
+   "standing_position_after": "The distinction stands; the meaning of the Rabbinic term is asked.",
+   "ambiguity_flag": "",
+   "explanation": "מאי asks what the Rabbinic term means. It probes a detail of the answer just given and does not challenge it."
+  },
+  {
+   "n": 11,
+   "sefaria_segments": [
+    "Kiddushin 2b:2"
+   ],
+   "start_aramaic": "דאסר לה אכולי עלמא",
+   "end_aramaic": "דאסר לה אכולי עלמא כהקדש",
+   "start_english": "The reason is that through betrothal",
+   "end_english": "Therefore, this act is referred to as consecration.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "terutz",
+   "mechanism": "sevara (hekdesh analogy)",
+   "function": "defends",
+   "source_authority": "stam",
+   "standing_position_after": "Kiddushin is so called because the husband makes her forbidden to everyone like consecrated property.",
+   "ambiguity_flag": "",
+   "explanation": "The answer to the probe: the Rabbinic term describes the effect of betrothal, forbidding her to all like hekdesh. It closes the second round."
+  },
+  {
+   "n": 12,
+   "sefaria_segments": [
+    "Kiddushin 2b:3"
+   ],
+   "start_aramaic": "וניתני הכא האיש קונה",
+   "end_aramaic": "וניתני הכא האיש קונה",
+   "start_english": "The Gemara asks another question",
+   "end_english": "with the woman as the subject of the sentence?",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "kushya",
+   "mechanism": "logic (alternative wording: man as subject)",
+   "function": "challenges",
+   "source_authority": "stam",
+   "standing_position_after": "Challenged: even granting acquisition language, the Mishna here could have made the man the subject ('the man acquires').",
+   "ambiguity_flag": "",
+   "explanation": "A new objection about the subject of the sentence rather than the verb. Acquisition language is now accepted; the question is why the woman is the subject."
+  },
+  {
+   "n": 13,
+   "sefaria_segments": [
+    "Kiddushin 2b:3"
+   ],
+   "start_aramaic": "משום דקא בעי למיתנא סיפא",
+   "end_aramaic": "תנא נמי רישא בדידה",
+   "start_english": "The Gemara answers: This is because the tanna",
+   "end_english": "the halakha stated with regard to her in the first clause.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "terutz",
+   "mechanism": "sevara (parallel structure of reisha and seifa)",
+   "function": "defends",
+   "source_authority": "stam",
+   "standing_position_after": "The woman is the subject because the seifa ('and she acquires herself') is about her, so the reisha is phrased about her too.",
+   "ambiguity_flag": "",
+   "explanation": "The answer appeals to the Mishna's internal structure: the seifa must speak of her, so the reisha matches it. The answer invites the next objection, which proposes another wording that would keep both clauses about the man."
+  },
+  {
+   "n": 14,
+   "sefaria_segments": [
+    "Kiddushin 2b:4"
+   ],
+   "start_aramaic": "וניתני האיש קונה ומקנה",
+   "end_aramaic": "וניתני האיש קונה ומקנה",
+   "start_english": "The Gemara further asks: But if this is the reason",
+   "end_english": "Let it teach: The man can acquire a woman and transfer authority,",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "kushya",
+   "mechanism": "logic (alternative wording that keeps parallelism)",
+   "function": "challenges",
+   "source_authority": "stam",
+   "standing_position_after": "Challenged: the Mishna could have kept parallel structure with the man as subject of both clauses ('acquires and transfers').",
+   "ambiguity_flag": "",
+   "explanation": "The objection attacks the answer of move 13: parallelism does not force the woman as subject, since 'the man acquires and releases' would be parallel too."
+  },
+  {
+   "n": 15,
+   "sefaria_segments": [
+    "Kiddushin 2b:4"
+   ],
+   "start_aramaic": "משום דאיכא מיתת הבעל",
+   "end_aramaic": "מן שמיא הוא דמקני לה",
+   "start_english": "The Gemara answers: The mishna could not use the expression",
+   "end_english": "the man can actively transfer to the woman her release from marriage.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "terutz",
+   "mechanism": "distinction (death of the husband is not his act)",
+   "function": "defends",
+   "source_authority": "stam",
+   "standing_position_after": "'The man releases' cannot be said, because release by the husband's death comes from Heaven, not from him; so the seifa must be about her, and the answer of move 13 stands.",
+   "ambiguity_flag": "",
+   "explanation": "The answer shows that the proposed wording would be inaccurate for one of the two ways of release. This saves the parallel-structure answer."
+  },
+  {
+   "n": 16,
+   "sefaria_segments": [
+    "Kiddushin 2b:5"
+   ],
+   "start_aramaic": "ואי בעית אימא אי תנא קונה",
+   "end_aramaic": "הוה אמינא אפילו בעל כרחה",
+   "start_english": "And if you wish, say instead another explanation.",
+   "end_english": "without the need for the woman’s consent.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "hava amina",
+   "mechanism": "alternative answer (ואי בעית אימא) opened with a reductio",
+   "function": "defends",
+   "source_authority": "stam",
+   "standing_position_after": "Alternative line: had the Mishna said 'the man acquires', one would think he can acquire her even against her will.",
+   "ambiguity_flag": "",
+   "explanation": "ואי בעית אימא begins a second, independent answer to 'why not האיש קונה here'. It runs through the hava amina (הוה אמינא); it is a parallel branch, not an אלא, so the first answer is not retired."
+  },
+  {
+   "n": 17,
+   "sefaria_segments": [
+    "Kiddushin 2b:5"
+   ],
+   "start_aramaic": "תנא האשה נקנית",
+   "end_aramaic": "דמדעתה אין שלא מדעתה לא",
+   "start_english": "Therefore the mishna taught: The woman is acquired,",
+   "end_english": "but when he acts without her consent, no, she is not betrothed to him.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "chiddush",
+   "mechanism": "diyuk from the passive (נקנית implies her consent)",
+   "function": "settles",
+   "source_authority": "stam",
+   "standing_position_after": "Settled: the wording 'the woman is acquired' teaches that betrothal takes effect only with her consent.",
+   "ambiguity_flag": "Chiddush without the marker קא משמע לן: תנא ... plays the same role after a הוה אמינא.",
+   "explanation": "The answer to the hava amina: the passive form shows her consent is required. It is a halakhic novelty drawn from the wording, and the sugya rests here before turning to שלש."
+  }
+ ],
+ "arc": [
+  {
+   "claim": "The other Mishna (chapter 2) should also say 'the man acquires'",
+   "true_until_move": 8,
+   "retired_by_move": 9,
+   "how": "terutz: Torah language vs. Rabbinic language"
+  },
+  {
+   "claim": "This Mishna could have said 'the man acquires' (man as subject)",
+   "true_until_move": 12,
+   "retired_by_move": 13,
+   "how": "terutz: parallel with the seifa about her (and, alternatively, move 17)"
+  },
+  {
+   "claim": "The Mishna could have said 'the man acquires and releases'",
+   "true_until_move": 14,
+   "retired_by_move": 15,
+   "how": "terutz: release by death is from Heaven"
+  },
+  {
+   "claim": "Hava amina: if the Mishna said 'קונה', the man could acquire her against her will",
+   "true_until_move": 16,
+   "retired_by_move": 17,
+   "how": "chiddush from the wording נקנית: only with her consent"
+  }
+ ],
+ "structural_events": [
+  "move 6: אי נמי — second proof added alongside move 5, not a pivot",
+  "move 16: ואי בעית אימא — alternative answer branch beside moves 13-15; neither is retired",
+  "no אלא pivot, no תיובתא, no קשיא left open in this range"
+ ],
+ "chiddushim": [
+  {
+   "move": 17,
+   "chiddush": "Betrothal takes effect only with the woman's consent (שלא מדעתה לא)",
+   "hava_amina_blocked": "That a man could acquire a woman even against her will, as 'האיש קונה' would have suggested"
+  }
+ ],
+ "maskana": "The Mishna says האשה נקנית because it teaches betrothal with money, which is acquisition (learned from Ephron's field by קיחה קיחה, and taking there is called קנין). The next chapter's 'מקדש' is the Rabbinic term (he forbids her to all like hekdesh). The woman is the subject either to match the seifa ('she acquires herself', since 'he releases' fails for the husband's death) or, alternatively, to teach that betrothal requires her consent."
+}

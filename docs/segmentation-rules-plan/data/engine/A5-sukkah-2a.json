@@ -1,0 +1,190 @@
+{
+  "sugya_id": "A5-sukkah-2a",
+  "engine": "gemara-blocks main @ b85da51, rules+grammar pipeline",
+  "segments": [
+    {
+      "ref": "Sukkah 2a:7",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.6,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "מנא הני מילי"
+      ],
+      "reasoning": "Marker: \"מנא הני מילי\" Flow validity: 75%."
+    },
+    {
+      "ref": "Sukkah 2a:8",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.73,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "אמר רב"
+      ],
+      "reasoning": "Marker: \"אמר רב\" Flow validity: 70%."
+    },
+    {
+      "ref": "Sukkah 2a:9",
+      "category": "PIVOT",
+      "moveType": "ela_pivot",
+      "mechanism": null,
+      "standingEffect": "replaces",
+      "confidence": 0.87,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אלא",
+        "“rather” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"אלא\", \"“rather” (EN)\", \"“rabbi” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Sukkah 2a:10",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.79,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "אמר ליה",
+        "אלא",
+        "“abaye said” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר ליה\", \"אלא\", \"“abaye said” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Sukkah 2a:11",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.8,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "אמר ליה",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר ליה\", \"“rabbi” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Sukkah 2a:12",
+      "category": "PIVOT",
+      "moveType": "ela_pivot",
+      "mechanism": null,
+      "standingEffect": "replaces",
+      "confidence": 0.84,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אלא",
+        "“rava said” (EN)",
+        "“rather” (EN)"
+      ],
+      "reasoning": "Markers: \"אלא\", \"“rava said” (EN)\", \"“rather” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Sukkah 2a:13",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.79,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אמר ליה",
+        "אלא",
+        "“if that is so” (EN)",
+        "“abaye said” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר ליה\", \"אלא\", \"“if that is so” (EN)\", \"“abaye said” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Sukkah 2a:14",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.82,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אמר ליה",
+        "אמינא",
+        "“rava said” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר ליה\", \"אמינא\", \"“rava said” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Sukkah 2b:1",
+      "category": "PIVOT",
+      "moveType": "ela_pivot",
+      "mechanism": null,
+      "standingEffect": "replaces",
+      "confidence": 0.57,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“rather” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"“rather” (EN)\", \"“rabbi” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Sukkah 2b:2",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.54,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Marker: \"“rabbi” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Sukkah 2b:3",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": null,
+      "standingEffect": "defends",
+      "confidence": 0.54,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara answers” (EN)",
+        "“the gemara asks” (EN)",
+        "“learn from” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"“the gemara answers” (EN)\", \"“the gemara asks” (EN)\", \"“learn from” (EN)\", \"“rabbi” (EN)\" Flow validity: 50%."
+    },
+    {
+      "ref": "Sukkah 2b:4",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.54,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Marker: \"“rabbi” (EN)\" Flow validity: 90%."
+    }
+  ]
+}

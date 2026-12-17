@@ -1,0 +1,169 @@
+{
+ "sugya_id": "C3-megillah-10b",
+ "moves": [
+  {
+   "n": 1,
+   "sefaria_segments": [
+    "Megillah 10b:4"
+   ],
+   "start_aramaic": "ויהי בימי אחשורוש אמר רבי לוי",
+   "end_aramaic": "שנאמר ויהי אינו אלא לשון צער",
+   "start_english": "The opening verse of the Megilla states",
+   "end_english": "meaning woe and mourning.",
+   "speaker_layer": "named memra",
+   "speaker": "Rabbi Levi (some say Rabbi Yonatan), as a tradition from the Men of the Great Assembly",
+   "move_type": "memra",
+   "mechanism": "kelala (general exegetical principle)",
+   "function": "introduces",
+   "source_authority": "amoraic",
+   "standing_position_after": "Every place Scripture says vayhi, it signals grief (tza'ar).",
+   "ambiguity_flag": "ואיתימא records a variant attribution of the speaker (Rabbi Levi or Rabbi Yonatan); it does not change the content, so it is not tracked as a separate branch.",
+   "explanation": "The lemma ויהי בימי אחשורוש is followed by אמר רבי לוי, the classic memra opener; it states a sweeping principle (kelala) that the rest of the sugya tests. It is a position, not yet an argument."
+  },
+  {
+   "n": 2,
+   "sefaria_segments": [
+    "Megillah 10b:5",
+    "Megillah 10b:6",
+    "Megillah 10b:7"
+   ],
+   "start_aramaic": "ויהי בימי אחשורוש הוה המן",
+   "end_aramaic": "רק אתה לא תבנה הבית",
+   "start_english": "The Gemara cites several proofs corroborating",
+   "end_english": "“Yet you shall not build the house”",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "re'aya",
+   "mechanism": "illustration from verses",
+   "function": "supports",
+   "source_authority": "stam",
+   "standing_position_after": "The principle stands, supported by a dozen verses in which vayhi is followed by trouble.",
+   "ambiguity_flag": "No Aramaic support marker (no תא שמע / מסייע ליה); the list may be the stam's illustration or a continuation of Rabbi Levi's own tradition. Classified by function as support.",
+   "explanation": "A string of verse pairs (vayhi + the trouble that follows) whose only function is to corroborate the principle. It ends where the counter-verses begin with והכתיב."
+  },
+  {
+   "n": 3,
+   "sefaria_segments": [
+    "Megillah 10b:8"
+   ],
+   "start_aramaic": "והכתיב ויהי ביום השמיני",
+   "end_aramaic": "וכתיב התם ויהי (בקר) יום אחד",
+   "start_english": "But isn’t it written: “And it came to pass [vayhi] on the eighth day”",
+   "end_english": "not necessarily a portent of grief.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "kushya",
+   "mechanism": "contradiction (verse plus baraita, with a gezeira shava)",
+   "function": "challenges",
+   "source_authority": "tannaitic",
+   "standing_position_after": "The principle is under challenge: the eighth day of the Mishkan's inauguration is introduced with vayhi yet was a day of joy.",
+   "ambiguity_flag": "",
+   "explanation": "והכתיב opens an objection from a verse; the joy is established by a baraita (ותניא) using a gezeira shava to the day of Creation, so the challenge carries tannaitic weight. It ends where the short answer begins."
+  },
+  {
+   "n": 4,
+   "sefaria_segments": [
+    "Megillah 10b:9"
+   ],
+   "start_aramaic": "הא שכיב נדב ואביהוא",
+   "end_aramaic": "הא שכיב נדב ואביהוא",
+   "start_english": "The Gemara answers",
+   "end_english": "as Nadav and Avihu died.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "terutz",
+   "mechanism": "reinterpretation",
+   "function": "defends",
+   "source_authority": "stam",
+   "standing_position_after": "The principle survives: the eighth day also held grief, the death of Nadav and Avihu.",
+   "ambiguity_flag": "",
+   "explanation": "A bare answer with no marker: it does not deny the joy of the baraita but finds grief on the same day, so the verse still fits the rule. The whole Sefaria segment is the move."
+  },
+  {
+   "n": 5,
+   "sefaria_segments": [
+    "Megillah 10b:10"
+   ],
+   "start_aramaic": "והכתיב ויהי בשמונים שנה",
+   "end_aramaic": "והאיכא שלישי והאיכא טובא",
+   "start_english": "But isn’t it written: “And it came to pass [vayhi] in the four hundred",
+   "end_english": "the proposed principle is incorrect.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "kushya",
+   "mechanism": "contradiction (multiple counter-verses)",
+   "function": "challenges",
+   "source_authority": "stam",
+   "standing_position_after": "The sweeping principle is in trouble: the building of the Temple, Jacob meeting Rachel and the days of Creation all use vayhi with no grief, and there are many more.",
+   "ambiguity_flag": "The English adds 'Apparently, the proposed principle is incorrect', but the Aramaic gives no verdict word (neither קשיא nor תיובתא); the objection is simply not answered on its own terms and is overtaken by the next move.",
+   "explanation": "A second round of והכתיב objections, closed by והאיכא טובא ('there are many'), which signals that piecemeal answers will not work. No answer is given to these verses individually, which forces a reformulation."
+  },
+  {
+   "n": 6,
+   "sefaria_segments": [
+    "Megillah 10b:11"
+   ],
+   "start_aramaic": "אמר רב אשי כל ויהי",
+   "end_aramaic": "ויהי בימי אינו אלא לשון צער",
+   "start_english": "Rather, Rav Ashi said",
+   "end_english": "a term of impending grief.",
+   "speaker_layer": "named memra",
+   "speaker": "Rav Ashi",
+   "move_type": "memra",
+   "mechanism": "distinction (narrowing the principle)",
+   "function": "replaces",
+   "source_authority": "amoraic",
+   "standing_position_after": "Plain vayhi can go either way; only vayhi bimei ('and it was in the days of') always signals grief.",
+   "ambiguity_flag": "The English opens with 'Rather', but the Aramaic in this edition has no אלא; the move works as a pivot by function (the broad rule is dropped and a narrower one substituted). Some printed editions may read אלא אמר רב אשי; that is not in the fetched text.",
+   "explanation": "A new named memra that concedes the counter-examples (איכא הכי ואיכא הכי) and substitutes a narrower rule. This is the structural turning point: the original universal claim is retired, not refuted by a teyuvta but replaced by a restricted version."
+  },
+  {
+   "n": 7,
+   "sefaria_segments": [
+    "Megillah 10b:12"
+   ],
+   "start_aramaic": "חמשה ויהי בימי הוו",
+   "end_aramaic": "ויהי בימי אחז ויהי בימי יהויקים",
+   "start_english": "The Gemara states that there are five instances",
+   "end_english": "In all those incidents, grief ensued.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "re'aya",
+   "mechanism": "enumeration",
+   "function": "settles",
+   "source_authority": "stam",
+   "standing_position_after": "Settled: the five vayhi bimei verses (Ahasuerus, the judges, Amraphel, Ahaz, Jehoiakim) all introduce grief, so Rav Ashi's narrowed rule holds without exception.",
+   "ambiguity_flag": "",
+   "explanation": "The stam counts the cases covered by Rav Ashi's rule and shows each fits, closing the sugya. It supports the new standing position and serves as the conclusion."
+  }
+ ],
+ "arc": [
+  {
+   "claim": "Every vayhi in Scripture signals grief (Rabbi Levi / Rabbi Yonatan, as stated).",
+   "true_until_move": 5,
+   "retired_by_move": 6,
+   "how": "narrowed by Rav Ashi's distinction (functional pivot; no אלא in the Aramaic, no teyuvta)"
+  },
+  {
+   "claim": "The eighth day of the Mishkan disproves the rule.",
+   "true_until_move": 3,
+   "retired_by_move": 4,
+   "how": "terutz: Nadav and Avihu died that day"
+  }
+ ],
+ "structural_events": [
+  "move 3: kushya from verse plus baraita (והכתיב ... ותניא)",
+  "move 4: answered (the day also held grief)",
+  "move 5: kushya from many verses (והאיכא טובא), never answered directly",
+  "move 6: functional pivot: Rav Ashi replaces the universal rule with the narrower vayhi bimei rule (English 'Rather'; no אלא in the fetched Aramaic)",
+  "no תיובתא, no קשיא left open, no תיקו"
+ ],
+ "chiddushim": [
+  {
+   "move": 6,
+   "chiddush": "The sign of grief is the full phrase vayhi bimei, not the word vayhi alone.",
+   "hava_amina_blocked": "That every vayhi signals grief (the plain reading of the tradition in move 1), which the counter-verses in moves 3 and 5 contradict."
+  }
+ ],
+ "maskana": "Plain vayhi can introduce either joy or grief; vayhi bimei always introduces grief, as the five such verses show."
+}

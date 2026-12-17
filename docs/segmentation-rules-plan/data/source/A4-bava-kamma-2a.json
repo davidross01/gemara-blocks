@@ -1,0 +1,50 @@
+{
+ "sugya_id": "A4-bava-kamma-2a",
+ "title": "Bava Kamma 2a: Are the subcategories of damage like their primary categories?",
+ "hebrew_title": "תולדותיהן כיוצא בהן או לאו כיוצא בהן",
+ "group": "A",
+ "ref_range": "Bava Kamma 2a:5-2b:2",
+ "range_note": "Starts at the opening of the Gemara (מדקתני אבות). Runs through the Shabbat comparison (including the נפקא מינה and the question according to Rabbi Eliezer) and the comparison with impurity, which the Gemara sets beside Shabbat as the opposite case, and stops at Rav Pappa's answer for damages (2b:2), a resting point. The baraita of the three primary categories of the ox that follows (2b:3 on) begins a new unit, which later returns to explain Rav Pappa.",
+ "segments": [
+  {
+   "ref": "Bava Kamma 2a:5",
+   "hebrew": "גמ׳ מדקתני אבות מכלל דאיכא תולדות תולדותיהן כיוצא בהן או לאו כיוצא בהן",
+   "english": "GEMARA: From the fact that the mishna teaches its ruling employing the term: Primary categories, by inference, there are subcategories of those primary categories. The Gemara asks: Are their subcategories similar to them, i.e., to their respective primary categories, so that the same halakhot apply to them, or are they dissimilar to them?"
+  },
+  {
+   "ref": "Bava Kamma 2a:6",
+   "hebrew": "גבי שבת תנן אבות מלאכות ארבעים חסר אחת אבות מכלל דאיכא תולדות",
+   "english": "The Gemara cites additional areas of halakha where there are primary categories and subcategories and considers the relationship between them: With regard to Shabbat we learned in a mishna (Shabbat 73a): The primary categories of labor prohibited on Shabbat number forty-less-one. There too, from the fact that the mishna teaches its ruling employing the term: Primary categories, by inference, there are also subcategories."
+  },
+  {
+   "ref": "Bava Kamma 2a:7",
+   "hebrew": "תולדותיהן כיוצא בהן לא שנא אב חטאת ולא שנא תולדה חטאת לא שנא אב סקילה ולא שנא תולדה סקילה",
+   "english": "With regard to the primary categories of labor prohibited on Shabbat, their subcategories are similar to them, as it is no different if one unwittingly performed labor that is a primary category, for which he is liable to bring a sin-offering, and it is no different if one unwittingly performed labor that is a subcategory, for which he is liable to bring a sin-offering. Likewise, it is no different if one intentionally performed labor that is a primary category, for which he is liable to be executed by stoning, and it is no different if one intentionally performed labor that is a subcategory, for which he is liable to be executed by stoning."
+  },
+  {
+   "ref": "Bava Kamma 2a:8",
+   "hebrew": "ומאי איכא בין אב לתולדה נפקא מינה דאילו עביד שתי אבות בהדי הדדי אי נמי שתי תולדות בהדי הדדי מחייב אכל חדא וחדא ואילו עביד אב ותולדה דידיה לא מחייב אלא חדא",
+   "english": "And what difference is there between a primary category and a subcategory? The Gemara explains: The practical difference is that if one unwittingly performs two labors classified as different primary categories together, during a single lapse of awareness, or, alternatively, if one unwittingly performs two labors classified as subcategories of two different primary categories together, during a single lapse of awareness, one is liable to bring a sin-offering for each and every labor that he performed. Each primary category of labor is an independent transgression. While if one unwittingly performs a labor that is a primary category and another labor classified as its subcategory during a single lapse of awareness, he is liable to bring only one sin-offering."
+  },
+  {
+   "ref": "Bava Kamma 2a:9",
+   "hebrew": "ולרבי אליעזר דמחייב אתולדה במקום אב אמאי קרי ליה אב ואמאי קרי לה תולדה הך דהוה במשכן חשיבא קרי ליה אב הך דלא הוי במשכן חשיבא קרי לה תולדה",
+   "english": "The Gemara asks: And according to Rabbi Eliezer, who deems one liable to bring two sin-offerings even if one performs a labor classified as a subcategory together with a labor that is its primary category, why is one labor characterized as a primary category and why is the other labor characterized as a subcategory? The Gemara explains: Of the labors prohibited on Shabbat, that which was a significant labor in the Tabernacle, the Sages characterized it as a primary category, and that which was not a significant labor in the Tabernacle, the Sages characterized it as a subcategory. The labors prohibited on Shabbat are derived from the labors employed in the construction of the Tabernacle; therefore, their classification is also based on their significance in its construction."
+  },
+  {
+   "ref": "Bava Kamma 2a:10",
+   "hebrew": "גבי טומאות תנן אבות הטומאות השרץ והשכבת זרע",
+   "english": "With regard to ritual impurities, we learned in the mishna (Kelim 1:1): The primary categories of ritual impurity are as follows: Any of the eight species of the creeping animal enumerated in the Torah (Leviticus 11:29–30), and semen,"
+  },
+  {
+   "ref": "Bava Kamma 2b:1",
+   "hebrew": "וטמא מת תולדותיהן לאו כיוצא בהן דאילו אב מטמא אדם וכלים ואילו תולדות אוכלין ומשקין מטמא אדם וכלים לא מטמא",
+   "english": "and one who is impure with impurity imparted by a human corpse. A person, a vessel, or food that is rendered impure through contact with an item classified as a primary category of ritual impurity is characterized as a subcategory. In that domain, their subcategories are dissimilar to them, as any person or item classified as a primary category of ritual impurity impurifies a person and impurifies any vessels with which it comes into contact, while a person or item classified as a subcategory of ritual impurity impurifies food or drink, but does not impurify a person or vessels."
+  },
+  {
+   "ref": "Bava Kamma 2b:2",
+   "hebrew": "הכא מאי אמר רב פפא יש מהן כיוצא בהן ויש מהן לאו כיוצא בהן",
+   "english": "After determining that there are instances where the legal status of subcategories is like that of primary categories, e.g., Shabbat, and there are instances where the legal status of subcategories is dissimilar to that of primary categories, e.g., ritual impurity, the Gemara asks: Here, with regard to the laws of damages, what is the relationship between the primary categories and their subcategories? Rav Pappa said: There are, among the primary categories of damage, some whose subcategories are similar to them, and there are, among them, some whose subcategories are dissimilar to them."
+  }
+ ]
+}

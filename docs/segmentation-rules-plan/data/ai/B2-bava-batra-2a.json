@@ -1,0 +1,691 @@
+{
+ "sugya_id": "B2-bava-batra-2a",
+ "moves": [
+  {
+   "n": 1,
+   "sefaria_segments": [
+    "Bava Batra 2a:6"
+   ],
+   "start_aramaic": "גמ׳ סברוה מאי מחיצה גודא",
+   "end_aramaic": "גמ׳ סברוה מאי מחיצה גודא",
+   "start_english": "GEMARA: The Sages initially assumed:",
+   "end_english": "It means a partition,",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "hava amina",
+   "mechanism": "initial assumption (סברוה) with meaning probe (מאי)",
+   "function": "introduces",
+   "source_authority": "stam",
+   "standing_position_after": "Working assumption: מחיצה in the Mishna means a physical partition (גודא).",
+   "ambiguity_flag": "סברוה marks a provisional assumption, but the reading גודא itself survives to the end of this range; what is put at risk is the inference drawn from it (move 3).",
+   "explanation": "סברוה signals what the Sages first assumed, and מאי asks the meaning of the word. The reading is provisional, so it is tagged hava amina even though it is later reaffirmed."
+  },
+  {
+   "n": 2,
+   "sefaria_segments": [
+    "Bava Batra 2a:6",
+    "Bava Batra 2b:1"
+   ],
+   "start_aramaic": "כדתניא מחיצת הכרם שנפרצה",
+   "end_aramaic": "קידש וחייב באחריותה",
+   "start_english": "as it is taught in a baraita:",
+   "end_english": "that deriving benefit from the grain is now prohibited.",
+   "speaker_layer": "tannaitic text",
+   "speaker": "",
+   "move_type": "baraita",
+   "mechanism": "usage proof (מחיצת הכרם = a fence)",
+   "function": "supports",
+   "source_authority": "tannaitic",
+   "standing_position_after": "The baraita shows 'מחיצה' used for a physical fence (מחיצת הכרם), supporting the reading גודא.",
+   "ambiguity_flag": "",
+   "explanation": "כדתניא brings a baraita where מחיצה plainly means a fence around a vineyard. It is cited only for word usage; the move crosses into 2b:1, where the baraita ends."
+  },
+  {
+   "n": 3,
+   "sefaria_segments": [
+    "Bava Batra 2b:2"
+   ],
+   "start_aramaic": "טעמא דרצו הא לא",
+   "end_aramaic": "אלמא היזק ראיה לאו שמיה היזק",
+   "start_english": "According to the understanding that the term meḥitza means a partition,",
+   "end_english": "is not called damage.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "diyuk",
+   "mechanism": "inference from wording (טעמא ד... הא לא ...; אלמא)",
+   "function": "introduces",
+   "source_authority": "stam",
+   "standing_position_after": "If מחיצה is a wall and it is built only when both wished, then without agreement no wall is forced: היזק ראיה is not damage.",
+   "ambiguity_flag": "",
+   "explanation": "טעמא דרצו הא לא רצו is a precise inference from 'שרצו', concluded with אלמא. This is the claim the whole sugya will test, so it opens a new move."
+  },
+  {
+   "n": 4,
+   "sefaria_segments": [
+    "Bava Batra 2b:3"
+   ],
+   "start_aramaic": "ואימא מחיצה פלוגתא",
+   "end_aramaic": "כדכתיב ותהי מחצת העדה",
+   "start_english": "The Gemara objects to this conclusion: But say that the term meḥitza",
+   "end_english": "referring to the half of the spoil that belonged to the entire congregation.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "dchiya",
+   "mechanism": "alternative reading (ואימא) supported by a verse",
+   "function": "deflects",
+   "source_authority": "stam",
+   "standing_position_after": "The inference is put in doubt: מחיצה may mean 'division' (פלוגתא), as in מחצת העדה.",
+   "ambiguity_flag": "ואימא functions like דלמא here: it rereads the source the inference rests on.",
+   "explanation": "ואימא proposes another sense of the word, which removes the basis of move 3 without yet asserting the opposite law. It is therefore a deflection of the inference."
+  },
+  {
+   "n": 5,
+   "sefaria_segments": [
+    "Bava Batra 2b:3"
+   ],
+   "start_aramaic": "וכיון דרצו בונין את",
+   "end_aramaic": "אלמא היזק ראיה שמיה היזק",
+   "start_english": "According to this interpretation the mishna means:",
+   "end_english": "Apparently, it may be concluded that damage caused by sight is called damage.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "diyuk",
+   "mechanism": "inference under the alternative reading (אלמא)",
+   "function": "challenges",
+   "source_authority": "stam",
+   "standing_position_after": "On the reading פלוגתא, once they wish to divide, a wall is built even against one's will: היזק ראיה is damage.",
+   "ambiguity_flag": "",
+   "explanation": "The alternative reading yields the opposite inference, closed again with אלמא. The standing position is now split between two readings with opposite laws."
+  },
+  {
+   "n": 6,
+   "sefaria_segments": [
+    "Bava Batra 2b:4"
+   ],
+   "start_aramaic": "אי הכי האי שרצו",
+   "end_aramaic": "שרצו לחצות מבעי ליה",
+   "start_english": "The Gemara rejects this line of reasoning: If it is so",
+   "end_english": "as the tanna should have said: Who wished to divide.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "kushya",
+   "mechanism": "reductio from wording (אי הכי ... מבעי ליה)",
+   "function": "refutes",
+   "source_authority": "stam",
+   "standing_position_after": "The reading פלוגתא is pressed: the Mishna would have said 'שרצו לחצות'.",
+   "ambiguity_flag": "Severity: the sugya never answers this difficulty and does not return to פלוגתא, so the reading is in effect dropped, but no תיובתא is declared.",
+   "explanation": "אי הכי marks a reductio from the wording. The פלוגתא reading is not defended afterward, so this move effectively removes it, though without decisive language."
+  },
+  {
+   "n": 7,
+   "sefaria_segments": [
+    "Bava Batra 2b:4"
+   ],
+   "start_aramaic": "אלא מאי גודא",
+   "end_aramaic": "בונין אותו מבעי ליה",
+   "start_english": "Rather, what is the meaning of the term meḥitza? A partition.",
+   "end_english": "since the wall and the partition are one and the same.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "kushya",
+   "mechanism": "counter-challenge (אלא מאי) from wording",
+   "function": "challenges",
+   "source_authority": "stam",
+   "standing_position_after": "The reading גודא is challenged in turn: the Mishna should then have said 'בונין אותו', not 'בונין את הכותל'.",
+   "ambiguity_flag": "אלא מאי here is a counter-retort ('but what then, a wall? that has its own problem'), not a clean pivot that replaces the line; the English 'Rather' can mislead. Likely underlying use: אלא מאי as a counter-kushya.",
+   "explanation": "The defender of פלוגתא answers that the גודא reading has a wording problem of its own. It challenges the reading the sugya will keep, so it is labeled a kushya rather than an ela-pivot."
+  },
+  {
+   "n": 8,
+   "sefaria_segments": [
+    "Bava Batra 2b:4"
+   ],
+   "start_aramaic": "אי תנא אותו הוה אמינא",
+   "end_aramaic": "הוה אמינא במסיפס בעלמא",
+   "start_english": "The Gemara responds: Had the tanna taught: They build it,",
+   "end_english": "I would say that a mere partition of pegs [bimseifas] would suffice.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "hava amina",
+   "mechanism": "explains a wording (הוה אמינא)",
+   "function": "defends",
+   "source_authority": "stam",
+   "standing_position_after": "Defence of גודא: 'בונין אותו' would have allowed a mere peg partition.",
+   "ambiguity_flag": "",
+   "explanation": "הוה אמינא opens the reason the Mishna repeated 'הכותל': without it one would think a light peg partition suffices. It is the first half of a hava amina / chiddush pair."
+  },
+  {
+   "n": 9,
+   "sefaria_segments": [
+    "Bava Batra 2b:4"
+   ],
+   "start_aramaic": "קא משמע לן כותל:",
+   "end_aramaic": "קא משמע לן כותל:",
+   "start_english": "He therefore teaches us that they build an actual wall,",
+   "end_english": "all in accordance with the regional custom.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "chiddush",
+   "mechanism": "קא משמע לן",
+   "function": "settles",
+   "source_authority": "stam",
+   "standing_position_after": "Settled: מחיצה means a partition and the Mishna requires a real wall; hence (move 3) היזק ראיה is not damage.",
+   "ambiguity_flag": "",
+   "explanation": "קא משמע לן states what the extra word teaches: a full wall. With the גודא reading defended and the פלוגתא reading left unanswered, the inference of move 3 stands."
+  },
+  {
+   "n": 10,
+   "sefaria_segments": [
+    "Bava Batra 2b:5"
+   ],
+   "start_aramaic": "בונין את הכותל באמצע",
+   "end_aramaic": "וכו׳: פשיטא",
+   "start_english": "The mishna teaches: Partners who wished to make a partition",
+   "end_english": "Why should one of them contribute more than the other?",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "probe",
+   "mechanism": "peshita (obviousness)",
+   "function": "probes",
+   "source_authority": "stam",
+   "standing_position_after": "Question on the Mishna: building in the middle seems obvious.",
+   "ambiguity_flag": "",
+   "explanation": "A new quotation of the Mishna (דיבור המתחיל) followed by פשיטא, which demands the hidden point of the clause. It is a side question within the sugya, not part of the היזק ראיה thread."
+  },
+  {
+   "n": 11,
+   "sefaria_segments": [
+    "Bava Batra 2b:6"
+   ],
+   "start_aramaic": "לא צריכא דקדים חד",
+   "end_aramaic": "דקדים חד ורצייה לחבריה",
+   "start_english": "The Gemara answers: No, it is necessary to state this halakha",
+   "end_english": "convinced the other that they should build a partition.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "okimta",
+   "mechanism": "case narrowing (לא צריכא)",
+   "function": "defends",
+   "source_authority": "stam",
+   "standing_position_after": "The clause is needed for a case where one partner persuaded the other.",
+   "ambiguity_flag": "Okimta vs. terutz: לא צריכא sets a specific case rather than narrowing a ruling that was attacked.",
+   "explanation": "לא צריכא answers the peshita by naming the case where the law is not obvious. It narrows the clause's purpose, the mark of an okimta."
+  },
+  {
+   "n": 12,
+   "sefaria_segments": [
+    "Bava Batra 2b:6"
+   ],
+   "start_aramaic": "מהו דתימא מצי אמר",
+   "end_aramaic": "בתשמישתא לא איתרצאי לך",
+   "start_english": "Lest you say that the second can later say",
+   "end_english": "for the building of a wall.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "hava amina",
+   "mechanism": "מהו דתימא",
+   "function": "defends",
+   "source_authority": "stam",
+   "standing_position_after": "Hava amina: the persuaded partner could say he agreed only to give up airspace, not usable ground.",
+   "ambiguity_flag": "",
+   "explanation": "מהו דתימא states the wrong thought the clause blocks. It ends before קא משמע לן."
+  },
+  {
+   "n": 13,
+   "sefaria_segments": [
+    "Bava Batra 2b:6"
+   ],
+   "start_aramaic": "קא משמע לן",
+   "end_aramaic": "קא משמע לן",
+   "start_english": "To counter this, the mishna teaches us",
+   "end_english": "they must each contribute a part of the courtyard for the building of the wall.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "chiddush",
+   "mechanism": "קא משמע לן",
+   "function": "settles",
+   "source_authority": "stam",
+   "standing_position_after": "Settled: even when one persuaded the other, both give ground and the wall stands in the middle.",
+   "ambiguity_flag": "",
+   "explanation": "קא משמע לן closes the peshita: the clause teaches that agreement to a partition includes giving ground equally."
+  },
+  {
+   "n": 14,
+   "sefaria_segments": [
+    "Bava Batra 2b:7"
+   ],
+   "start_aramaic": "והיזק ראיה לאו שמיה",
+   "end_aramaic": "כופין וחולקין חלונות דרב נחמן)",
+   "start_english": "After having determined that the wording of the mishna",
+   "end_english": "Garden, wall, compels, and they divide, windows, as Rav Naḥman.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "kushya",
+   "mechanism": "rhetorical challenge introducing a series (with mnemonic)",
+   "function": "challenges",
+   "source_authority": "stam",
+   "standing_position_after": "The conclusion 'היזק ראיה is not damage' is put in question; a list of sources to test it is announced.",
+   "ambiguity_flag": "Kushya vs. probe: 'and is it not damage?' is a rhetorical question that opens a series of ta shema objections; the bracketed סימן is a mnemonic, not an argument.",
+   "explanation": "The Gemara returns to the inference of move 3 and questions it. The mnemonic lists the coming proofs; it is kept in this move because it is a heading, not a separate argument."
+  },
+  {
+   "n": 15,
+   "sefaria_segments": [
+    "Bava Batra 2b:8"
+   ],
+   "start_aramaic": "תא שמע וכן בגינה",
+   "end_aramaic": "תא שמע וכן בגינה",
+   "start_english": "The Gemara suggests: Come and hear",
+   "end_english": "is called damage.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "kushya",
+   "mechanism": "ta shema (from the Mishna's garden clause)",
+   "function": "challenges",
+   "source_authority": "tannaitic",
+   "standing_position_after": "Challenged: the Mishna obligates a partition in a garden, which suggests היזק ראיה is damage.",
+   "ambiguity_flag": "תא שמע could introduce proof or objection; here it objects to the standing position.",
+   "explanation": "The source is the same Mishna's garden clause, brought against the conclusion that היזק ראיה is not damage. It is an objection, so kushya."
+  },
+  {
+   "n": 16,
+   "sefaria_segments": [
+    "Bava Batra 2b:9"
+   ],
+   "start_aramaic": "גינה שאני",
+   "end_aramaic": "גינה שאני",
+   "start_english": "The Gemara answers: A garden is different",
+   "end_english": "with regard to the halakha governing invasion of privacy,",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "dchiya",
+   "mechanism": "distinction (שאני)",
+   "function": "deflects",
+   "source_authority": "stam",
+   "standing_position_after": "Deflected: a garden is a special case.",
+   "ambiguity_flag": "",
+   "explanation": "שאני neutralizes the proof by setting the garden apart. The reason for the difference comes in the next move."
+  },
+  {
+   "n": 17,
+   "sefaria_segments": [
+    "Bava Batra 2b:9"
+   ],
+   "start_aramaic": "כדרבי אבא דאמר רבי",
+   "end_aramaic": "בשעה שהיא עומדת בקמותיה",
+   "start_english": "in accordance with the statement of Rabbi Abba,",
+   "end_english": "no proof can be brought with regard to the matter of damage caused by sight.",
+   "speaker_layer": "named memra",
+   "speaker": "Rabbi Abba citing Rav Huna citing Rav",
+   "move_type": "memra",
+   "mechanism": "support for the distinction (evil eye)",
+   "function": "supports",
+   "source_authority": "amoraic",
+   "standing_position_after": "The garden partition is due to the evil eye on standing crops (Rabbi Abba), not to היזק ראיה; היזק ראיה is still not damage.",
+   "ambiguity_flag": "",
+   "explanation": "A transmitted memra (אמר ... אמר ... אמר) gives the reason gardens differ. It is quoted to support the deflection, so it is a memra used as support."
+  },
+  {
+   "n": 18,
+   "sefaria_segments": [
+    "Bava Batra 2b:10"
+   ],
+   "start_aramaic": "והא וכן קתני",
+   "end_aramaic": "והא וכן קתני",
+   "start_english": "The Gemara objects: But the mishna teaches:",
+   "end_english": "governed by the same rationale.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "kushya",
+   "mechanism": "wording (וכן links garden to courtyard)",
+   "function": "challenges",
+   "source_authority": "tannaitic",
+   "standing_position_after": "Challenged: 'וכן' ties the garden to the courtyard, so the reason should be the same.",
+   "ambiguity_flag": "",
+   "explanation": "והא ... קתני objects to the deflection from the Mishna's own word וכן. It is short and ends before the answer."
+  },
+  {
+   "n": 19,
+   "sefaria_segments": [
+    "Bava Batra 2b:10"
+   ],
+   "start_aramaic": "אגויל וגזית",
+   "end_aramaic": "אגויל וגזית",
+   "start_english": "The Gemara answers: The term: And similarly,",
+   "end_english": "in accordance with regional custom.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "terutz",
+   "mechanism": "reinterpretation (וכן refers to the building materials)",
+   "function": "defends",
+   "source_authority": "stam",
+   "standing_position_after": "Answered: 'וכן' refers only to the building materials, so the garden deflection stands.",
+   "ambiguity_flag": "",
+   "explanation": "A two-word reinterpretation: וכן compares materials, not reasons. The garden proof is now fully deflected."
+  },
+  {
+   "n": 20,
+   "sefaria_segments": [
+    "Bava Batra 2b:11"
+   ],
+   "start_aramaic": "תא שמע כותל חצר שנפל",
+   "end_aramaic": "לבנות עד ארבע אמות",
+   "start_english": "The Gemara suggests: Come and hear a proof from a mishna (5a):",
+   "end_english": "This indicates that damage caused by sight is called damage.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "kushya",
+   "mechanism": "ta shema (Mishna 5a)",
+   "function": "challenges",
+   "source_authority": "tannaitic",
+   "standing_position_after": "Challenged: the court compels rebuilding a fallen courtyard wall to four cubits, suggesting היזק ראיה is damage.",
+   "ambiguity_flag": "",
+   "explanation": "A second ta shema from a later Mishna is brought against the standing position."
+  },
+  {
+   "n": 21,
+   "sefaria_segments": [
+    "Bava Batra 2b:11"
+   ],
+   "start_aramaic": "נפל שאני",
+   "end_aramaic": "נפל שאני",
+   "start_english": "The Gemara rejects this proof: The case of a wall that fell is different;",
+   "end_english": "the court compels the owners to rebuild it as it was.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "dchiya",
+   "mechanism": "distinction (שאני: prior agreement)",
+   "function": "deflects",
+   "source_authority": "stam",
+   "standing_position_after": "Deflected: a wall that fell is different, since they had already agreed to a wall.",
+   "ambiguity_flag": "",
+   "explanation": "שאני sets the case apart, removing the proof without conceding the law."
+  },
+  {
+   "n": 22,
+   "sefaria_segments": [
+    "Bava Batra 2b:12"
+   ],
+   "start_aramaic": "ודקארי לה מאי קארי",
+   "end_aramaic": "ודקארי לה מאי קארי לה",
+   "start_english": "The Gemara expresses its astonishment:",
+   "end_english": "why did he ask it at all?",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "probe",
+   "mechanism": "questioning the question (on the asker's reasoning)",
+   "function": "probes",
+   "source_authority": "stam",
+   "standing_position_after": "Question: the source plainly speaks of a fallen wall, so why was it brought as a proof?",
+   "ambiguity_flag": "Probe vs. kushya: it attacks the asker's question, not the standing position.",
+   "explanation": "The Gemara asks why the proof was offered at all. It targets the previous move's premise, not the standing position, so it is labeled a probe."
+  },
+  {
+   "n": 23,
+   "sefaria_segments": [
+    "Bava Batra 2b:12"
+   ],
+   "start_aramaic": "סיפא איצטריכא ליה",
+   "end_aramaic": "ולמעלה אין מחייבין אותו",
+   "start_english": "The Gemara answers: He who asked the question maintains",
+   "end_english": "there is no further invasion of privacy.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "terutz",
+   "mechanism": "reinterpretation (the Mishna's point is the seifa)",
+   "function": "defends",
+   "source_authority": "stam",
+   "standing_position_after": "The asker read 'fell' as incidental, the point being the limit of four cubits; the stam's deflection 'נפל שאני' still stands.",
+   "ambiguity_flag": "",
+   "explanation": "The answer explains the asker's reading: the Mishna mentions a fallen wall only for its seifa. This explains why the proof was raised but does not undo the deflection of move 21."
+  },
+  {
+   "n": 24,
+   "sefaria_segments": [
+    "Bava Batra 2b:13"
+   ],
+   "start_aramaic": "תא שמע כופין אותו לבנות",
+   "end_aramaic": "שמע מינה היזק ראיה שמיה היזק",
+   "start_english": "The Gemara suggests: Come and hear an additional proof",
+   "end_english": "Learn from it that damage caused by sight is called damage.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "kushya",
+   "mechanism": "ta shema with shma minah (Mishna 7b)",
+   "function": "challenges",
+   "source_authority": "tannaitic",
+   "standing_position_after": "Challenged: residents are compelled to build a gatehouse and door, so היזק ראיה is damage.",
+   "ambiguity_flag": "",
+   "explanation": "A third ta shema, sealed with שמע מינה, pressing the opposite conclusion."
+  },
+  {
+   "n": 25,
+   "sefaria_segments": [
+    "Bava Batra 2b:13"
+   ],
+   "start_aramaic": "הזיקא דרבים שאני",
+   "end_aramaic": "הזיקא דרבים שאני",
+   "start_english": "The Gemara answers: This is not a proof",
+   "end_english": "is different and certainly called damage.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "dchiya",
+   "mechanism": "distinction (exposure to the public)",
+   "function": "deflects",
+   "source_authority": "stam",
+   "standing_position_after": "Deflected: exposure to the public is different; between two individuals היזק ראיה is still not damage.",
+   "ambiguity_flag": "",
+   "explanation": "שאני again distinguishes the case, leaving the standing position intact for individuals."
+  },
+  {
+   "n": 26,
+   "sefaria_segments": [
+    "Bava Batra 2b:14"
+   ],
+   "start_aramaic": "ודיחיד לא",
+   "end_aramaic": "ודיחיד לא",
+   "start_english": "The Gemara asks: And is exposure to the sight of an individual",
+   "end_english": "not considered damage?",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "kushya",
+   "mechanism": "rhetorical challenge (narrowed to an individual)",
+   "function": "challenges",
+   "source_authority": "stam",
+   "standing_position_after": "The narrowed position ('not damage between individuals') is put in question.",
+   "ambiguity_flag": "",
+   "explanation": "A short rhetorical question that accepts the public distinction and presses the narrowed claim. It opens the next ta shema."
+  },
+  {
+   "n": 27,
+   "sefaria_segments": [
+    "Bava Batra 2b:14"
+   ],
+   "start_aramaic": "תא שמע אין חולקין את",
+   "end_aramaic": "וכדי לזה חולקין",
+   "start_english": "Come and hear a proof that it is called damage",
+   "end_english": "they do divide the courtyard at the request of one of the owners.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "kushya",
+   "mechanism": "ta shema with inference (Mishna 11a; הא ...)",
+   "function": "challenges",
+   "source_authority": "tannaitic",
+   "standing_position_after": "A Mishna is cited: a courtyard large enough is divided at one partner's request.",
+   "ambiguity_flag": "",
+   "explanation": "תא שמע brings a Mishna and draws its positive implication (הא יש בה ... חולקין). The challenge itself is completed by the next move's inference."
+  },
+  {
+   "n": 28,
+   "sefaria_segments": [
+    "Bava Batra 2b:14"
+   ],
+   "start_aramaic": "מאי לאו בכותל",
+   "end_aramaic": "מאי לאו בכותל",
+   "start_english": "What, is it not so that the courtyard must be divided with a wall",
+   "end_english": "that will prevent one neighbor from seeing the other?",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "diyuk",
+   "mechanism": "inference (מאי לאו)",
+   "function": "challenges",
+   "source_authority": "stam",
+   "standing_position_after": "Challenged: the division is presumably by a wall, so היזק ראיה between individuals is damage.",
+   "ambiguity_flag": "",
+   "explanation": "מאי לאו proposes the reading that would make the Mishna a proof. It is split from the citation because it is the step the answer attacks."
+  },
+  {
+   "n": 29,
+   "sefaria_segments": [
+    "Bava Batra 2b:14"
+   ],
+   "start_aramaic": "לא במסיפס בעלמא",
+   "end_aramaic": "לא במסיפס בעלמא",
+   "start_english": "The Gemara answers: No, perhaps it is divided",
+   "end_english": "through which one can still see.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "dchiya",
+   "mechanism": "alternative reading (a peg partition only)",
+   "function": "deflects",
+   "source_authority": "stam",
+   "standing_position_after": "Deflected: the division may be with a mere peg partition, so היזק ראיה between individuals is still not damage.",
+   "ambiguity_flag": "",
+   "explanation": "לא rejects the 'מאי לאו' reading; the division need not block sight. The proof is neutralized without conceding the law."
+  },
+  {
+   "n": 30,
+   "sefaria_segments": [
+    "Bava Batra 2b:15"
+   ],
+   "start_aramaic": "תא שמע החלונות בין מלמעלה",
+   "end_aramaic": "ארבע אמות",
+   "start_english": "The Gemara further suggests: Come and hear another proof",
+   "end_english": "whether above, below, or opposite.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "kushya",
+   "mechanism": "ta shema (Mishna 22a)",
+   "function": "challenges",
+   "source_authority": "tannaitic",
+   "standing_position_after": "A Mishna on distancing a wall from windows is brought.",
+   "ambiguity_flag": "",
+   "explanation": "A fifth ta shema begins with the Mishna; the point that makes it an objection comes from the baraita cited next."
+  },
+  {
+   "n": 31,
+   "sefaria_segments": [
+    "Bava Batra 2b:15"
+   ],
+   "start_aramaic": "ותני עלה מלמעלן כדי",
+   "end_aramaic": "מכנגדן כדי שלא יאפיל",
+   "start_english": "And a baraita is taught with regard to that mishna:",
+   "end_english": "This indicates that there is a concern about the damage caused by exposure to the gaze of others.",
+   "speaker_layer": "tannaitic text",
+   "speaker": "",
+   "move_type": "baraita",
+   "mechanism": "tannaitic explanation of the Mishna (ותני עלה)",
+   "function": "challenges",
+   "source_authority": "tannaitic",
+   "standing_position_after": "Challenged: the baraita explains the distances as preventing looking in, so היזק ראיה is damage.",
+   "ambiguity_flag": "",
+   "explanation": "ותני עלה brings a baraita that gives the reason (שלא יציץ ויראה), which is what makes the Mishna an objection. It is tannaitic data, so labeled baraita with the function of challenging."
+  },
+  {
+   "n": 32,
+   "sefaria_segments": [
+    "Bava Batra 2b:16"
+   ],
+   "start_aramaic": "הזיקא דבית שאני",
+   "end_aramaic": "הזיקא דבית שאני",
+   "start_english": "The Gemara rejects this argument:",
+   "end_english": "it is possible that the residents are indifferent to being observed.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "dchiya",
+   "mechanism": "distinction (a house vs. a courtyard)",
+   "function": "deflects",
+   "source_authority": "stam",
+   "standing_position_after": "Deflected: a house is different; in a shared courtyard היזק ראיה is still not damage (the series continues on 2b-3a).",
+   "ambiguity_flag": "",
+   "explanation": "שאני distinguishes a house from a courtyard. This is the resting point of the range: all five proofs so far have been deflected, and the position from move 3 stands, narrowed."
+  }
+ ],
+ "arc": [
+  {
+   "claim": "מחיצה means פלוגתא (division), so the Mishna forces a wall and היזק ראיה is damage",
+   "true_until_move": 5,
+   "retired_by_move": 6,
+   "how": "אי הכי reductio from the wording (שרצו לחצות מבעי ליה); never answered, no תיובתא declared"
+  },
+  {
+   "claim": "The reading גודא fails on the wording (should say בונין אותו)",
+   "true_until_move": 7,
+   "retired_by_move": 9,
+   "how": "hava amina / קא משמע לן: a real wall, not a peg partition"
+  },
+  {
+   "claim": "Hava amina: a persuaded partner agreed only to give up airspace, not usable ground",
+   "true_until_move": 12,
+   "retired_by_move": 13,
+   "how": "קא משמע לן"
+  },
+  {
+   "claim": "The garden clause proves היזק ראיה is damage",
+   "true_until_move": 15,
+   "retired_by_move": 16,
+   "how": "dchiya: גינה שאני (evil eye, Rabbi Abba); וכן refers to materials (move 19)"
+  },
+  {
+   "claim": "The fallen-wall Mishna proves היזק ראיה is damage",
+   "true_until_move": 20,
+   "retired_by_move": 21,
+   "how": "dchiya: נפל שאני"
+  },
+  {
+   "claim": "The gatehouse Mishna proves היזק ראיה is damage",
+   "true_until_move": 24,
+   "retired_by_move": 25,
+   "how": "dchiya: הזיקא דרבים שאני"
+  },
+  {
+   "claim": "Dividing a courtyard at one partner's request means a wall, so היזק ראיה between individuals is damage",
+   "true_until_move": 28,
+   "retired_by_move": 29,
+   "how": "dchiya: perhaps only a peg partition"
+  },
+  {
+   "claim": "The windows Mishna and baraita prove היזק ראיה is damage",
+   "true_until_move": 31,
+   "retired_by_move": 32,
+   "how": "dchiya: הזיקא דבית שאני"
+  },
+  {
+   "claim": "היזק ראיה is not damage, without qualification",
+   "true_until_move": 24,
+   "retired_by_move": 25,
+   "how": "narrowed by distinctions: the claim now holds only for individuals in a shared courtyard (moves 25, 29, 32)"
+  }
+ ],
+ "structural_events": [
+  "move 1: סברוה — provisional assumption",
+  "move 6: אי הכי reductio; the פלוגתא reading is dropped without a תיובתא",
+  "move 7: אלא מאי — counter-challenge, not a clean pivot",
+  "move 14: series of ta shema objections announced with a mnemonic",
+  "moves 15-32: five objections (garden, fallen wall, gatehouse, dividing a courtyard, windows), each deflected with שאני or a rereading; none becomes a תיובתא",
+  "range ends open: the next proof (Rav Naḥman in Shmuel's name, 2b:17) continues on 3a"
+ ],
+ "chiddushim": [
+  {
+   "move": 9,
+   "chiddush": "The partners must build a real wall (כותל), by regional custom",
+   "hava_amina_blocked": "Had the Mishna said 'בונין אותו', a mere peg partition would have sufficed"
+  },
+  {
+   "move": 13,
+   "chiddush": "Even when one partner persuaded the other, each gives up ground and the wall stands in the middle",
+   "hava_amina_blocked": "The persuaded partner could say he agreed to lose airspace, not usable ground"
+  }
+ ],
+ "maskana": "At this resting point: מחיצה means a wall (גודא), and since the wall is built only when both partners wish it, היזק ראיה between partners in a courtyard is not counted as damage. Every proof brought so far is deflected as a special case (garden and evil eye, a wall that fell, exposure to the public, a peg partition, a house). The question is not finally settled in this range; the sugya continues on 3a."
+}

@@ -1,0 +1,50 @@
+{
+ "sugya_id": "A3-kiddushin-2a",
+ "title": "Kiddushin 2a: Why \"the woman is acquired\" and not \"the man betroths\"?",
+ "hebrew_title": "האשה נקנית – מאי שנא הכא ומאי שנא התם",
+ "group": "A",
+ "ref_range": "Kiddushin 2a:3-2b:5",
+ "range_note": "Starts at the opening of the Gemara and runs through the four rounds on the Mishna's wording (נקנית vs. האיש מקדש, why not האיש קונה there, why not האיש קונה here, why not קונה ומקנה) and the closing ואי בעית אימא. Stops at 2b:5, a resting point; the Gemara then moves to a new question about the word שלש (2b:6 on).",
+ "segments": [
+  {
+   "ref": "Kiddushin 2a:3",
+   "hebrew": "גמ׳ האשה נקנית מאי שנא הכא דתני האשה נקנית ומאי שנא התם דתני האיש מקדש משום דקא בעי למיתני כסף",
+   "english": "GEMARA: The mishna teaches that a woman can be acquired in three ways. The Gemara asks: What is different here that this mishna teaches: A woman is acquired, using the language of acquisition, and what is different there, in the beginning of the next chapter (42a), which teaches: A man betroths, using the language of betrothal? The Gemara explains: In this mishna the tanna utilized the language of acquisition because he wanted to teach about betrothal through money, which is the standard means of exchange in an act of acquisition."
+  },
+  {
+   "ref": "Kiddushin 2a:4",
+   "hebrew": "וכסף מנא לן גמר קיחה קיחה משדה עפרון כתיב הכא כי יקח איש אשה וכתיב התם נתתי כסף השדה קח ממני",
+   "english": "The Gemara continues its explanation: And from where do we derive that betrothal is accomplished by means of giving money? It is derived by means of a verbal analogy between the term expressing taking stated with regard to betrothal and from the term expressing taking with regard to the field of Ephron. How so? It is written here, with regard to marriage: “When a man takes a woman” (Deuteronomy 24:1), and it is written there, concerning Abraham’s purchase of the field of the Cave of Machpelah from Ephron the Hittite: “I will give money for the field; take it from me” (Genesis 23:13). This verbal analogy teaches that just as Ephron’s field was acquired with money, so too, a woman can be acquired with money."
+  },
+  {
+   "ref": "Kiddushin 2a:5",
+   "hebrew": "וקיחה איקרי קנין דכתיב השדה אשר קנה אברהם",
+   "english": "The Gemara continues: And the taking of Ephron’s field is called an acquisition in the Torah, as it is written with regard to the same issue: “The field which Abraham acquired” (Genesis 25:10)."
+  },
+  {
+   "ref": "Kiddushin 2b:1",
+   "hebrew": "אי נמי שדות בכסף יקנו תני האשה נקנית",
+   "english": "Alternatively, it can be proven that purchasing a field with money is called an acquisition from the verse: “They shall acquire fields with money” (Jeremiah 32:44). Consequently, as the tanna wanted to teach that a woman can be betrothed with money, he taught: A woman is acquired. This explains why the terminology of acquisition is used in this mishna."
+  },
+  {
+   "ref": "Kiddushin 2b:2",
+   "hebrew": "וניתני התם האיש קונה מעיקרא תני לישנא דאורייתא ולבסוף תני לישנא דרבנן ומאי לישנא דרבנן דאסר לה אכולי עלמא כהקדש",
+   "english": "The Gemara asks: But let the mishna teach there, in the next chapter: A man acquires. The Gemara explains: Initially, the mishna taught using the language of the Torah, in which betrothal is called taking. And ultimately, in the next chapter, it taught using the language of the Sages. And what is the reason that betrothal is called kiddushin, literally, consecration, in the language of the Sages? The reason is that through betrothal the husband renders her forbidden to everyone like consecrated property. Therefore, this act is referred to as consecration."
+  },
+  {
+   "ref": "Kiddushin 2b:3",
+   "hebrew": "וניתני הכא האיש קונה משום דקא בעי למיתנא סיפא וקונה את עצמה בדידה תנא נמי רישא בדידה",
+   "english": "The Gemara asks another question with regard to the difference in wording between the two mishnayot: And let it teach here, as in the following chapter: A man acquires. Why does this mishna teach: The woman is acquired, with the woman as the subject of the sentence? The Gemara answers: This is because the tanna wanted to teach in the latter clause of the mishna: And she acquires herself, which is stated with regard to her. Therefore, the tanna also taught the halakha stated with regard to her in the first clause."
+  },
+  {
+   "ref": "Kiddushin 2b:4",
+   "hebrew": "וניתני האיש קונה ומקנה משום דאיכא מיתת הבעל דלאו איהו קא מקני מן שמיא הוא דמקני לה",
+   "english": "The Gemara further asks: But if this is the reason, the mishna could have been formulated entirely differently. Let it teach: The man can acquire a woman and transfer authority, i.e., grant her the release from marriage in the form of a bill of divorce. The Gemara answers: The mishna could not use the expression: Transfer, because there is the case of the husband’s death, in which it is not he who transfers authority. Rather, it is from Heaven that her freedom is transferred to her. Therefore, the mishna could not issue a general statement that the man can actively transfer to the woman her release from marriage."
+  },
+  {
+   "ref": "Kiddushin 2b:5",
+   "hebrew": "ואי בעית אימא אי תנא קונה הוה אמינא אפילו בעל כרחה תנא האשה נקנית דמדעתה אין שלא מדעתה לא",
+   "english": "And if you wish, say instead another explanation. If the mishna had taught: The man acquires the woman, I would say that he can acquire her even against her will, as indicated by the expression: He acquires. One might have assumed that the betrothal depends on the husband, without the need for the woman’s consent. Therefore the mishna taught: The woman is acquired, from which it may be inferred that with her consent, yes, he can acquire her as a wife, but when he acts without her consent, no, she is not betrothed to him."
+  }
+ ]
+}

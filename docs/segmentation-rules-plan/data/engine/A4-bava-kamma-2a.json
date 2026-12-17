@@ -1,0 +1,117 @@
+{
+  "sugya_id": "A4-bava-kamma-2a",
+  "engine": "gemara-blocks main @ b85da51, rules+grammar pipeline",
+  "segments": [
+    {
+      "ref": "Bava Kamma 2a:5",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.68,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Marker: \"“the gemara asks” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Bava Kamma 2a:6",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.91,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "תנן",
+        "“we learned in a mishna” (EN)"
+      ],
+      "reasoning": "Markers: \"תנן\", \"“we learned in a mishna” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Kamma 2a:7",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.58,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 70%."
+    },
+    {
+      "ref": "Bava Kamma 2a:8",
+      "category": "PIVOT",
+      "moveType": "ela_pivot",
+      "mechanism": null,
+      "standingEffect": "replaces",
+      "confidence": 0.78,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אלא"
+      ],
+      "reasoning": "Marker: \"אלא\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Kamma 2a:9",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.72,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "“the gemara asks” (EN)",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"“the gemara asks” (EN)\", \"“rabbi” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Kamma 2a:10",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.84,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "תנן"
+      ],
+      "reasoning": "Marker: \"תנן\" Flow validity: 90%."
+    },
+    {
+      "ref": "Bava Kamma 2b:1",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.6,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [],
+      "reasoning": "No explicit marker found — defaulted by context. Flow validity: 75%."
+    },
+    {
+      "ref": "Bava Kamma 2b:2",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.76,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אמר רב",
+        "“the gemara asks” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר רב\", \"“the gemara asks” (EN)\" Flow validity: 90%."
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "sugya_id": "B5-berakhot-23b",
+  "moves": [
+    {
+      "n": 1,
+      "sefaria_segments": [
+        "Berakhot 23b:2"
+      ],
+      "start_aramaic": "תנו רבנן לא יאחז אדם",
+      "end_aramaic": "קבע ולא שינת עראי",
+      "start_english": "The Sages taught: One may not hold",
+      "end_english": "nor even a brief nap.",
+      "speaker_layer": "tannaitic text",
+      "speaker": "anonymous baraita (תנו רבנן)",
+      "move_type": "baraita",
+      "mechanism": "",
+      "function": "introduces",
+      "source_authority": "tannaitic",
+      "standing_position_after": "A baraita rules that one may not pray holding tefillin or a Torah scroll, nor urinate or sleep (fixed or brief sleep) while holding them.",
+      "ambiguity_flag": "",
+      "explanation": "Opened by תנו רבנן, the baraita marker; it supplies the tannaitic data the whole sugya argues over. The move ends where אמר שמואל opens a separate amoraic statement."
+    },
+    {
+      "n": 2,
+      "sefaria_segments": [
+        "Berakhot 23b:2"
+      ],
+      "start_aramaic": "אמר שמואל סכין ומעות",
+      "end_aramaic": "הרי אלו כיוצא בהן",
+      "start_english": "Shmuel said: Not only should",
+      "end_english": "will distract him from his prayer.",
+      "speaker_layer": "named memra",
+      "speaker": "Shmuel",
+      "move_type": "memra",
+      "mechanism": "",
+      "function": "introduces",
+      "source_authority": "amoraic",
+      "standing_position_after": "The baraita stands; Shmuel extends its prayer clause to holding a knife, money, a bowl or a loaf.",
+      "ambiguity_flag": "",
+      "explanation": "A new אמר + named amora marks a memra. It adds a ruling alongside the baraita rather than probing or challenging it, and the sugya does not take it up again in this range."
+    },
+    {
+      "n": 3,
+      "sefaria_segments": [
+        "Berakhot 23b:3"
+      ],
+      "start_aramaic": "אמר רבא אמר רב ששת",
+      "end_aramaic": "מתניתא דבית שמאי היא",
+      "start_english": "Rava said that Rav Sheshet said:",
+      "end_english": "the opinion of Beit Shammai.",
+      "speaker_layer": "named memra",
+      "speaker": "Rava citing Rav Sheshet",
+      "move_type": "memra",
+      "mechanism": "tannai hi (attribution of the baraita to Beit Shammai)",
+      "function": "challenges",
+      "source_authority": "amoraic",
+      "standing_position_after": "Per Rav Sheshet, the halakha does not follow the baraita (at least its clause on urinating while holding tefillin), because it reflects Beit Shammai, not Beit Hillel.",
+      "ambiguity_flag": "",
+      "explanation": "Chained transmission (אמר רבא אמר רב ששת) marks a memra; it does not dispute the baraita's text, which an amora cannot refute, but disqualifies it as halakha by assigning it to Beit Shammai. This memra becomes the standing position the rest of the sugya tests."
+    },
+    {
+      "n": 4,
+      "sefaria_segments": [
+        "Berakhot 23b:3"
+      ],
+      "start_aramaic": "דאי בית הלל השתא",
+      "end_aramaic": "בית הכסא עראי מיבעיא",
+      "start_english": "As if it was in accordance",
+      "end_english": "urinates in a makeshift bathroom?",
+      "speaker_layer": "named memra",
+      "speaker": "Rava citing Rav Sheshet (or stam explaining him)",
+      "move_type": "re'aya",
+      "mechanism": "sevara: kal vachomer from Beit Hillel's permission in a regular bathroom",
+      "function": "supports",
+      "source_authority": "amoraic",
+      "standing_position_after": "Rav Sheshet's attribution is backed by logic: Beit Hillel, who permit holding tefillin in a regular bathroom, would surely permit it in a makeshift one, so a baraita forbidding it must be Beit Shammai.",
+      "ambiguity_flag": "Unclear whether the reasoning דאי בית הלל ... מיבעיא is part of Rav Sheshet's memra or the stam's gloss on it; the Aramaic flows straight on with ד- ('for'), which reads as the memra's own justification.",
+      "explanation": "The ד- clause gives the reason for the attribution, so it is a supporting argument (sevara by a fortiori), not a new position. Boundary set where the rhetorical מיבעיא closes the argument and מיתיבי opens an objection."
+    },
+    {
+      "n": 5,
+      "sefaria_segments": [
+        "Berakhot 23b:4"
+      ],
+      "start_aramaic": "מיתיבי דברים שהתרתי לך",
+      "end_aramaic": "הא לא שרו ולא מידי",
+      "start_english": "The Gemara raised an objection based",
+      "end_english": "matters which I permitted you to do here?",
+      "speaker_layer": "stam",
+      "speaker": "",
+      "move_type": "kushya",
+      "mechanism": "tannaitic objection (מיתיבי) read via מאי לאו",
+      "function": "challenges",
+      "source_authority": "tannaitic",
+      "standing_position_after": "Rav Sheshet's attribution is under attack: the baraita's line 'matters I permitted you here I forbade you there' presumes something was permitted in a regular bathroom, which fits only Beit Hillel.",
+      "ambiguity_flag": "The English 'raised an objection' renders מיתיבי, the formal tannaitic objection to an amora that becomes a תיובתא if not answered.",
+      "explanation": "מיתיבי opens a tannaitic objection against an amoraic memra. The stam's מאי לאו תפילין proposes reading the cited line as about tefillin, and אי אמרת בשלמא ... אלא אי אמרת shows that reading fits Beit Hillel only. All of it is one challenge, ending before the deflection כי תניא ההיא."
+    },
+    {
+      "n": 6,
+      "sefaria_segments": [
+        "Berakhot 23b:5"
+      ],
+      "start_aramaic": "כי תניא ההיא לענין",
+      "end_aramaic": "לאחריו טפח ולפניו ולא כלום",
+      "start_english": "This challenge is rejected by the",
+      "end_english": "and nothing before him.",
+      "speaker_layer": "stam",
+      "speaker": "",
+      "move_type": "dchiya",
+      "mechanism": "reinterpretation: the cited line refers to uncovering one or two handbreadths, supported by two conflicting baraitot",
+      "function": "deflects",
+      "source_authority": "stam",
+      "standing_position_after": "Rav Sheshet stands for now: the line 'matters I permitted here I forbade there' may refer not to tefillin but to how much one uncovers, which two baraitot state differently.",
+      "ambiguity_flag": "",
+      "explanation": "כי תניא ההיא ('when that was taught, it was about...') re-reads the objecting source so that it no longer proves anything about tefillin, which is a deflection, not a concession. It also brings two baraitot that seem to conflict, which the next moves must reconcile."
+    },
+    {
+      "n": 7,
+      "sefaria_segments": [
+        "Berakhot 23b:6"
+      ],
+      "start_aramaic": "מאי לאו אידי ואידי באיש",
+      "end_aramaic": "כאן לגדולים כאן לקטנים",
+      "start_english": "What, are not both this baraita",
+      "end_english": "I have prohibited you from doing there.",
+      "speaker_layer": "stam",
+      "speaker": "",
+      "move_type": "terutz",
+      "mechanism": "distinction (לא קשיא ... כאן ... כאן): defecation vs urination, both said of a man",
+      "function": "defends",
+      "source_authority": "stam",
+      "standing_position_after": "First reconciliation of the two baraitot: both speak of a man; two handbreadths in front when urinating (makeshift setting), nothing in front when defecating (regular bathroom), which would give 'permitted here, forbidden there'.",
+      "ambiguity_flag": "The English renders גדולים / קטנים as defecation / urination. 'Is not difficult' here is the resolution formula לא קשיא, not a bare קשיא left standing.",
+      "explanation": "לא קשיא כאן ... כאן is the standard distinction resolving a contradiction, introduced tentatively with מאי לאו. It shores up the deflection of move 6, so it defends Rav Sheshet's standing position indirectly."
+    },
+    {
+      "n": 8,
+      "sefaria_segments": [
+        "Berakhot 23b:7"
+      ],
+      "start_aramaic": "ותסברא אי בקטנים",
+      "end_aramaic": "לאחריו טפח למה לי",
+      "start_english": "The Gemara rejects this explanation:",
+      "end_english": "bare one handbreadth behind him?",
+      "speaker_layer": "stam",
+      "speaker": "",
+      "move_type": "kushya",
+      "mechanism": "redundancy (למה לי) against the distinction",
+      "function": "challenges",
+      "source_authority": "stam",
+      "standing_position_after": "The defecation/urination distinction is shaken: if the baraita were about urinating, uncovering a handbreadth behind would be pointless.",
+      "ambiguity_flag": "",
+      "explanation": "ותסברא ('and do you think so?') with למה לי is a redundancy objection to the terutz just offered. It targets only the defecation/urination reading, not the deflection as a whole, so the boundary falls before the אלא that replaces it."
+    },
+    {
+      "n": 9,
+      "sefaria_segments": [
+        "Berakhot 23b:7"
+      ],
+      "start_aramaic": "אלא אידי ואידי בגדולים",
+      "end_aramaic": "הא באיש הא באשה",
+      "start_english": "Rather, both this baraita and",
+      "end_english": "to account for inadvertent urination.",
+      "speaker_layer": "stam",
+      "speaker": "",
+      "move_type": "ela-pivot",
+      "mechanism": "distinction: man vs woman, both when defecating",
+      "function": "replaces",
+      "source_authority": "stam",
+      "standing_position_after": "The deflection survives on a new footing: both baraitot concern defecation; a man uncovers two handbreadths in front, a woman none.",
+      "ambiguity_flag": "",
+      "explanation": "אלא discards the defecation/urination distinction and substitutes a man/woman distinction (again לא קשיא הא ... הא). It is a replacement within the defensive line, keeping move 6's reading of the cited line alive."
+    },
+    {
+      "n": 10,
+      "sefaria_segments": [
+        "Berakhot 23b:8"
+      ],
+      "start_aramaic": "אי הכי הא דקתני",
+      "end_aramaic": "דרכא דמלתא הכי איתא",
+      "start_english": "The Gemara challenges this: If so,",
+      "end_english": "need to uncover themselves differently.",
+      "speaker_layer": "stam",
+      "speaker": "",
+      "move_type": "kushya",
+      "mechanism": "reductio (אי הכי) from the baraita's own wording 'an a fortiori inference with no answer'",
+      "function": "challenges",
+      "source_authority": "tannaitic",
+      "standing_position_after": "The man/woman reading, and with it the whole deflection, is in trouble: the baraita calls its point an unanswerable kal vachomer, which makes no sense for a mere natural difference between men and women.",
+      "ambiguity_flag": "The English 'is difficult' glosses an אי הכי reductio, not a bare קשיא; the Aramaic has no קשיא here.",
+      "explanation": "אי הכי draws an implication of the current reading and shows it clashes with the baraita's phrase זהו קל וחומר שאין עליו תשובה. It ends at the stam's own answer to its rhetorical question (דרכא דמלתא הכי איתא), which exposes the absurdity."
+    },
+    {
+      "n": 11,
+      "sefaria_segments": [
+        "Berakhot 23b:9"
+      ],
+      "start_aramaic": "אלא לאו תפילין",
+      "end_aramaic": "אלא לאו תפילין",
+      "start_english": "Rather, is it not so that",
+      "end_english": "similarly referring to phylacteries.",
+      "speaker_layer": "stam",
+      "speaker": "",
+      "move_type": "ela-pivot",
+      "mechanism": "return to the original reading of the objecting source",
+      "function": "replaces",
+      "source_authority": "stam",
+      "standing_position_after": "The deflection line (moves 6-9) is abandoned: the baraita's 'permitted here, forbidden there' does refer to tefillin, which fits Beit Hillel only.",
+      "ambiguity_flag": "",
+      "explanation": "אלא לאו discards every reinterpretation tried since move 6 and reinstates the objection's reading from move 5. It is separated from the teyuvta because it is the pivot that makes the refutation unavoidable."
+    },
+    {
+      "n": 12,
+      "sefaria_segments": [
+        "Berakhot 23b:9"
+      ],
+      "start_aramaic": "ותיובתא דרבא אמר רב ששת",
+      "end_aramaic": "אמר רב ששת תיובתא",
+      "start_english": "And the refutation of that which",
+      "end_english": "is indeed a conclusive refutation.",
+      "speaker_layer": "stam",
+      "speaker": "",
+      "move_type": "teyuvta",
+      "mechanism": "",
+      "function": "refutes",
+      "source_authority": "tannaitic",
+      "standing_position_after": "Rav Sheshet's claim that the baraita is Beit Shammai's (and not halakha) is decisively refuted; the baraita stands as consistent with Beit Hillel.",
+      "ambiguity_flag": "",
+      "explanation": "The doubled formula תיובתא דפלוני תיובתא is the decisive refutation of an amora from a tannaitic source he cannot be reconciled with. The memra introduced in move 3 is removed from the board here."
+    }
+  ],
+  "arc": [
+    {
+      "claim": "Rav Sheshet: the baraita forbidding holding tefillin while urinating is Beit Shammai's, so the halakha does not follow it.",
+      "true_until_move": 11,
+      "retired_by_move": 12,
+      "how": "teyuvta"
+    },
+    {
+      "claim": "The baraita's line 'matters I permitted here I forbade there' refers to uncovering one or two handbreadths, not to tefillin.",
+      "true_until_move": 10,
+      "retired_by_move": 11,
+      "how": "ela (אלא לאו תפילין) after the אי הכי reductio"
+    },
+    {
+      "claim": "The two handbreadth baraitot differ as defecation vs urination (both of a man).",
+      "true_until_move": 7,
+      "retired_by_move": 9,
+      "how": "ela, after the ותסברא ... למה לי objection in move 8"
+    },
+    {
+      "claim": "The two handbreadth baraitot differ as man vs woman (both defecating).",
+      "true_until_move": 9,
+      "retired_by_move": 11,
+      "how": "ela (אלא לאו), after the אי הכי reductio in move 10"
+    }
+  ],
+  "structural_events": [
+    "move 5: מיתיבי, tannaitic objection to Rav Sheshet's memra",
+    "move 6: deflection (כי תניא ההיא) of the objection",
+    "move 9: אלא pivot inside the defensive line (defecation/urination replaced by man/woman)",
+    "move 11: אלא לאו pivot abandoning the whole deflection",
+    "move 12: תיובתא ... תיובתא, Rav Sheshet's memra decisively refuted",
+    "no קשיא or תיקו left open within this range (the sugya goes on at 23b:10 with מכל מקום קשיא, outside the range)"
+  ],
+  "chiddushim": [],
+  "maskana": "Rav Sheshet's attribution of the baraita to Beit Shammai is refuted (תיובתא): the baraita's 'permitted here, forbidden there' concerns tefillin and fits Beit Hillel, so its rule against urinating while holding tefillin stands."
+}

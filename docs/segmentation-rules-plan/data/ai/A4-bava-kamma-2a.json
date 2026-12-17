@@ -1,0 +1,282 @@
+{
+ "sugya_id": "A4-bava-kamma-2a",
+ "moves": [
+  {
+   "n": 1,
+   "sefaria_segments": [
+    "Bava Kamma 2a:5"
+   ],
+   "start_aramaic": "גמ׳ מדקתני אבות מכלל",
+   "end_aramaic": "מכלל דאיכא תולדות",
+   "start_english": "GEMARA: From the fact that the mishna teaches",
+   "end_english": "by inference, there are subcategories of those primary categories.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "diyuk",
+   "mechanism": "inference from wording (מדקתני ... מכלל)",
+   "function": "introduces",
+   "source_authority": "stam",
+   "standing_position_after": "The word 'אבות' implies that damages also have subcategories (תולדות).",
+   "ambiguity_flag": "",
+   "explanation": "מדקתני marks a precise inference from the Mishna's word אבות: fathers imply offspring. It sets up the question that follows, so it ends before תולדותיהן."
+  },
+  {
+   "n": 2,
+   "sefaria_segments": [
+    "Bava Kamma 2a:5"
+   ],
+   "start_aramaic": "תולדותיהן כיוצא בהן או",
+   "end_aramaic": "או לאו כיוצא בהן",
+   "start_english": "The Gemara asks: Are their subcategories similar to them,",
+   "end_english": "or are they dissimilar to them?",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "ba'aya",
+   "mechanism": "open dilemma (X or not X)",
+   "function": "probes",
+   "source_authority": "stam",
+   "standing_position_after": "Open question: are the subcategories of damage governed like their primary categories or not?",
+   "ambiguity_flag": "Not marked איבעיא להו; it is the stam's open either/or question. Could also be read as a plain probe (מאי); it functions as a dilemma because two answers are left open and both turn out to occur.",
+   "explanation": "The question is posed as a genuine either/or about the law, not as an objection, so it is labeled a ba'aya. Its answer comes only at move 13; the intervening moves survey other areas of halakha."
+  },
+  {
+   "n": 3,
+   "sefaria_segments": [
+    "Bava Kamma 2a:6"
+   ],
+   "start_aramaic": "גבי שבת תנן אבות מלאכות",
+   "end_aramaic": "ארבעים חסר אחת",
+   "start_english": "The Gemara cites additional areas of halakha",
+   "end_english": "The primary categories of labor prohibited on Shabbat number forty-less-one.",
+   "speaker_layer": "tannaitic text",
+   "speaker": "",
+   "move_type": "mishnah",
+   "mechanism": "comparison source (Shabbat 73a)",
+   "function": "introduces",
+   "source_authority": "tannaitic",
+   "standing_position_after": "A parallel case is brought: the Mishna of Shabbat also speaks of אבות.",
+   "ambiguity_flag": "",
+   "explanation": "גבי ... תנן introduces a Mishna from another area as comparison material. It supplies data, not an argument, so it is labeled mishnah."
+  },
+  {
+   "n": 4,
+   "sefaria_segments": [
+    "Bava Kamma 2a:6"
+   ],
+   "start_aramaic": "אבות מכלל דאיכא תולדות",
+   "end_aramaic": "אבות מכלל דאיכא תולדות",
+   "start_english": "There too, from the fact that the mishna teaches",
+   "end_english": "by inference, there are also subcategories.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "diyuk",
+   "mechanism": "inference from wording (מכלל)",
+   "function": "introduces",
+   "source_authority": "stam",
+   "standing_position_after": "Shabbat also has subcategories.",
+   "ambiguity_flag": "",
+   "explanation": "The same inference as move 1 is drawn on the Shabbat Mishna, so that the two areas can be compared."
+  },
+  {
+   "n": 5,
+   "sefaria_segments": [
+    "Bava Kamma 2a:7"
+   ],
+   "start_aramaic": "תולדותיהן כיוצא בהן לא שנא",
+   "end_aramaic": "ולא שנא תולדה סקילה",
+   "start_english": "With regard to the primary categories of labor prohibited on Shabbat",
+   "end_english": "for which he is liable to be executed by stoning.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "pashat",
+   "mechanism": "comparison (same penalties)",
+   "function": "settles",
+   "source_authority": "stam",
+   "standing_position_after": "For Shabbat, the subcategories are like the primary categories: same sin-offering and same stoning.",
+   "ambiguity_flag": "Not a formal פשט of a ba'aya; it answers the dilemma for the Shabbat domain only.",
+   "explanation": "The stam answers the question for Shabbat by pointing to identical penalties. It is a resolution of the dilemma within one domain, which then raises the question of what the distinction is for."
+  },
+  {
+   "n": 6,
+   "sefaria_segments": [
+    "Bava Kamma 2a:8"
+   ],
+   "start_aramaic": "ומאי איכא בין אב",
+   "end_aramaic": "ומאי איכא בין אב לתולדה",
+   "start_english": "And what difference is there",
+   "end_english": "between a primary category and a subcategory?",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "probe",
+   "mechanism": "purpose of a distinction (מאי איכא בין)",
+   "function": "probes",
+   "source_authority": "stam",
+   "standing_position_after": "If penalties are equal, the av/toldah distinction in Shabbat needs a practical purpose.",
+   "ambiguity_flag": "Probe vs. kushya: מאי איכא בין asks for the practical difference; it implies the distinction would otherwise be pointless (close to a למאי הלכתא).",
+   "explanation": "Having said that subcategories are like primary categories, the Gemara asks what the distinction is for. It is a request for the function of a term, so a probe."
+  },
+  {
+   "n": 7,
+   "sefaria_segments": [
+    "Bava Kamma 2a:8"
+   ],
+   "start_aramaic": "נפקא מינה דאילו עביד",
+   "end_aramaic": "לא מחייב אלא חדא",
+   "start_english": "The Gemara explains: The practical difference is",
+   "end_english": "he is liable to bring only one sin-offering.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "terutz",
+   "mechanism": "distinction (separate sin-offerings for different avot)",
+   "function": "defends",
+   "source_authority": "stam",
+   "standing_position_after": "The difference: two avot (or toldot of two avot) done together bring two sin-offerings, an av with its own toldah only one.",
+   "ambiguity_flag": "",
+   "explanation": "נפקא מינה supplies the practical difference, answering the probe. The terutz holds for the Sages' view, which the next move tests against Rabbi Eliezer."
+  },
+  {
+   "n": 8,
+   "sefaria_segments": [
+    "Bava Kamma 2a:9"
+   ],
+   "start_aramaic": "ולרבי אליעזר דמחייב אתולדה",
+   "end_aramaic": "ואמאי קרי לה תולדה",
+   "start_english": "The Gemara asks: And according to Rabbi Eliezer,",
+   "end_english": "why is the other labor characterized as a subcategory?",
+   "speaker_layer": "stam",
+   "speaker": "Rabbi Eliezer (view cited)",
+   "move_type": "kushya",
+   "mechanism": "logic (answer fails for another tanna's view)",
+   "function": "challenges",
+   "source_authority": "stam",
+   "standing_position_after": "Challenged: for Rabbi Eliezer, who obligates separately for a toldah done with its av, the נפקא מינה does not exist, so why the two names?",
+   "ambiguity_flag": "",
+   "explanation": "The objection shows the previous answer does not work for Rabbi Eliezer. It does not refute the answer for the Sages; it demands a second explanation for his view."
+  },
+  {
+   "n": 9,
+   "sefaria_segments": [
+    "Bava Kamma 2a:9"
+   ],
+   "start_aramaic": "הך דהוה במשכן חשיבא",
+   "end_aramaic": "קרי לה תולדה",
+   "start_english": "The Gemara explains: Of the labors prohibited on Shabbat,",
+   "end_english": "their classification is also based on their significance in its construction.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "terutz",
+   "mechanism": "sevara (significance in the Mishkan)",
+   "function": "defends",
+   "source_authority": "stam",
+   "standing_position_after": "For Rabbi Eliezer, an av is a labor that was significant in the Mishkan, a toldah one that was not; the Shabbat picture stands: toldot are like avot.",
+   "ambiguity_flag": "",
+   "explanation": "The answer gives a non-legal basis for the names, so the distinction survives even where penalties are identical. This closes the Shabbat comparison."
+  },
+  {
+   "n": 10,
+   "sefaria_segments": [
+    "Bava Kamma 2a:10",
+    "Bava Kamma 2b:1"
+   ],
+   "start_aramaic": "גבי טומאות תנן אבות הטומאות",
+   "end_aramaic": "וטמא מת",
+   "start_english": "With regard to ritual impurities, we learned in the mishna",
+   "end_english": "and one who is impure with impurity imparted by a human corpse.",
+   "speaker_layer": "tannaitic text",
+   "speaker": "",
+   "move_type": "mishnah",
+   "mechanism": "comparison source (Kelim 1:1)",
+   "function": "introduces",
+   "source_authority": "tannaitic",
+   "standing_position_after": "A second comparison is brought: the Mishna of impurities also speaks of אבות.",
+   "ambiguity_flag": "",
+   "explanation": "A second Mishna is quoted with the same marker גבי ... תנן. The move crosses the Sefaria break, since the list of avot ends with וטמא מת at the start of 2b."
+  },
+  {
+   "n": 11,
+   "sefaria_segments": [
+    "Bava Kamma 2b:1"
+   ],
+   "start_aramaic": "תולדותיהן לאו כיוצא בהן",
+   "end_aramaic": "אדם וכלים לא מטמא",
+   "start_english": "In that domain, their subcategories are dissimilar to them,",
+   "end_english": "but does not impurify a person or vessels.",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "pashat",
+   "mechanism": "comparison (different powers to impurify)",
+   "function": "settles",
+   "source_authority": "stam",
+   "standing_position_after": "For impurity, the subcategories are not like the primary categories: an av impurifies people and vessels, a toldah only food and drink.",
+   "ambiguity_flag": "",
+   "explanation": "The opposite answer for the impurity domain, giving the two poles of the dilemma. It ends before the Gemara returns to damages with הכא מאי."
+  },
+  {
+   "n": 12,
+   "sefaria_segments": [
+    "Bava Kamma 2b:2"
+   ],
+   "start_aramaic": "הכא מאי",
+   "end_aramaic": "הכא מאי",
+   "start_english": "the Gemara asks: Here, with regard to the laws of damages,",
+   "end_english": "what is the relationship between the primary categories and their subcategories?",
+   "speaker_layer": "stam",
+   "speaker": "",
+   "move_type": "ba'aya",
+   "mechanism": "dilemma restated for the case at hand",
+   "function": "probes",
+   "source_authority": "stam",
+   "standing_position_after": "Both models exist (Shabbat: alike; impurity: unlike); the question for damages is open.",
+   "ambiguity_flag": "",
+   "explanation": "The short הכא מאי brings the dilemma back to damages after the two comparisons. It is a separate move because the next words are a named memra."
+  },
+  {
+   "n": 13,
+   "sefaria_segments": [
+    "Bava Kamma 2b:2"
+   ],
+   "start_aramaic": "אמר רב פפא יש מהן",
+   "end_aramaic": "ויש מהן לאו כיוצא בהן",
+   "start_english": "Rav Pappa said: There are, among the primary categories of damage,",
+   "end_english": "some whose subcategories are dissimilar to them.",
+   "speaker_layer": "named memra",
+   "speaker": "Rav Pappa",
+   "move_type": "memra",
+   "mechanism": "distinction (split answer)",
+   "function": "settles",
+   "source_authority": "amoraic",
+   "standing_position_after": "Settled (for now): in damages some subcategories are like their primary categories and some are not.",
+   "ambiguity_flag": "",
+   "explanation": "אמר רב פפא gives an amoraic answer that splits the cases instead of choosing one model. It is the resting point of this unit; which categories are which is taken up only later (2b, אהייא)."
+  }
+ ],
+ "arc": [
+  {
+   "claim": "The av/toldah distinction in Shabbat is explained by the separate sin-offerings (נפקא מינה)",
+   "true_until_move": 7,
+   "retired_by_move": 8,
+   "how": "kushya according to Rabbi Eliezer; for him the Mishkan explanation (move 9) is given instead, while the first answer still stands for the Sages"
+  },
+  {
+   "claim": "The dilemma 'are toldot like avot' has one answer for all areas of halakha",
+   "true_until_move": 2,
+   "retired_by_move": 11,
+   "how": "the two comparisons give opposite answers (Shabbat alike, impurity unlike)"
+  },
+  {
+   "claim": "Damages follow one model throughout",
+   "true_until_move": 12,
+   "retired_by_move": 13,
+   "how": "memra of Rav Pappa: some are alike, some are not"
+  }
+ ],
+ "structural_events": [
+  "move 2: open dilemma set (ba'aya-like, unmarked)",
+  "move 8: kushya according to Rabbi Eliezer, answered in move 9",
+  "moves 3-11: two comparison cases with opposite results",
+  "move 13: memra of Rav Pappa resolves the dilemma with a split answer",
+  "no אלא pivot, no תיובתא, no קשיא left open in this range"
+ ],
+ "chiddushim": [],
+ "maskana": "Not all subcategories behave alike: on Shabbat toldot are like avot (the names matter only for separate sin-offerings, or, for Rabbi Eliezer, for significance in the Mishkan), in impurity they are not, and for damages Rav Pappa says some are like their avot and some are not."
+}

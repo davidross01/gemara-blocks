@@ -1,0 +1,20 @@
+{
+ "sugya_id": "C4-sotah-2a",
+ "title": "Sotah 2a: Matched by deeds or decreed before birth?",
+ "hebrew_title": "אין מזווגין לו לאדם אשה אלא לפי מעשיו",
+ "group": "C",
+ "ref_range": "Sotah 2a:8-9",
+ "range_note": "The whole sugya sits in only two Sefaria segments (below the 6-20 target): Reish Lakish's opening, Rabba bar bar Chana's statement, the contradiction from Rav's bat kol, and the first/second-match resolution, which closes it. The segment before (2a:7) is a separate diyuk on the mishna and the segment after (2a:10) returns to the mishna's dispute, so nothing was added.",
+ "segments": [
+  {
+   "ref": "Sotah 2a:8",
+   "hebrew": "אמר רב שמואל בר רב יצחק כי הוה פתח ריש לקיש בסוטה אמר הכי אין מזווגין לו לאדם אשה אלא לפי מעשיו שנאמר כי לא ינוח שבט הרשע על גורל הצדיקים אמר רבה בר בר חנה אמר רבי יוחנן וקשין לזווגן כקריעת ים סוף שנאמר אלהים מושיב יחידים ביתה מוציא אסירים בכושרות",
+   "english": "Rav Shmuel bar Rav Yitzḥak says: When Reish Lakish would introduce his discussion of the Torah passage of sota he would say this: Heaven matches a woman to a man only according to his actions, as it is stated: “For the rod of wickedness shall not rest upon the lot of the righteous” (Psalms 125:3), indicating that if one has a wicked wife it is due to his own evil conduct. Rabba bar bar Ḥana says that Rabbi Yoḥanan says: And it is as difficult to match a couple together as was the splitting of the Red Sea, as it is stated in a verse that speaks of the exodus from Egypt: “God makes the solitary individuals dwell in a house; He brings out prisoners into prosperity [bakosharot]” (Psalms 68:7). God takes single individuals and causes them to dwell in a house by properly matching a man to a woman. This is similar to the exodus from Egypt, which culminated in the splitting of the Red Sea, where He released prisoners into prosperity."
+  },
+  {
+   "ref": "Sotah 2a:9",
+   "hebrew": "איני והא אמר רב יהודה אמר רב ארבעים יום קודם יצירת הולד בת קול יוצאת ואומרת בת פלוני לפלוני בית פלוני לפלוני שדה פלוני לפלוני לא קשיא הא בזוג ראשון הא בזוג שני:",
+   "english": "The Gemara asks: Is that so that a man is matched to a woman according to his actions? But Rav Yehuda says that Rav says: Forty days before an embryo is formed a Divine Voice issues forth and says: The daughter of so-and-so is destined to marry so-and-so; such and such a house is destined to be inhabited by so-and-so; such and such a field is destined to be farmed by so-and-so. This clearly states that these matters, including marriage, are decreed for a person even before he is formed. The Gemara answers: This is not difficult. This statement that Rav Yehuda says in the name of Rav is with regard to a first match [zivug], while this statement of Rabba bar bar Ḥana in the name of Rabbi Yoḥanan is with regard to a second match. A first match is decreed in heaven; a second match is according to one’s actions."
+  }
+ ]
+}

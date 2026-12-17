@@ -1,0 +1,141 @@
+{
+  "sugya_id": "B5-berakhot-23b",
+  "engine": "gemara-blocks main @ b85da51, rules+grammar pipeline",
+  "segments": [
+    {
+      "ref": "Berakhot 23b:2",
+      "category": "PROOF",
+      "moveType": "reaya",
+      "mechanism": null,
+      "standingEffect": "supports",
+      "confidence": 0.86,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "תנו רבנן",
+        "“the sages taught” (EN)"
+      ],
+      "reasoning": "Markers: \"תנו רבנן\", \"“the sages taught” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Berakhot 23b:3",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.87,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אמר רבא",
+        "אמר רב",
+        "“in accordance with the opinion of” (EN)",
+        "“rava said” (EN)"
+      ],
+      "reasoning": "Markers: \"אמר רבא\", \"אמר רב\", \"“in accordance with the opinion of” (EN)\", \"“rava said” (EN)\" Flow validity: 70%."
+    },
+    {
+      "ref": "Berakhot 23b:4",
+      "category": "QUESTION",
+      "moveType": "kushya",
+      "mechanism": null,
+      "standingEffect": "challenges",
+      "confidence": 0.9,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "מיתיבי",
+        "אלא",
+        "“in accordance with the opinion of” (EN)",
+        "“raised an objection” (EN)"
+      ],
+      "reasoning": "Markers: \"מיתיבי\", \"אלא\", \"“in accordance with the opinion of” (EN)\", \"“raised an objection” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Berakhot 23b:5",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": "okimta",
+      "standingEffect": "defends",
+      "confidence": 0.8,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "כי תניא ההיא",
+        "תניא"
+      ],
+      "reasoning": "Markers: \"כי תניא ההיא\", \"תניא\" Flow validity: 90%."
+    },
+    {
+      "ref": "Berakhot 23b:6",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": "distinction",
+      "standingEffect": "defends",
+      "confidence": 0.79,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "לא קשיא",
+        "קשיא"
+      ],
+      "reasoning": "Markers: \"לא קשיא\", \"קשיא\" Flow validity: 75%."
+    },
+    {
+      "ref": "Berakhot 23b:7",
+      "category": "ANSWER",
+      "moveType": "terutz",
+      "mechanism": "distinction",
+      "standingEffect": "defends",
+      "confidence": 0.79,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "לא קשיא",
+        "למה לי",
+        "קשיא",
+        "אלא",
+        "“why do i need” (EN)",
+        "“rather” (EN)"
+      ],
+      "reasoning": "Markers: \"לא קשיא\", \"למה לי\", \"קשיא\", \"אלא\", \"“why do i need” (EN)\", \"“rather” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Berakhot 23b:8",
+      "category": "QUESTION",
+      "moveType": "probe",
+      "mechanism": "reductio",
+      "standingEffect": "challenges",
+      "confidence": 0.9,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אי הכי",
+        "“the gemara challenges” (EN)"
+      ],
+      "reasoning": "Markers: \"אי הכי\", \"“the gemara challenges” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Berakhot 23b:9",
+      "category": "REFUTATION",
+      "moveType": "teyuvta",
+      "mechanism": null,
+      "standingEffect": "refutes",
+      "confidence": 0.9,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "תיובתא דר",
+        "תיובתא",
+        "אמר רב",
+        "אלא",
+        "“in accordance with the opinion of” (EN)",
+        "“is indeed a conclusive refutation” (EN)",
+        "“conclusive refutation” (EN)",
+        "“the refutation” (EN)",
+        "“rather” (EN)"
+      ],
+      "reasoning": "Markers: \"תיובתא דר\", \"תיובתא\", \"אמר רב\", \"אלא\", \"“in accordance with the opinion of” (EN)\", \"“is indeed a conclusive refutation” (EN)\", \"“conclusive refutation” (EN)\", \"“the refutation” (EN)\", \"“rather” (EN)\" Flow validity: 90%."
+    }
+  ]
+}

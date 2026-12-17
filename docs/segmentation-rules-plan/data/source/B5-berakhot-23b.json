@@ -1,0 +1,50 @@
+{
+  "sugya_id": "B5-berakhot-23b",
+  "title": "Berakhot 23b: Is the baraita on holding tefillin Beit Shammai's? (refutation of Rava citing Rav Sheshet)",
+  "hebrew_title": "לית הלכתא כי הא מתניתא — תיובתא דרבא אמר רב ששת",
+  "group": "B",
+  "ref_range": "Berakhot 23b:2-9",
+  "range_note": "Chosen from the Berakhot search for תיובתא: baraita, memra (Rava citing Rav Sheshet), מיתיבי, deflections and pivots, ending in the explicit 'ותיובתא דרבא אמר רב ששת תיובתא' at 23b:9 (8th segment). The sugya leans on the Beit Shammai / Beit Hillel baraita about a regular vs makeshift bathroom cited on 23a (not included). It continues at 23b:10-12 with 'מכל מקום קשיא' and its answer; stopped at the teyuvta as the natural resting point.",
+  "segments": [
+    {
+      "ref": "Berakhot 23b:2",
+      "hebrew": "תנו רבנן לא יאחז אדם תפילין בידו וספר תורה בזרועו ויתפלל ולא ישתין בהן מים ולא יישן בהן לא שינת קבע ולא שינת עראי אמר שמואל סכין ומעות וקערה וככר הרי אלו כיוצא בהן",
+      "english": "The Sages taught: One may not hold phylacteries in his hand or a Torah scroll in his arm and pray, because his concern that the phylacteries or Torah scroll might fall will distract him from his prayer. And so too, with regard to sacred objects, one may not urinate with them in his hands and may not sleep with them in his hands, neither a deep sleep nor even a brief nap. Shmuel said: Not only should one holding phylacteries refrain from prayer, but one holding a knife, money, a bowl, or a loaf of bread have a similar status in that his concern that they might fall will distract him from his prayer."
+    },
+    {
+      "ref": "Berakhot 23b:3",
+      "hebrew": "אמר רבא אמר רב ששת לית הלכתא כי הא מתניתא דבית שמאי היא דאי בית הלל השתא בית הכסא קבוע שרי בית הכסא עראי מיבעיא",
+      "english": "Rava said that Rav Sheshet said: The halakha is not in accordance with this baraita, because it is in accordance with the opinion of Beit Shammai. As if it was in accordance with the opinion of Beit Hillel, now Beit Hillel permitted to hold phylacteries in his hand when he defecates in a regular bathroom, is it necessary to say that it is permitted when he urinates in a makeshift bathroom?"
+    },
+    {
+      "ref": "Berakhot 23b:4",
+      "hebrew": "מיתיבי דברים שהתרתי לך כאן אסרתי לך כאן מאי לאו תפילין אי אמרת בשלמא בית הלל התרתי לך כאן קבוע אסרתי לך כאן בית הכסא עראי אלא אי אמרת בית שמאי הא לא שרו ולא מידי",
+      "english": "The Gemara raised an objection based on the second part of the baraita, where it was taught: Matters which I permitted you to do here, I prohibited you from doing there. In other words, there are matters that were permitted in a regular bathroom and not in a makeshift bathroom. What, is it not referring to phylacteries? Granted, if you say that the prohibition against urinating while wearing phylacteries is in accordance with the opinion of Beit Hillel, then we would understand the baraita as follows: Matters which I permitted you to do here, to hold phylacteries in a regular bathroom, I have prohibited you from doing there, in the makeshift bathroom. But if you hold that this baraita is in accordance with the opinion of Beit Shammai, they did not permit anything in a regular bathroom. What, then, is the meaning of matters which I permitted you to do here?"
+    },
+    {
+      "ref": "Berakhot 23b:5",
+      "hebrew": "כי תניא ההיא לענין טפח וטפחיים דתני חדא כשהוא נפנה מגלה לאחריו טפח ולפניו טפחיים ותניא אידך לאחריו טפח ולפניו ולא כלום",
+      "english": "This challenge is rejected by the Gemara, which explains: When that baraita was taught it was not in reference to phylacteries, but with regard to the matter of one handbreadth and two handbreadths. As is it was taught in one baraita: When one relieves himself, he must maintain modesty and bare a single handbreadth of his flesh behind him and two handbreadths before him. And it was taught in another baraita: One may only bare a single handbreadth behind him and nothing before him."
+    },
+    {
+      "ref": "Berakhot 23b:6",
+      "hebrew": "מאי לאו אידי ואידי באיש ולא קשיא כאן לגדולים כאן לקטנים",
+      "english": "What, are not both this baraita and that one referring to a male, and the apparent contradiction between the two baraitot is not difficult, as here the baraita that states that one may bare a handbreadth behind him and nothing before him is referring to defecation, while here, the other baraita that states that one may bare a handbreadth behind him and two handbreadths before him is referring to urination. Accordingly, despite the fact that one may bare two handbreadths before him when urinating in a makeshift bathroom, matters that I have permitted you to do here, one may bare nothing before him when defecating in an established bathroom, I have prohibited you from doing there."
+    },
+    {
+      "ref": "Berakhot 23b:7",
+      "hebrew": "ותסברא אי בקטנים לאחריו טפח למה לי אלא אידי ואידי בגדולים ולא קשיא הא באיש הא באשה",
+      "english": "The Gemara rejects this explanation: And how can you understand it that way? If that baraita is referring to urination, why do I need to bare one handbreadth behind him? Rather, both this baraita and that baraita are referring to defecation, and the apparent contradiction between the two baraitot is not difficult. This baraita that states that one may bare two handbreadths before him is referring to a man, who must bare himself in case he inadvertently urinates. That baraita that states that one may not bare anything in front is referring to a woman, who does not need to uncover herself to account for inadvertent urination."
+    },
+    {
+      "ref": "Berakhot 23b:8",
+      "hebrew": "אי הכי הא דקתני עלה זהו קל וחומר שאין עליו תשובה מאי אין עליו תשובה דרכא דמלתא הכי איתא",
+      "english": "The Gemara challenges this: If so, then that which is taught with regard to this halakha in the baraita: This is an a fortiori inference for which there is no refutation, meaning that even though logically it would seem correct to be stricter in the case of defecating in a regular bathroom than in the case of urinating in a makeshift bathroom, that is not the ruling, is difficult. According to the distinction suggested above, what is the meaning of: for which there is no refutation? That is the nature of the matter; men and women need to uncover themselves differently."
+    },
+    {
+      "ref": "Berakhot 23b:9",
+      "hebrew": "אלא לאו תפילין ותיובתא דרבא אמר רב ששת תיובתא",
+      "english": "Rather, is it not so that the baraita that states: Matters which I permitted you to do here, I prohibited you from doing there, is referring to phylacteries, and the a fortiori inference that cannot be refuted is similarly referring to phylacteries. And the refutation of that which Rava says that Rav Sheshet says, that the baraita is in accordance with the opinion of Beit Shammai, is indeed a conclusive refutation."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "sugya_id": "C1-berakhot-3a",
+  "engine": "gemara-blocks main @ b85da51, rules+grammar pipeline",
+  "segments": [
+    {
+      "ref": "Berakhot 3a:12",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.81,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "פעם אחת",
+        "אמר רבי",
+        "אמר רב",
+        "תניא",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"פעם אחת\", \"אמר רבי\", \"אמר רב\", \"תניא\", \"“rabbi” (EN)\" Flow validity: 75%."
+    },
+    {
+      "ref": "Berakhot 3a:13",
+      "category": "STATEMENT",
+      "moveType": "memra",
+      "mechanism": null,
+      "standingEffect": "introduces",
+      "confidence": 0.54,
+      "ambiguous": false,
+      "provisional": true,
+      "markers": [
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Marker: \"“rabbi” (EN)\" Flow validity: 90%."
+    },
+    {
+      "ref": "Berakhot 3a:14",
+      "category": "PIVOT",
+      "moveType": "ela_pivot",
+      "mechanism": null,
+      "standingEffect": "replaces",
+      "confidence": 0.77,
+      "ambiguous": false,
+      "provisional": false,
+      "markers": [
+        "אלא",
+        "“rabbi” (EN)"
+      ],
+      "reasoning": "Markers: \"אלא\", \"“rabbi” (EN)\" Flow validity: 90%."
+    }
+  ]
+}
